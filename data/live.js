@@ -1,11 +1,47 @@
 window.LIVE_DATA = {
- "updated": "2026-11-28T18:51:28+00:00",
+ "updated": "2026-11-29T00:29:45+00:00",
  "news": [
+  {
+   "source": "Bloomberg",
+   "title": "Korean Stocks\u2019 116% Run Gives Way to a Bust With Few Parallels",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+   "published": "2026-11-29T00:00:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Brazil\u2019s Police Arrest Banker With Ties to Banco Master Case",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+   "published": "2026-11-28T23:40:22+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
+   "published": "2026-11-28T21:37:26+00:00"
+  },
   {
    "source": "Financial Times",
    "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
    "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-   "published": "2026-11-28T18:05:51+00:00"
+   "published": "2026-11-28T21:17:06+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump Says SEC Plans to Mandate Use of \u2018Super Intelligence\u2019 Term",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-28/trump-says-sec-plans-to-mandate-use-of-super-intelligence-term",
+   "published": "2026-11-28T20:38:25+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Alberta Premier Warns Party to Stem Infighting Over Separatism",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-28/alberta-premier-warns-party-to-stem-infighting-over-separatism",
+   "published": "2026-11-28T19:27:40+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Police target Le Pen aide in probe over judicial leaks",
+   "url": "https://www.ft.com/content/6c0b80ea-9923-4684-bd69-dfbd37acaed3?syn-25a6b1a6=1",
+   "published": "2026-11-28T19:01:25+00:00"
   },
   {
    "source": "Financial Times",
@@ -324,42 +360,6 @@ window.LIVE_DATA = {
    "title": "Mexican Airport Operator GAP Raises $398 Million for Fibra Trust",
    "url": "https://www.bloomberg.com/news/articles/2026-11-27/mexican-airport-operator-gap-raises-398-million-for-fibra-trust",
    "published": "2026-11-27T21:05:05+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "S\u00e1nchez Seeks Unlikely Win With Plea for Spaniards to Go Vote",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-27/sanchez-seeks-unlikely-win-with-plea-for-spaniards-to-go-vote",
-   "published": "2026-11-27T20:24:01+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "US tech stocks rise in latest market swing",
-   "url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1",
-   "published": "2026-11-27T20:08:09+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Meloni Seethes at Zelenskyy for Not Warning Her on Libya Strike",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-27/meloni-seethes-at-zelenskyy-for-not-warning-her-on-libya-strike",
-   "published": "2026-11-27T19:50:52+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Canada upholds law barring public sector workers from wearing religious symbols",
-   "url": "https://www.ft.com/content/240e1fe6-6c82-4d18-b73d-b0b52e7edae4?syn-25a6b1a6=1",
-   "published": "2026-11-27T19:33:28+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "New York Senate Majority Leader Andrea Stewart-Cousins Dies",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-27/new-york-senate-majority-leader-andrea-stewart-cousins-dies",
-   "published": "2026-11-27T19:07:22+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump\u2019s AI Gambit Fuels Wild Thanksgiving Week on Wall Street",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-27/trump-s-ai-gambit-fuels-wild-thanksgiving-week-on-wall-street",
-   "published": "2026-11-27T18:43:36+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@ window.LIVE_DATA = {
      "v": 4.94
     }
    ],
-   "fetched_at": "2026-11-28T18:51:47+00:00",
+   "fetched_at": "2026-11-29T00:30:04+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1183,10 +1183,6 @@ window.LIVE_DATA = {
    "as_of": "2026-11-26",
    "change_1d_bp": 4.6,
    "history": [
-    {
-     "d": "2026-05-12",
-     "v": 3.1495267074
-    },
     {
      "d": "2026-05-13",
      "v": 3.1514242492
@@ -1756,7 +1752,7 @@ window.LIVE_DATA = {
      "v": 3.3053343107
     }
    ],
-   "fetched_at": "2026-11-28T18:51:51+00:00",
+   "fetched_at": "2026-11-29T00:30:07+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -1767,10 +1763,6 @@ window.LIVE_DATA = {
    "as_of": "2026-11-25",
    "change_1d_bp": -5.4,
    "history": [
-    {
-     "d": "2026-05-12",
-     "v": 5.0527
-    },
     {
      "d": "2026-05-13",
      "v": 5.0279
@@ -2328,7 +2320,7 @@ window.LIVE_DATA = {
      "v": 5.0986
     }
    ],
-   "fetched_at": "2026-11-28T18:51:52+00:00",
+   "fetched_at": "2026-11-29T00:30:08+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2339,10 +2331,6 @@ window.LIVE_DATA = {
    "as_of": "2026-11-26",
    "change_1d_bp": -0.9,
    "history": [
-    {
-     "d": "2026-05-12",
-     "v": 2.546
-    },
     {
      "d": "2026-05-13",
      "v": 2.587
@@ -2880,7 +2868,7 @@ window.LIVE_DATA = {
      "v": 2.704
     }
    ],
-   "fetched_at": "2026-11-28T18:51:57+00:00",
+   "fetched_at": "2026-11-29T00:30:12+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3692,7 +3680,7 @@ window.LIVE_DATA = {
      "v": 3.64
     }
    ],
-   "fetched_at": "2026-11-28T18:51:58+00:00",
+   "fetched_at": "2026-11-29T00:30:13+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -3703,10 +3691,6 @@ window.LIVE_DATA = {
    "as_of": "2026-11-25",
    "change_1d_bp": -2.4,
    "history": [
-    {
-     "d": "2026-05-12",
-     "v": 5.036
-    },
     {
      "d": "2026-05-13",
      "v": 5.066
@@ -4264,7 +4248,7 @@ window.LIVE_DATA = {
      "v": 4.823
     }
    ],
-   "fetched_at": "2026-11-28T18:51:59+00:00",
+   "fetched_at": "2026-11-29T00:30:13+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4297,7 +4281,7 @@ window.LIVE_DATA = {
   "as_of": "2026-11-27",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-11-28T18:52:00+00:00",
+  "fetched_at": "2026-11-29T00:30:14+00:00",
   "error": null,
   "pairs": [
    {
