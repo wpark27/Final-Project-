@@ -1,6 +1,162 @@
 window.LIVE_DATA = {
- "updated": "2026-11-29T08:38:57+00:00",
+ "updated": "2026-11-29T17:41:48+00:00",
  "news": [
+  {
+   "source": "Financial Times",
+   "title": "Margaret Atwood takes on trading titan in flap over \u2018bird sushi\u2019 radio tower",
+   "url": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
+   "published": "2026-11-29T15:52:17+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "No breakthrough in Israel unity government talks",
+   "url": "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
+   "published": "2026-11-29T15:46:19+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "US to Tighten Controls If Chips Reached China, Hassett Says",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/us-to-tighten-controls-if-chips-reached-china-hassett-says",
+   "published": "2026-11-29T15:14:50+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Switzerland votes to ease strict arms export laws",
+   "url": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
+   "published": "2026-11-29T14:57:07+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Baked by Melissa Expands Beyond the Bakery",
+   "url": "https://www.bloomberg.com/news/videos/2026-11-29/baked-by-melissa-expands-beyond-the-bakery-video",
+   "published": "2026-11-29T14:39:23+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Spain\u2019s far right edges towards power as voters go to the polls",
+   "url": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
+   "published": "2026-11-29T13:09:03+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Emerging-Market Bonds Prove Their Mettle as AI Trade Cracks",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/emerging-market-bonds-prove-their-mettle-as-ai-trade-cracks",
+   "published": "2026-11-29T13:00:00+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Europe needs to learn to choose greed over fear",
+   "url": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1",
+   "published": "2026-11-29T13:00:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Czech President Calls Defense Minister\u2019s Actions \u2018Destructive\u2019",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/czech-president-calls-defense-minister-s-actions-destructive",
+   "published": "2026-11-29T12:59:06+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Entertainment Giants Double Down on Scale",
+   "url": "https://www.bloomberg.com/news/videos/2026-11-29/entertainment-giants-double-down-on-scale-video",
+   "published": "2026-11-29T12:57:44+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Louis Vuitton Said to Plan China CEO Change as Sales Weaken",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
+   "published": "2026-11-29T12:12:46+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "The new ECB team could quickly be tested",
+   "url": "https://www.ft.com/content/e65fbe02-e7ec-452b-b0b4-85ae60abd064?syn-25a6b1a6=1",
+   "published": "2026-11-29T12:11:05+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "IEA Head Says Rosebank Isn\u2019t a \u2018Gamechanger\u2019 for UK Energy",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/iea-head-says-rosebank-isn-t-a-gamechanger-for-uk-energy",
+   "published": "2026-11-29T12:09:27+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Democrats to target tax loophole beloved by US tech billionaires",
+   "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
+   "published": "2026-11-29T12:01:40+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "The trouble with net migration",
+   "url": "https://www.ft.com/content/c97c3995-0e48-4071-818b-6494d897018f?syn-25a6b1a6=1",
+   "published": "2026-11-29T12:00:01+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Will US jobs data ease calls for higher interest rates?",
+   "url": "https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261?syn-25a6b1a6=1",
+   "published": "2026-11-29T12:00:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Philippine Vice President Duterte to Testify in Her Impeachment Trial",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/philippine-vice-president-duterte-to-testify-in-her-impeachment-trial",
+   "published": "2026-11-29T11:45:53+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "India Opposition Scrambles to Halt Modi\u2019s Parliament Expansion",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/india-opposition-scrambles-to-halt-modi-s-parliament-expansion",
+   "published": "2026-11-29T11:38:59+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Eisenkot, Netanyahu Halt Unity Government Deal on Major Gaps",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/eisenkot-and-netanyahu-hold-talks-as-coalition-deadline-nears",
+   "published": "2026-11-29T11:24:45+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Swiss Voters Back Easier Arms Exports in Latest Neutrality Shift",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/swiss-voters-back-easier-weapons-exports-in-win-for-arms-makers",
+   "published": "2026-11-29T11:22:27+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Merz Welcomes EU Delay on Stricter CO2 Rules for Plug-In Hybrids",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/merz-welcomes-eu-delay-on-stricter-co2-rules-for-plug-in-hybrids",
+   "published": "2026-11-29T11:06:03+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Niger Dispute With Chinese Oil Firms Escalates Over Payments",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/niger-dispute-with-chinese-oil-firms-escalates-over-payments",
+   "published": "2026-11-29T10:53:53+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Spain Election 2026: Voters Set to Deliver Verdict on PM Sanchez - Live Updates",
+   "url": "https://www.bloomberg.com/news/live-blog/2026-11-29/spain-s-election",
+   "published": "2026-11-29T10:49:25+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Israeli Prosecutors Seek Pause in Netanyahu Trial, Open to Talks",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/israeli-prosecutes-seek-pause-in-netanyahu-trial-open-to-talks",
+   "published": "2026-11-29T10:24:45+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "OPEC+ to Keep Quotas Flat With Audit Fight Rumbling On",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+   "published": "2026-11-29T09:43:48+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "China\u2019s Military Conducts Patrols Near Scarborough Shoal",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/china-s-military-conducts-patrols-near-scarborough-shoal",
+   "published": "2026-11-29T09:32:01+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "Spain Kicks Off a Year of EU Elections With Far Right Advancing",
@@ -9,7 +165,7 @@ window.LIVE_DATA = {
   },
   {
    "source": "Bloomberg",
-   "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+   "title": "S. Korea\u2019s Lee Backs Action as Firms Weigh Rescue Fund Boost",
    "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
    "published": "2026-11-29T06:41:13+00:00"
   },
@@ -18,6 +174,12 @@ window.LIVE_DATA = {
    "title": "Albanese under pressure after Labor wiped out in Australian state election",
    "url": "https://www.ft.com/content/a8910dd0-d765-4038-bce2-abc997571eee?syn-25a6b1a6=1",
    "published": "2026-11-29T06:23:41+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "NZ Prime Minister Luxon Meets Kingmaker in Bid for Second Term",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-29/nz-prime-minister-luxon-meets-kingmaker-in-bid-for-second-term",
+   "published": "2026-11-29T05:38:02+00:00"
   },
   {
    "source": "Bloomberg",
@@ -36,12 +198,6 @@ window.LIVE_DATA = {
    "title": "AI disruption prompts US law firms to delay private equity deals",
    "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
    "published": "2026-11-29T05:01:08+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Spain\u2019s far right edges towards power as voters go to the polls",
-   "url": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
-   "published": "2026-11-29T05:00:18+00:00"
   },
   {
    "source": "Financial Times",
@@ -81,8 +237,14 @@ window.LIVE_DATA = {
   },
   {
    "source": "Financial Times",
-   "title": "Businesses are embracing AI \u2014 the UK hopes its economy will feel the benefit",
+   "title": "\u2018Get on the AI train or get hit by it\u2019: The chase is on for a UK productivity revival",
    "url": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1",
+   "published": "2026-11-29T05:00:11+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Legal regulator \u2018looking at\u2019 conduct of solicitors linked to Walliams and Brand",
+   "url": "https://www.ft.com/content/987572c0-a07e-42ec-840c-bfb4511ce0d5?syn-25a6b1a6=1",
    "published": "2026-11-29T05:00:11+00:00"
   },
   {
@@ -198,168 +360,6 @@ window.LIVE_DATA = {
    "title": "Taiwan\u2019s DPP Concedes Taipei Race, Gains Key Cities",
    "url": "https://www.bloomberg.com/news/videos/2026-11-28/taiwan-s-dpp-concedes-taipei-race-gains-key-cities-video",
    "published": "2026-11-28T15:41:43+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Puma Shen Emerges as DPP Star Despite Defeat in Closely Fought Taipei Election",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/puma-shen-emerges-as-dpp-star-despite-defeat-in-closely-fought-taipei-election",
-   "published": "2026-11-28T14:53:09+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
-   "published": "2026-11-28T14:39:36+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Taiwan Voters Back Nuclear Revival in Referendum to End Phaseout",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/taiwan-voters-back-nuclear-revival-in-referendum-to-end-phaseout",
-   "published": "2026-11-28T14:13:23+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Travel Demand Holds Despite Higher Prices",
-   "url": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
-   "published": "2026-11-28T14:08:59+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Anti-Government Protests Turn Violent in Albanian Capital",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/anti-government-protests-turn-violent-in-albanian-capital",
-   "published": "2026-11-28T13:49:01+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Higher Prices Test Holiday Shoppers",
-   "url": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
-   "published": "2026-11-28T13:04:58+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Argentina Loses Bid to Halt UK Oil Activity Off Falklands",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/argentina-fails-in-bid-to-halt-uk-oil-activity-near-falklands",
-   "published": "2026-11-28T12:25:02+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "The outsider from Cannes shaking up France\u2019s presidential race",
-   "url": "https://www.ft.com/content/7f3900c2-bce6-495e-a6c4-e1133a3c46e9?syn-25a6b1a6=1",
-   "published": "2026-11-28T12:00:03+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "India\u2019s SEBI Weighs Exchange Platform for Pre-IPO Shares",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
-   "published": "2026-11-28T11:56:38+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "El Guapo\u2019s last gasp?",
-   "url": "https://www.ft.com/content/19dd970c-6258-49ad-8f2d-df90bff90ef2?syn-25a6b1a6=1",
-   "published": "2026-11-28T11:00:02+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Modi Nears Majority Needed to Increase India\u2019s Parliament Seats",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats",
-   "published": "2026-11-28T10:17:39+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Norway\u2019s Wealth Fund Again Votes No to Musk\u2019s Tesla Pay Package",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
-   "published": "2026-11-28T10:15:53+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Israeli strike kills two M\u00e9decins Sans Fronti\u00e8res workers in Gaza",
-   "url": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
-   "published": "2026-11-28T10:14:12+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
-   "published": "2026-11-28T10:00:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Australia\u2019s Center-Right Coalition Routs Labor in Victoria",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/liberal-nationals-set-to-win-australia-s-victoria-in-labor-rout",
-   "published": "2026-11-28T09:07:25+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Eisenkot Edging Closer to Leading Israel With Talks Progressing",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/eisenkot-edging-closer-to-leading-israel-with-talks-progressing",
-   "published": "2026-11-28T09:00:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
-   "published": "2026-11-28T06:39:08+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Burnham\u2019s Europe Plan Still Taking Shape as Brexit Rivals Circle",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-28/burnham-s-europe-plan-still-taking-shape-as-brexit-rivals-circle",
-   "published": "2026-11-28T06:00:00+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
-   "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
-   "published": "2026-11-28T05:00:41+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "US military repelled drones at RAF base",
-   "url": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
-   "published": "2026-11-28T05:00:41+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Row erupts over plan to make next NHS chief one of highest-paid civil servants",
-   "url": "https://www.ft.com/content/7167cdb4-d905-44ea-bee8-0d686e375fae?syn-25a6b1a6=1",
-   "published": "2026-11-28T05:00:41+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "England\u2019s post-Brexit fishing windfall swept up by Dutch tycoon",
-   "url": "https://www.ft.com/content/13566b4a-e996-4029-829b-94fb89a76841?syn-25a6b1a6=1",
-   "published": "2026-11-28T05:00:41+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "How to get more UK money into UK equity markets",
-   "url": "https://www.ft.com/content/71b43a99-b58e-492a-8227-9ea49bec9a5d?syn-25a6b1a6=1",
-   "published": "2026-11-28T05:00:41+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "The mathematicians living through an AI revolution",
-   "url": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
-   "published": "2026-11-28T05:00:32+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Pedro S\u00e1nchez: the partisan warrior fighting to the last",
-   "url": "https://www.ft.com/content/ad9ff980-d165-42ef-8c74-4ff5acabe09a?syn-25a6b1a6=1",
-   "published": "2026-11-28T05:00:32+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "\u2018Only in America\u2019 and other good lies",
-   "url": "https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638?syn-25a6b1a6=1",
-   "published": "2026-11-28T05:00:32+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "What\u2019s really behind the sex recession?",
-   "url": "https://www.ft.com/content/2771d3f4-f6c3-4a50-a8e7-24e0fa919648?syn-25a6b1a6=1",
-   "published": "2026-11-28T05:00:32+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@ window.LIVE_DATA = {
      "v": 4.94
     }
    ],
-   "fetched_at": "2026-11-29T08:39:17+00:00",
+   "fetched_at": "2026-11-29T17:42:06+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1752,7 +1752,7 @@ window.LIVE_DATA = {
      "v": 3.3053343107
     }
    ],
-   "fetched_at": "2026-11-29T08:39:18+00:00",
+   "fetched_at": "2026-11-29T17:42:08+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2320,7 +2320,7 @@ window.LIVE_DATA = {
      "v": 5.0986
     }
    ],
-   "fetched_at": "2026-11-29T08:39:19+00:00",
+   "fetched_at": "2026-11-29T17:42:08+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2868,7 +2868,7 @@ window.LIVE_DATA = {
      "v": 2.704
     }
    ],
-   "fetched_at": "2026-11-29T08:39:22+00:00",
+   "fetched_at": "2026-11-29T17:42:11+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3680,7 +3680,7 @@ window.LIVE_DATA = {
      "v": 3.64
     }
    ],
-   "fetched_at": "2026-11-29T08:39:22+00:00",
+   "fetched_at": "2026-11-29T17:42:12+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4248,7 +4248,7 @@ window.LIVE_DATA = {
      "v": 4.823
     }
    ],
-   "fetched_at": "2026-11-29T08:39:24+00:00",
+   "fetched_at": "2026-11-29T17:42:13+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4281,7 +4281,7 @@ window.LIVE_DATA = {
   "as_of": "2026-11-27",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-11-29T08:39:24+00:00",
+  "fetched_at": "2026-11-29T17:42:13+00:00",
   "error": null,
   "pairs": [
    {
