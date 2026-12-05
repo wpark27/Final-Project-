@@ -1,6 +1,42 @@
 window.LIVE_DATA = {
- "updated": "2026-12-05T17:05:23+00:00",
+ "updated": "2026-12-05T23:11:10+00:00",
  "news": [
+  {
+   "source": "Financial Times",
+   "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+   "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+   "published": "2026-12-05T21:31:08+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "US military executes Fort Hood murderer by firing squad",
+   "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+   "published": "2026-12-05T21:07:45+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
+   "published": "2026-12-05T20:22:24+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Mercedes workers agree longer hours to avoid closure of German plants",
+   "url": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1",
+   "published": "2026-12-05T20:00:16+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Big Tech\u2019s Borrowing Slowdown Offers Relief to US Bond Investors",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+   "published": "2026-12-05T20:00:00+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+   "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+   "published": "2026-12-05T19:33:59+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "Pointed! Bloomberg\u2019s Weekly News Quiz For Risk-Takers",
@@ -324,42 +360,6 @@ window.LIVE_DATA = {
    "title": "China Highway Tunnel Fire Kills 26 in Fujian, CCTV Reports",
    "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
    "published": "2026-12-05T02:07:25+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Nvidia CEO Says Lutnick One of His Primary White House Contacts",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-ceo-says-lutnick-one-of-his-primary-white-house-contacts",
-   "published": "2026-12-05T01:48:28+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Nvidia\u2019s Huang Vague on Megaspeed and Affairs, Transcript Shows",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-s-huang-asserted-lack-of-knowledge-about-megaspeed-chips",
-   "published": "2026-12-05T00:18:43+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
-   "published": "2026-12-05T00:13:10+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video",
-   "published": "2026-12-05T00:03:34+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Read Jensen Huang\u2019s 11 Hours of Testimony to Congress Here",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-05/read-jensen-huang-s-11-hours-of-testimony-to-congress-here",
-   "published": "2026-12-05T00:01:40+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Says Pilot OK After F-16 Crashes Near Strait of Hormuz",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-says-us-pilot-ok-after-f-16-crashes-near-strait-of-hormuz",
-   "published": "2026-12-04T23:44:29+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@ window.LIVE_DATA = {
      "v": 5.08
     }
    ],
-   "fetched_at": "2026-12-05T17:05:25+00:00",
+   "fetched_at": "2026-12-05T23:11:11+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1756,7 +1756,7 @@ window.LIVE_DATA = {
      "v": 3.3089393307
     }
    ],
-   "fetched_at": "2026-12-05T17:05:32+00:00",
+   "fetched_at": "2026-12-05T23:11:15+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2328,7 +2328,7 @@ window.LIVE_DATA = {
      "v": 5.2248
     }
    ],
-   "fetched_at": "2026-12-05T17:05:32+00:00",
+   "fetched_at": "2026-12-05T23:11:15+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2880,7 +2880,7 @@ window.LIVE_DATA = {
      "v": 2.81
     }
    ],
-   "fetched_at": "2026-12-05T17:05:36+00:00",
+   "fetched_at": "2026-12-05T23:11:19+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3692,7 +3692,7 @@ window.LIVE_DATA = {
      "v": 3.84
     }
    ],
-   "fetched_at": "2026-12-05T17:05:36+00:00",
+   "fetched_at": "2026-12-05T23:11:19+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4264,7 +4264,7 @@ window.LIVE_DATA = {
      "v": 4.917
     }
    ],
-   "fetched_at": "2026-12-05T17:05:37+00:00",
+   "fetched_at": "2026-12-05T23:11:20+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4297,7 +4297,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-04",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-05T17:05:38+00:00",
+  "fetched_at": "2026-12-05T23:11:21+00:00",
   "error": null,
   "pairs": [
    {
