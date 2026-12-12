@@ -1,17 +1,323 @@
 window.LIVE_DATA = {
- "updated": "2026-12-11T20:43:25+00:00",
+ "updated": "2026-12-12T10:58:45+00:00",
  "news": [
+  {
+   "source": "Bloomberg",
+   "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/blackrock-pictet-see-european-stocks-trailing-in-ai-revival",
+   "published": "2026-12-12T09:00:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Far-Right All-Male Cabinet Shows Germany\u2019s Growing Polarization",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/far-right-all-male-cabinet-shows-germany-s-growing-polarization",
+   "published": "2026-12-12T08:00:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Egypt\u00a0Wraps Up IMF Program and Unlocks $2.3 Billion\u00a0in Financing",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/egypt-wraps-up-imf-program-and-unlocks-2-3-billion-in-financing",
+   "published": "2026-12-12T07:48:29+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "China Details Fentanyl-Linked Crackdown Before Xi\u2019s US Visit",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-arrests-26-people-in-chemical-trade-crackdown-xinhua-says",
+   "published": "2026-12-12T07:40:31+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Serbia Defense Factory Blast Hurts Hundreds, Forces Evacuations",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations",
+   "published": "2026-12-12T07:04:45+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "US Says Mexico\u2019s Excess Capacity, Output Warrant Trade Action",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/us-says-mexico-s-excess-capacity-output-warrant-trade-action",
+   "published": "2026-12-12T06:28:34+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Burnham\u2019s Plan for Next Decade Overshadowed by Crises of Today",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/burnham-s-plan-for-next-decade-overshadowed-by-crises-of-today",
+   "published": "2026-12-12T06:00:00+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "How to tell whether AI is safe",
+   "url": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+   "published": "2026-12-12T05:00:37+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "The divisions laid bare on Israel\u2019s streets",
+   "url": "https://www.ft.com/content/885b01a5-0f47-408f-80d3-9ddf0cec1518?syn-25a6b1a6=1",
+   "published": "2026-12-12T05:00:37+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "MPs\u2019 pension fund pulls BlackRock equity investments",
+   "url": "https://www.ft.com/content/a20c4ac1-e909-4971-a12f-1802f609ae35",
+   "published": "2026-12-12T05:00:37+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Hizbollah confronts Lebanon\u2019s government in the streets of Beirut",
+   "url": "https://www.ft.com/content/6c1f0bef-53fa-4193-9b29-06bb7b6ef760?syn-25a6b1a6=1",
+   "published": "2026-12-12T05:00:28+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Britain\u2019s fatal laughter",
+   "url": "https://www.ft.com/content/4a06e3c7-79f0-40f9-8673-9f658cc257f6?syn-25a6b1a6=1",
+   "published": "2026-12-12T05:00:27+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Anthropic\u2019s first major investor says AI labs are \u2018walking off the cliff\u2019",
+   "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
+   "published": "2026-12-12T05:00:27+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "The unbearable loneliness of Fl\u00e1vio Bolsonaro",
+   "url": "https://www.ft.com/content/fdca10e2-dbdf-48c7-9e8e-96987a232d7f?syn-25a6b1a6=1",
+   "published": "2026-12-12T05:00:27+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "UK borrowers coming off five-year mortgages face \u2018massive\u2019 payment shock",
+   "url": "https://www.ft.com/content/a17fa210-ac15-497b-bd2e-f3c8d6aea41a?syn-25a6b1a6=1",
+   "published": "2026-12-12T05:00:27+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "How often do you pick up a pen?",
+   "url": "https://www.ft.com/content/7c4488d2-e88c-427a-8736-9eedf4388bbc?syn-25a6b1a6=1",
+   "published": "2026-12-12T05:00:18+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "The problem with the \u2018big money\u2019 Christmas gift",
+   "url": "https://www.ft.com/content/8b1f6c61-e9e6-4171-a8c7-925eb082caeb",
+   "published": "2026-12-12T05:00:18+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "The booming business of being alone",
+   "url": "https://www.ft.com/content/7ec65521-8790-4b50-a947-acb6ddda0803?syn-25a6b1a6=1",
+   "published": "2026-12-12T05:00:09+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Lawrence Abu Hamdan, the \u2018detective of sound\u2019, leads a listening tour of London",
+   "url": "https://www.ft.com/content/d54b3636-d94d-497c-b748-77877b943adf",
+   "published": "2026-12-12T05:00:08+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Putin Will Loom Over Trump\u2019s Miami G20 Summit From Moscow",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/putin-will-loom-over-trump-s-miami-g20-summit-from-moscow",
+   "published": "2026-12-12T05:00:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "China Orders State Firms to Back Property, Push Reforms",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
+   "published": "2026-12-12T03:33:19+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "US Senate averts shutdown by passing short-term funding bill",
+   "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
+   "published": "2026-12-12T02:26:58+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Modi hosts rally in Toronto as India and Canada seek trade deal",
+   "url": "https://www.ft.com/content/1b60cb27-6dfa-4dc9-91c6-536aa85788b1?syn-25a6b1a6=1",
+   "published": "2026-12-12T02:16:51+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Senate Passes Bill to Avert Shutdown, Delaying Fight on Iran War",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/senate-passes-bill-to-avert-shutdown-delaying-fight-on-iran-war",
+   "published": "2026-12-12T01:58:21+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump May Hold Up Saudi Nuclear Deal Over Abraham Accords Pledge",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/trump-may-hold-up-saudi-nuclear-deal-over-abraham-accords-pledge",
+   "published": "2026-12-12T01:22:21+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases",
+   "published": "2026-12-12T00:48:35+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Ryanair, Jet2 and Wizz Air hit by data breaches",
+   "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+   "published": "2026-12-12T00:28:21+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video",
+   "published": "2026-12-12T00:12:49+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Lawmakers Race to Beat Funding Deadline",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/balance-of-power-late-edition-12-11-2026-video",
+   "published": "2026-12-11T23:55:51+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Nvidia Scrutiny Raises National Security Questions",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/nvidia-scrutiny-raises-national-security-questions-video",
+   "published": "2026-12-11T23:53:36+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout",
+   "published": "2026-12-11T23:36:40+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Trump, Putin and Zelenskyy agree to Ukraine \u2018holiday ceasefire\u2019",
+   "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
+   "published": "2026-12-11T23:30:33+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Sienik: Kyiv Hopes Holiday Truce Can Lead to Peace",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/sienik-kyiv-hopes-holiday-truce-can-lead-to-peace-video",
+   "published": "2026-12-11T23:08:19+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump Says Russia, Ukraine Have Agreed to a Holiday Ceasefire",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/trump-pushes-holiday-truce-ahead-of-g20-video",
+   "published": "2026-12-11T22:43:42+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "US Probes Battery Storage Imports on National Security Grounds",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-probes-battery-storage-imports-on-national-security-grounds",
+   "published": "2026-12-11T22:42:43+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Bloomberg Businessweek Daily Podcast: Fed\u2019s 2027 Rate Path",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/businessweek-daily-podcast-fed-s-2027-rate-path-video",
+   "published": "2026-12-11T22:35:32+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video",
+   "published": "2026-12-11T22:24:33+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Inside Nike\u2019s Basketball Strategy With Karie Conner",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/inside-nike-s-basketball-strategy-with-karie-conner-video",
+   "published": "2026-12-11T22:12:24+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Inside Trump\u2019s White House as Covid-19 Took Hold",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/inside-trump-s-white-house-as-covid-19-took-hold-video",
+   "published": "2026-12-11T22:01:59+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "SEC to Overhaul Short Seller, Securities Lending Reporting",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting",
+   "published": "2026-12-11T21:58:25+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Donald Trump\u2019s Nvidia headaches aren\u2019t going away as crisis deepens",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/donald-trump-s-nvidia-headaches-aren-t-going-away-as-crisis-deepens",
+   "published": "2026-12-11T21:31:46+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video",
+   "published": "2026-12-11T21:25:41+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Must-Read Coffee Table Books",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/must-read-coffee-table-books-video",
+   "published": "2026-12-11T21:21:12+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Sahm: Fed Can't Wait for Inflation to Fix Itself",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/sahm-fed-can-t-wait-for-inflation-to-fix-itself-video",
+   "published": "2026-12-11T21:16:22+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "US stocks recover after sell-off",
+   "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+   "published": "2026-12-11T21:09:56+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Oil tumbles to four-month low over Iran peace hopes",
+   "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+   "published": "2026-12-11T21:04:24+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Senate Moves Closer to Avoiding Shutdown",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/balance-of-power-early-edition-12-11-2026-video",
+   "published": "2026-12-11T21:01:46+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Cyber security stocks soar as AI fears mount",
+   "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+   "published": "2026-12-11T21:00:06+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Business leaders warn Burnham\u2019s 10-year plan could be \u2018toxic\u2019 for investors",
+   "url": "https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1",
+   "published": "2026-12-11T21:00:06+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Diameter, Redwood Among Quick Winners of Legoland Trade",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/diameter-redwood-among-quick-winners-of-legoland-operator-trade",
+   "published": "2026-12-11T20:57:33+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Supreme Court to Hear Horse Racing Case That Could Affect FINRA",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/supreme-court-to-hear-horse-racing-case-that-could-affect-finra",
+   "published": "2026-12-11T20:55:46+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Supreme Court to Weigh Trump\u2019s Power to Tap Acting US Attorneys",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-11/supreme-court-to-weigh-trump-s-power-to-tap-acting-us-attorneys",
+   "published": "2026-12-11T20:54:39+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "We Have to Change The 60/40 Model: PwC\u2019s Crow",
    "url": "https://www.bloomberg.com/news/videos/2026-12-11/we-have-to-change-the-60-40-model-pwc-s-crow-video",
    "published": "2026-12-11T20:36:49+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Trump and Putin agree to Ukraine \u2018holiday ceasefire\u2019",
-   "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
-   "published": "2026-12-11T20:24:53+00:00"
   },
   {
    "source": "Financial Times",
@@ -32,12 +338,6 @@ window.LIVE_DATA = {
    "published": "2026-12-11T19:58:43+00:00"
   },
   {
-   "source": "Financial Times",
-   "title": "Ryanair reveals data breach affecting 500,000 customers",
-   "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
-   "published": "2026-12-11T19:55:42+00:00"
-  },
-  {
    "source": "Bloomberg",
    "title": "Jim Chanos Says He\u2019s Short \u2018A Lot of\u2019 Private Equity Companies",
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/jim-chanos-says-he-s-short-a-lot-of-private-equity-companies",
@@ -56,310 +356,10 @@ window.LIVE_DATA = {
    "published": "2026-12-11T19:18:17+00:00"
   },
   {
-   "source": "Financial Times",
-   "title": "US stocks recover after sell-off",
-   "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
-   "published": "2026-12-11T19:09:28+00:00"
-  },
-  {
    "source": "Bloomberg",
    "title": "US Wants More Oil Tankers Through Hormuz, Chris Wright Says",
    "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-wants-more-oil-tankers-going-through-hormuz-energy-boss-says",
    "published": "2026-12-11T19:06:58+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Senate Advances House Stopgap Funding Bill",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/senate-advances-house-stopgap-funding-bill-video",
-   "published": "2026-12-11T19:03:18+00:00"
-  },
-  {
-   "source": "The Economist",
-   "title": "Cover Story newsletter: How Putin\u2019s war is wrecking Russia",
-   "url": "https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia",
-   "published": "2026-12-11T18:55:36+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Revlon Wraps Up $1.5 Billion Loan at One of Year\u2019s Highest Rates",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/revlon-wraps-up-1-5-billion-loan-at-one-of-year-s-highest-rates",
-   "published": "2026-12-11T18:49:06+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Rival buyers circle Melrose as investors hit out at \u00a38.8bn deal",
-   "url": "https://www.ft.com/content/3b0c6efa-1eb4-4539-90a7-a3e40ffcb67e?syn-25a6b1a6=1",
-   "published": "2026-12-11T18:46:49+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Yen Hovers Near Levels Strategists Flag for Intervention Risks",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/yen-hovers-near-levels-strategists-flag-for-intervention-risks",
-   "published": "2026-12-11T18:33:02+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "AI Credit \u2018Bust\u2019 Is Coming Next Year, TD\u2019s Mikkelsen Says",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/ai-credit-bust-is-coming-next-year-td-s-mikkelsen-says",
-   "published": "2026-12-11T18:29:51+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Bessent\u2019s market interventions fade as investors bet against \u2018the house\u2019",
-   "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
-   "published": "2026-12-11T18:20:58+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Executive Dialogue: Financing China\u2019s Transition",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/executive-dialogue-financing-china-s-transition-video",
-   "published": "2026-12-11T18:20:47+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Algo Traders Amplify Bearish Mood in Oil Market as Trading Thins",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/algo-traders-amplify-bearish-mood-in-oil-market-as-trading-thins",
-   "published": "2026-12-11T18:16:47+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "US Backs Latin America Tech Fund to Counter Chinese Influence",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-backs-latin-america-tech-fund-to-counter-chinese-influence",
-   "published": "2026-12-11T18:11:43+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Where to Eat in London When the Christmas Crowds Get Too Much",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/where-to-eat-in-london-this-christmas-video",
-   "published": "2026-12-11T18:11:07+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Space is becoming the next battlefield",
-   "url": "https://www.ft.com/content/8dfe3b7c-74e2-432f-a75c-3bcaea2b20ad?syn-25a6b1a6=1",
-   "published": "2026-12-11T18:08:41+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "John Healey vows to watch UK fuel retailers \u2018like a hawk\u2019",
-   "url": "https://www.ft.com/content/fba8c5b7-1444-4304-bedf-9041e8dc33be?syn-25a6b1a6=1",
-   "published": "2026-12-11T18:00:06+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Healey Tells UK Petrol Pumps to Lower Their Prices as Oil Falls",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/healey-tells-uk-petrol-pumps-to-lower-their-prices-as-oil-falls",
-   "published": "2026-12-11T18:00:00+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Donald Trump Jr\u2019s VC firm receives $94mn loan for first real estate project",
-   "url": "https://www.ft.com/content/d31626ad-c20b-4559-a969-14f50c90600f?syn-25a6b1a6=1",
-   "published": "2026-12-11T17:56:22+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Macron Reverses Course, Says EU Budget Deal Possible in January",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/macron-reverses-course-says-eu-budget-deal-possible-in-january",
-   "published": "2026-12-11T17:55:55+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "US Seizes Plane Canadian Pilot Used to Drop Leaflets Over Havana",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-seizes-plane-canadian-pilot-used-to-drop-leaflets-over-havana",
-   "published": "2026-12-11T17:52:37+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Quantum Space CEO on the Next Space Race",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/quantum-space-ceo-on-the-next-space-race-video",
-   "published": "2026-12-11T17:48:32+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Lonesome dove",
-   "url": "https://www.ft.com/content/425d9200-943d-491e-8b6e-c7b38194a3c3",
-   "published": "2026-12-11T17:42:43+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Odd Lots: Expropriation Is Creating a New Age of State Capitalism",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/expropriation-is-creating-a-new-age-of-state-capitalism-video",
-   "published": "2026-12-11T17:40:42+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Spain Balks at EU Bid to Lift Sanctions on Venezuela\u2019s Rodriguez",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/spain-balks-at-eu-bid-to-lift-sanctions-on-venezuela-s-rodriguez",
-   "published": "2026-12-11T17:38:09+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Senate Advances House Stopgap Bill as US Shutdown Odds Dwindle",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/senate-advances-house-stopgap-bill-as-us-shutdown-odds-dwindle",
-   "published": "2026-12-11T17:32:42+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-video",
-   "published": "2026-12-11T17:23:57+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Says Putin Agrees to \u2018Holiday Ceasefire\u2019 in Phone Call",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-says-putin-agrees-to-holiday-ceasefire-in-phone-call",
-   "published": "2026-12-11T17:16:45+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "In the rough: small vendors burned by collapse of LIV golf league",
-   "url": "https://www.ft.com/content/8a3c4e3a-550d-4aa7-88e9-265d34bfdb58?syn-25a6b1a6=1",
-   "published": "2026-12-11T17:10:32+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Takaichi to lift Japan\u2019s defence spending to $411bn over five years",
-   "url": "https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65?syn-25a6b1a6=1",
-   "published": "2026-12-11T16:58:04+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump-Xi Meeting to Headline G20 in Florida",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/trump-xi-meeting-to-headline-g20-in-florida-video",
-   "published": "2026-12-11T16:45:56+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Lisa Cook\u2019s Lawyer Raises New Concerns Over White House Hearing",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/lisa-cook-s-lawyer-raises-new-concerns-over-white-house-hearing",
-   "published": "2026-12-11T16:44:15+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "2027 to be the hottest year by far, Met predicts",
-   "url": "https://www.ft.com/content/81de9c2d-f018-421b-bef2-82b256e54c60?syn-25a6b1a6=1",
-   "published": "2026-12-11T16:41:21+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Swiss parliament delays crucial vote on UBS capital rules",
-   "url": "https://www.ft.com/content/2dfbad2c-d04b-46cf-a9a1-bece1dd2b144?syn-25a6b1a6=1",
-   "published": "2026-12-11T16:34:28+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "US officials optimistic about post-Netanyahu Israel",
-   "url": "https://www.ft.com/content/eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c?syn-25a6b1a6=1",
-   "published": "2026-12-11T16:23:09+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Inflation and interest rates tracker: see how your country compares",
-   "url": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
-   "published": "2026-12-11T16:14:20+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Lula\u2019s Fiscal Plan Passes With Taxes on Banks, Big Tech Firms",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/brazil-backs-lula-plan-to-curb-spending-tax-banks-and-big-techs",
-   "published": "2026-12-11T16:04:27+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "House Passes Long-Delayed Farm Bill, Keeping E15 Hopes Alive",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/house-passes-long-delayed-farm-bill-keeping-e15-hopes-alive",
-   "published": "2026-12-11T15:57:13+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Home Office refuses to tell universities new visa criteria",
-   "url": "https://www.ft.com/content/97fd8449-b820-4f97-b431-10669b7ae74a?syn-25a6b1a6=1",
-   "published": "2026-12-11T15:55:13+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Dude, where\u2019s my Santa rally?",
-   "url": "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1",
-   "published": "2026-12-11T15:52:09+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Le Pen Drops Premier Ouster Threat, Eases French Budget Path",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/french-premier-counts-on-le-pen-not-ousting-him-over-budget-move",
-   "published": "2026-12-11T15:51:31+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "The Challenges of Investing in India",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-11/the-challenges-of-investing-in-india-video",
-   "published": "2026-12-11T15:43:03+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "UK accounting regulator probes BDO\u2019s audit of Man City",
-   "url": "https://www.ft.com/content/eec53678-c9f3-48f5-af67-23650be14273?syn-25a6b1a6=1",
-   "published": "2026-12-11T15:38:34+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "EU Bans Ex-Russian Soldiers in New Sanctions Package",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/eu-agrees-to-ban-ex-russian-soldiers-in-new-sanctions-package",
-   "published": "2026-12-11T15:34:35+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Italy\u2019s Anti-Meloni Alliance Risks Fracturing Over Ukraine Split",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/italy-s-anti-meloni-alliance-risks-fracturing-over-ukraine-split",
-   "published": "2026-12-11T15:33:22+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Social media platforms should pay for polluting childhood",
-   "url": "https://www.ft.com/content/aedaf384-124c-4232-a5ea-b8a8fbe7f016",
-   "published": "2026-12-11T15:31:44+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Brazil backs \u2018big tech tax\u2019, inflaming US tensions",
-   "url": "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?syn-25a6b1a6=1",
-   "published": "2026-12-11T15:15:22+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "HMRC email blunder reveals higher interest write-off policy",
-   "url": "https://www.ft.com/content/1b374d81-8985-4cdf-86d8-bd8e6a38ad20?syn-25a6b1a6=1",
-   "published": "2026-12-11T15:12:20+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Car bomb kills three senior military officers in Kyiv",
-   "url": "https://www.ft.com/content/793b8c32-a079-46e9-8f2a-df128a1a3c00?syn-25a6b1a6=1",
-   "published": "2026-12-11T14:05:10+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Democrats are flirting with competence",
-   "url": "https://www.ft.com/content/27e40d1b-0dab-4426-a410-e7e925d4fa37?syn-25a6b1a6=1",
-   "published": "2026-12-11T14:00:01+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Oil tumbles to four-month low over Iran peace hopes",
-   "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
-   "published": "2026-12-11T13:33:22+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "What are your top investment tips for 2027?",
-   "url": "https://www.ft.com/content/bb7b1eab-27f8-4f97-b85d-53c0226f832e?syn-25a6b1a6=1",
-   "published": "2026-12-11T12:00:02+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Amphibious homes: the quest to help bolster flood resilience",
-   "url": "https://www.ft.com/content/ba78efc2-21b4-4035-80ed-016a1828116b",
-   "published": "2026-12-11T12:00:02+00:00"
   }
  ],
  "yields": {
@@ -367,14 +367,10 @@ window.LIVE_DATA = {
    "country": "United States",
    "series": "US Treasury par yield curve, 10 Yr",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-   "value": 4.93,
-   "as_of": "2026-12-10",
-   "change_1d_bp": 1.0,
+   "value": 4.88,
+   "as_of": "2026-12-11",
+   "change_1d_bp": -5.0,
    "history": [
-    {
-     "d": "2026-02-25",
-     "v": 4.05
-    },
     {
      "d": "2026-02-26",
      "v": 4.02
@@ -1170,9 +1166,13 @@ window.LIVE_DATA = {
     {
      "d": "2026-12-10",
      "v": 4.93
+    },
+    {
+     "d": "2026-12-11",
+     "v": 4.88
     }
    ],
-   "fetched_at": "2026-12-11T20:43:26+00:00",
+   "fetched_at": "2026-12-12T10:58:46+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1183,10 +1183,6 @@ window.LIVE_DATA = {
    "as_of": "2026-12-10",
    "change_1d_bp": -3.0,
    "history": [
-    {
-     "d": "2026-05-25",
-     "v": 2.9857408352
-    },
     {
      "d": "2026-05-26",
      "v": 3.0303794025
@@ -1760,7 +1756,7 @@ window.LIVE_DATA = {
      "v": 3.2006675018
     }
    ],
-   "fetched_at": "2026-12-11T20:43:27+00:00",
+   "fetched_at": "2026-12-12T10:58:48+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2336,7 +2332,7 @@ window.LIVE_DATA = {
      "v": 5.092
     }
    ],
-   "fetched_at": "2026-12-11T20:43:28+00:00",
+   "fetched_at": "2026-12-12T10:58:49+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2347,10 +2343,6 @@ window.LIVE_DATA = {
    "as_of": "2026-12-10",
    "change_1d_bp": -1.3,
    "history": [
-    {
-     "d": "2026-05-25",
-     "v": 2.686
-    },
     {
      "d": "2026-05-26",
      "v": 2.713
@@ -2892,7 +2884,7 @@ window.LIVE_DATA = {
      "v": 2.681
     }
    ],
-   "fetched_at": "2026-12-11T20:43:30+00:00",
+   "fetched_at": "2026-12-12T10:58:52+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3704,7 +3696,7 @@ window.LIVE_DATA = {
      "v": 3.59
     }
    ],
-   "fetched_at": "2026-12-11T20:43:31+00:00",
+   "fetched_at": "2026-12-12T10:58:52+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -3715,10 +3707,6 @@ window.LIVE_DATA = {
    "as_of": "2026-12-09",
    "change_1d_bp": -2.6,
    "history": [
-    {
-     "d": "2026-05-25",
-     "v": 4.887
-    },
     {
      "d": "2026-05-26",
      "v": 4.917
@@ -4280,7 +4268,7 @@ window.LIVE_DATA = {
      "v": 4.762
     }
    ],
-   "fetched_at": "2026-12-11T20:43:32+00:00",
+   "fetched_at": "2026-12-12T10:58:53+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4313,7 +4301,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-11",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-11T20:43:33+00:00",
+  "fetched_at": "2026-12-12T10:58:54+00:00",
   "error": null,
   "pairs": [
    {
