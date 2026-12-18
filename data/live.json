@@ -1,6 +1,240 @@
 {
- "updated": "2026-12-17T21:07:43+00:00",
+ "updated": "2026-12-18T01:25:38+00:00",
  "news": [
+  {
+   "source": "Bloomberg",
+   "title": "Bondi Terror Attack Report Urges New Push to Tackle Antisemitism",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/bondi-terror-attack-report-urges-new-push-to-tackle-antisemitism",
+   "published": "2026-12-18T00:45:22+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Toyota Looks to China Rivals to Revamp Production",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/toyota-looks-to-china-rivals-to-revamp-production-video",
+   "published": "2026-12-18T00:37:51+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-curbs-on-chip-access-put-banner-year-for-thai-stocks-at-risk",
+   "published": "2026-12-18T00:30:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Sen. Gallego Calls Lutnick Testimony a \u2018Cover-Up\u2019",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/sen-gallego-calls-lutnick-testimony-a-cover-up-video",
+   "published": "2026-12-18T00:20:34+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Rep. Trahan Proposes New Guardrails for Frontier AI",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/rep-trahan-proposes-new-guardrails-for-frontier-ai-video",
+   "published": "2026-12-18T00:18:54+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Lutnick, Senators Point Blame at Tense Hearing",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/balance-of-power-late-edition-12-17-2026-video",
+   "published": "2026-12-18T00:16:15+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Sen. Ricketts Seeks More Testimony on Megaspeed Timeline",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/sen-ricketts-seeks-more-testimony-on-megaspeed-timeline-video",
+   "published": "2026-12-18T00:12:34+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "SMBC Nikko Set to Regain Top Yen Bond Ranking After Six Years",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/smbc-nikko-set-to-regain-top-yen-bond-ranking-after-six-years",
+   "published": "2026-12-18T00:09:03+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Sen. Rounds Questions Lutnick\u2019s Chip Control Timeline",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/sen-rounds-questions-lutnick-s-chip-control-timeline-video",
+   "published": "2026-12-18T00:08:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Philippine Short-End Bonds Set for Catch-Up Rally as Oil Falls",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/philippine-short-end-bonds-set-for-catch-up-rally-as-oil-falls",
+   "published": "2026-12-18T00:00:59+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
+   "published": "2026-12-18T00:00:50+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
+   "published": "2026-12-17T23:47:15+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Japan\u2019s Inflation Picks Up on Electricity Costs Ahead of BOJ",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj",
+   "published": "2026-12-17T23:33:05+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Nvidia Scandal Consumes Washington in Lutnick Hearing, Signaling Rocky AI 2027",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-scandal-consumes-washington-in-lutnick-hearing-signaling-rocky-ai-2027",
+   "published": "2026-12-17T23:28:51+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Australian Migration Declines Further After Government Cutbacks",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/australian-migration-declines-further-after-government-cutbacks",
+   "published": "2026-12-17T23:11:30+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Investors Look Beyond BOJ Hike for Ueda\u2019s Signals on Next Moves",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/investors-look-beyond-boj-hike-for-ueda-s-signals-on-next-moves",
+   "published": "2026-12-17T23:04:06+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Latest Oil Market News and Analysis for Dec. 18",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
+   "published": "2026-12-17T23:01:58+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Hong Kong Finance Elite Snap Up Luxury Homes After Deal Boom",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/hong-kong-finance-elite-snap-up-luxury-homes-after-deal-boom",
+   "published": "2026-12-17T23:00:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "HKMA\u2019s New Yuan Liquidity Facility Faces Cost, Setup Hurdles",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/hkma-s-new-yuan-liquidity-facility-faces-cost-setup-hurdles",
+   "published": "2026-12-17T23:00:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Japan\u2019s Listed Company Count Set for Biggest Drop Since 2013",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-listed-companies-set-for-biggest-decline-since-2013",
+   "published": "2026-12-17T22:50:26+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Bloomberg Businessweek Daily Podcast: Lutnick Faces Senate Panel",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/businessweek-daily-podcast-lutnick-faces-senate-panel-video",
+   "published": "2026-12-17T22:44:09+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Lutnick Diverts Blame to Bessent, Greer in Heated Senate Hearing",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-blames-bessent-greer-in-heated-senate-hearing-video",
+   "published": "2026-12-17T22:28:07+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Nvidia Soars After Lutnick Testimony, Congress Overrides Epstein Bill Veto",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/bloomberg-businessweek-daily-12-17-2026-video",
+   "published": "2026-12-17T22:21:10+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "EY-Parthenon Global Strategist on Geopolitical Outlook",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/ey-parthenon-global-strategist-on-geopolitical-outlook-video",
+   "published": "2026-12-17T22:21:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Asian Stocks Gain as AI Trade Builds, Yen Climbs: Markets Wrap",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+   "published": "2026-12-17T22:19:55+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Cash App owner Block pays nearly $1bn to settle US money laundering probe",
+   "url": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
+   "published": "2026-12-17T22:18:24+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "New York or Nowhere Co-Founder on Growth Strategy",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/new-york-or-nowhere-co-founder-on-growth-strategy-video",
+   "published": "2026-12-17T22:11:03+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/aussie-gains-on-jobs-surprise-risk-on-tone-as-stocks-advance",
+   "published": "2026-12-17T22:10:54+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Big Take: Nvidia Scandal\u2019s Focus Shifts To Washington",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/big-take-nvidia-scandal-s-focus-shifts-to-washington-video",
+   "published": "2026-12-17T22:09:52+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Epstein Victims Sue DOJ After Congress Overrides Trump Veto",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/epstein-victims-sue-doj-after-congress-overrides-trump-veto",
+   "published": "2026-12-17T22:08:47+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Moody\u2019s Cuts Colombia Outlook to Negative as Fiscal Woes Mount",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/moody-s-cuts-colombia-outlook-to-negative-as-fiscal-woes-mount",
+   "published": "2026-12-17T22:01:56+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "How Lab-Grown Diamonds Are Upending Botswana",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-17/how-lab-grown-diamonds-are-upending-botswana-video",
+   "published": "2026-12-17T21:51:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "DOJ Bid to Unmask Anonymous Critics Allowed by Judge for Now",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/doj-bid-to-unmask-anonymous-critics-allowed-by-judge-for-now",
+   "published": "2026-12-17T21:47:51+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "FirstFT: Nasdaq soars as AI optimism returns",
+   "url": "https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1",
+   "published": "2026-12-17T21:43:48+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Democrats Face Pressure to Fix a Housing Crisis With No Easy Solutions",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/democrats-face-pressure-to-fix-a-housing-crisis-with-no-easy-solutions",
+   "published": "2026-12-17T21:31:21+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "New York passes bill targeting Amazon delivery model",
+   "url": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
+   "published": "2026-12-17T21:25:11+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Amazon Faces New Restrictions as New York City Passes Delivery Protection Act",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/new-york-city-passes-bill-targeting-amazon-s-delivery-model",
+   "published": "2026-12-17T21:21:19+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Lutnick Says Nvidia Faces Big Fines If Vetting Fell Short",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-nvidia-risks-penalties-huang-affair-merits-probe",
+   "published": "2026-12-17T21:16:46+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+   "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+   "published": "2026-12-17T21:13:00+00:00"
+  },
   {
    "source": "Financial Times",
    "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
@@ -12,12 +246,6 @@
    "title": "ETFs Just Had Their Biggest Year Ever",
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/etfs-just-had-their-biggest-year-ever",
    "published": "2026-12-17T20:48:01+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Block to pay nearly $1bn to settle US money laundering probe",
-   "url": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
-   "published": "2026-12-17T20:47:51+00:00"
   },
   {
    "source": "Bloomberg",
@@ -48,12 +276,6 @@
    "title": "Senate Has Votes to Override Trump's Veto of Epstein Bill",
    "url": "https://www.bloomberg.com/news/videos/2026-12-17/senate-has-votes-to-override-trump-s-veto-video",
    "published": "2026-12-17T20:36:34+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-   "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
-   "published": "2026-12-17T20:23:54+00:00"
   },
   {
    "source": "Bloomberg",
@@ -135,231 +357,9 @@
   },
   {
    "source": "Bloomberg",
-   "title": "Former US Officials Sue Over Trump\u2019s Move on Security Clearances",
+   "title": "Ex-US Officials Sue Over Trump\u2019s Move on Security Clearances",
    "url": "https://www.bloomberg.com/news/articles/2026-12-17/former-us-officials-sue-over-trump-s-move-on-security-clearances",
    "published": "2026-12-17T18:38:38+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Don\u2019t Abolish the House of Lords",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/opinion-don-t-abolish-the-house-of-lords-video",
-   "published": "2026-12-17T18:32:09+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Lutnick Defends Record on Chip Curbs in Fiery Senate Hearing",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-defends-record-on-chips-in-fiery-senate-hearing-video",
-   "published": "2026-12-17T18:23:55+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Burnham\u2019s ambitions for UK state face test of fiscal reality",
-   "url": "https://www.ft.com/content/f135bd81-fec0-419c-9016-01ff09da88ea?syn-25a6b1a6=1",
-   "published": "2026-12-17T18:23:02+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Nvidia Shares Rally After Lutnick Hearing",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/nvidia-shares-rally-after-lutnick-hearing-video",
-   "published": "2026-12-17T18:22:42+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Romania Foils New Russian Plots Against Defense and Energy Sites",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/romania-foils-new-russian-plots-against-defense-and-energy-sites",
-   "published": "2026-12-17T18:11:50+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Combative Lutnick Defends Record on Chips, China in Senate Hearing",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/combative-lutnick-defends-record-on-chips-china-video",
-   "published": "2026-12-17T18:01:58+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Argentina\u2019s $20 Billion US Swap Line Won\u2019t Fund Bond Buybacks",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/argentina-s-20-billion-us-swap-line-won-t-fund-bond-buybacks",
-   "published": "2026-12-17T18:01:20+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Why Trump\u2019s Board of Peace will fail in Gaza",
-   "url": "https://www.ft.com/content/61c2b439-5694-4df3-bb3c-a8453cad800e",
-   "published": "2026-12-17T17:54:50+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Don\u2019t expect the Lords to go quietly",
-   "url": "https://www.ft.com/content/9b07b531-9202-48b0-b3e6-2184a697a353",
-   "published": "2026-12-17T17:44:43+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Democrats probe Trump DoJ\u2019s \u2018failure\u2019 to investigate Jensen Huang case",
-   "url": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
-   "published": "2026-12-17T17:05:57+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "New FDA Acting Chief Won\u2019t Impose Vaccine Views on Agency",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/fda-acting-chief-says-she-won-t-impose-vaccine-views-on-agency",
-   "published": "2026-12-17T17:04:23+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Democratic Senator Kim Calls on Lutnick to Resign",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/democratic-senator-kim-calls-on-lutnick-to-resign-video",
-   "published": "2026-12-17T17:02:20+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Iranian Who Spied on British Targets Jailed for Nine Years",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/iranian-who-spied-on-british-targets-in-jailed-for-nine-years",
-   "published": "2026-12-17T16:57:53+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "ECB raises interest rates a quarter point to 2.75%",
-   "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-   "published": "2026-12-17T16:47:17+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Burnham\u2019s plea for time and tax rises",
-   "url": "https://www.ft.com/content/32254b5b-fd87-4578-a5ed-f9bc2f54007a?syn-25a6b1a6=1",
-   "published": "2026-12-17T16:45:28+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/petroperu-closes-up-to-2-billion-financing-deal-led-by-jpmorgan-citi",
-   "published": "2026-12-17T16:42:49+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "UK rail fare reform risks \u2018serious overcrowding\u2019 on trains, warn experts",
-   "url": "https://www.ft.com/content/a60a1c7e-c2a6-42b6-a387-1f593c899748?syn-25a6b1a6=1",
-   "published": "2026-12-17T16:36:15+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "US passes bill to ban Chinese cars",
-   "url": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1",
-   "published": "2026-12-17T16:34:39+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Bank of England holds rates steady at 4%",
-   "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
-   "published": "2026-12-17T16:30:36+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Lutnick Hearing Reveals Deepening Rifts in Trump\u2019s Cabinet",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-bessent-wrong-to-blame-megaspeed-delay-on-commerce",
-   "published": "2026-12-17T16:16:04+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Malaysia\u2019s Anwar Says Coalition Intact After Failed Ouster Bid",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/malaysia-s-anwar-says-coalition-intact-after-failed-ouster-bid",
-   "published": "2026-12-17T16:02:37+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Senator Kennedy to Lutnick: So Biden 'Ate Your Homework?'",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/sen-kennedy-to-lutnick-so-biden-ate-your-homework-video",
-   "published": "2026-12-17T15:56:20+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Sen. Kennedy Asks Lutnick: 'So President Biden Ate Your Homework?'",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/kennedy-asks-so-president-biden-ate-your-homework-video",
-   "published": "2026-12-17T15:55:27+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Sen. Tillis Presses Lutnick on H200 License Approvals",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/sen-tillis-presses-lutnick-on-h200-license-approvals-video",
-   "published": "2026-12-17T15:51:05+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "House Overrides Epstein Veto in Republican Rebuke of Trump",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/house-overrides-epstein-veto-in-major-republican-rebuke-of-trump",
-   "published": "2026-12-17T15:47:34+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Foreign Demand for Canadian Government Bonds Sets Record High",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/foreign-demand-for-canadian-government-bonds-sets-record-high",
-   "published": "2026-12-17T15:40:31+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Palace seeks assurances over Burnham plan to replace House of Lords",
-   "url": "https://www.ft.com/content/66596aa5-e3c7-4975-89ef-816f8d5bacee?syn-25a6b1a6=1",
-   "published": "2026-12-17T15:36:40+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Brazil Seeks to Move Master-Linked Liabilities Off BRB Books",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-seeks-to-move-master-linked-liabilities-off-brb-s-books",
-   "published": "2026-12-17T15:25:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Bailey Says BOE 'Can't Rule Out' Rate Hikes in Future",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/bailey-says-boe-can-t-rule-out-rate-hikes-in-future-video",
-   "published": "2026-12-17T15:23:36+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "New Israeli government presses ahead with air strikes and settlements",
-   "url": "https://www.ft.com/content/d24b3dab-4e81-4000-acb9-06745fdebfae?syn-25a6b1a6=1",
-   "published": "2026-12-17T15:22:51+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Lutnick Says Alice Huang Indictment Coming 'Very, Very Soon'",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-says-alice-huang-indictment-coming-very-soon-video",
-   "published": "2026-12-17T15:08:40+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Bessent Was Wrong About Megaspeed, Blacklist Says Lutnick",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/bessent-was-wrong-about-megaspeed-blacklist-lutnick-video",
-   "published": "2026-12-17T15:07:48+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Lutnick Believes Megaspeed Smuggled Chips Into China",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-believes-megaspeed-smuggled-chips-into-china-video",
-   "published": "2026-12-17T15:04:00+00:00"
-  },
-  {
-   "source": "The Economist",
-   "title": "Cartoon: Putin continues to challenge reality",
-   "url": "https://www.economist.com/the-world-this-week/2026/12/17/cartoon-putin-continues-to-challenge-reality",
-   "published": "2026-12-17T15:02:40+00:00"
-  },
-  {
-   "source": "The Economist",
-   "title": "The world this year 2026",
-   "url": "https://www.economist.com/the-world-this-week/2026/12/17/the-world-this-year-2026",
-   "published": "2026-12-17T15:02:40+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Lutnick Calls Export Controls Report 'Bunk, Fake News'",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-calls-export-controls-report-bunk-fake-news-video",
-   "published": "2026-12-17T14:52:20+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "US Commerce Secretary Lutnick\u2019s Opening Statement to Senate Panel",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-17/commerce-secretary-lutnick-s-opening-statement-to-senate-video",
-   "published": "2026-12-17T14:36:20+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@
      "v": 4.99
     }
    ],
-   "fetched_at": "2026-12-17T21:07:45+00:00",
+   "fetched_at": "2026-12-18T01:25:39+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1756,7 +1756,7 @@
      "v": 3.1523735295
     }
    ],
-   "fetched_at": "2026-12-17T21:07:46+00:00",
+   "fetched_at": "2026-12-18T01:25:41+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2332,16 +2332,16 @@
      "v": 4.9374
     }
    ],
-   "fetched_at": "2026-12-17T21:07:47+00:00",
+   "fetched_at": "2026-12-18T01:25:43+00:00",
    "error": null
   },
   "Bank of Japan": {
    "country": "Japan",
    "series": "Japan MoF JGB benchmark yield, 10Y",
    "source_url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/index.htm",
-   "value": 2.614,
-   "as_of": "2026-12-16",
-   "change_1d_bp": -0.7,
+   "value": 2.701,
+   "as_of": "2026-12-17",
+   "change_1d_bp": 8.7,
    "history": [
     {
      "d": "2026-06-01",
@@ -2882,9 +2882,13 @@
     {
      "d": "2026-12-16",
      "v": 2.614
+    },
+    {
+     "d": "2026-12-17",
+     "v": 2.701
     }
    ],
-   "fetched_at": "2026-12-17T21:07:50+00:00",
+   "fetched_at": "2026-12-18T01:25:45+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3696,7 +3700,7 @@
      "v": 3.58
     }
    ],
-   "fetched_at": "2026-12-17T21:07:51+00:00",
+   "fetched_at": "2026-12-18T01:25:46+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4252,7 +4256,7 @@
      "v": 4.762
     }
    ],
-   "fetched_at": "2026-12-17T21:07:51+00:00",
+   "fetched_at": "2026-12-18T01:25:48+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4285,7 +4289,7 @@
   "as_of": "2026-12-17",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-17T21:07:52+00:00",
+  "fetched_at": "2026-12-18T01:25:49+00:00",
   "error": null,
   "pairs": [
    {
