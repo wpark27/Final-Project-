@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19T19:44:52+00:00",
+ "updated": "2026-12-19T22:56:49+00:00",
  "news": [
+  {
+   "source": "Financial Times",
+   "title": "Vance booed by Republican activists as 2028 shadow campaign heats up",
+   "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+   "published": "2026-12-19T22:08:57+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Bangladesh Clashes Leave Seven Dead as Violence Spreads",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/bangladesh-clashes-leave-seven-dead-as-violence-spreads",
+   "published": "2026-12-19T21:34:56+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Three People Survive US Strike on Suspected Drug-Smuggling Boat",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/three-people-survive-us-strike-on-suspected-drug-smuggling-boat",
+   "published": "2026-12-19T20:55:54+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+   "published": "2026-12-19T20:00:00+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "Gensler Sees Office Demand Returning in 2027",
@@ -83,12 +107,6 @@
    "source": "Bloomberg",
    "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
    "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-   "published": "2026-12-19T14:00:00+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
-   "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
    "published": "2026-12-19T14:00:00+00:00"
   },
   {
@@ -342,24 +360,6 @@
    "title": "Affordability, AI and What\u2019s Next for Sen. Jim Justice",
    "url": "https://www.bloomberg.com/news/videos/2026-12-18/affordability-ai-and-what-s-next-for-sen-jim-justice-video",
    "published": "2026-12-18T23:33:20+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Esper Says China Is Getting Access to Advanced US Chips",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/esper-says-china-is-getting-access-to-advanced-us-chips-video",
-   "published": "2026-12-18T23:32:36+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Hill Says Nvidia Chip Investigation Is Not Over",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/hill-says-nvidia-chip-investigation-is-not-over-video",
-   "published": "2026-12-18T23:31:41+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Bloomberg Businessweek Daily Podcast: Tech Drives Broad Rally",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/businessweek-daily-podcast-tech-drives-broad-rally-video",
-   "published": "2026-12-18T23:30:15+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@
      "v": 4.98
     }
    ],
-   "fetched_at": "2026-12-19T19:44:54+00:00",
+   "fetched_at": "2026-12-19T22:56:51+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1756,7 +1756,7 @@
      "v": 3.2139250102
     }
    ],
-   "fetched_at": "2026-12-19T19:44:59+00:00",
+   "fetched_at": "2026-12-19T22:56:52+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2332,7 +2332,7 @@
      "v": 4.9287
     }
    ],
-   "fetched_at": "2026-12-19T19:45:00+00:00",
+   "fetched_at": "2026-12-19T22:56:53+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2884,7 +2884,7 @@
      "v": 2.701
     }
    ],
-   "fetched_at": "2026-12-19T19:45:05+00:00",
+   "fetched_at": "2026-12-19T22:56:55+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3696,7 +3696,7 @@
      "v": 3.58
     }
    ],
-   "fetched_at": "2026-12-19T19:45:05+00:00",
+   "fetched_at": "2026-12-19T22:56:55+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4268,7 +4268,7 @@
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-19T19:45:08+00:00",
+   "fetched_at": "2026-12-19T22:56:57+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4301,7 +4301,7 @@
   "as_of": "2026-12-18",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-19T19:45:08+00:00",
+  "fetched_at": "2026-12-19T22:56:58+00:00",
   "error": null,
   "pairs": [
    {
