@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-19T15:49:45+00:00",
+ "updated": "2026-12-19T19:44:52+00:00",
  "news": [
+  {
+   "source": "Bloomberg",
+   "title": "Gensler Sees Office Demand Returning in 2027",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
+   "published": "2026-12-19T18:33:05+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Pointed! Bloomberg\u2019s Weekly News Quiz For Risk-Takers",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+   "published": "2026-12-19T18:06:37+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Sofar Sounds Looks to Expand Global Concert Footprint",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/sofar-sounds-looks-to-expand-global-concert-footprint-video",
+   "published": "2026-12-19T17:41:45+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump\u2019s Asia Policy, Luigi Mangione Sentenced, \u2018Dunes-Day\u2019 Arrives",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/bloomberg-this-weekend-12-19-2026-video",
+   "published": "2026-12-19T17:20:22+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Esiri Brothers Bring Virginia Woolf to Nigeria",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/esiri-brothers-bring-virginia-woolf-to-nigeria-video",
+   "published": "2026-12-19T17:13:35+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "By The Way: Headlines You May Have Missed",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/by-the-way-headlines-you-may-have-missed",
+   "published": "2026-12-19T16:58:10+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "How Struggling Cities Become Investable Again",
@@ -39,7 +75,7 @@
   },
   {
    "source": "Bloomberg",
-   "title": "Anglo Ordered to Shut Chile Mine For 10 Days After New Spill",
+   "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
    "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
    "published": "2026-12-19T14:01:45+00:00"
   },
@@ -324,42 +360,6 @@
    "title": "Bloomberg Businessweek Daily Podcast: Tech Drives Broad Rally",
    "url": "https://www.bloomberg.com/news/videos/2026-12-18/businessweek-daily-podcast-tech-drives-broad-rally-video",
    "published": "2026-12-18T23:30:15+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
-   "published": "2026-12-18T23:28:20+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Renews Wish to Fire Fed\u2019s Lisa Cook With Report Due Soon",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-renews-wish-to-fire-fed-s-lisa-cook-with-report-due-soon",
-   "published": "2026-12-18T23:25:07+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Michaels CEO on Seasonal Crafts and Analog Experiences",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video",
-   "published": "2026-12-18T23:15:50+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-   "published": "2026-12-18T23:14:46+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Canada, US \u2018Almost There\u2019 on Tariff Deal, Carney Tells CBC",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/canada-us-almost-there-on-tariff-deal-carney-tells-cbc",
-   "published": "2026-12-18T23:00:57+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
-   "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
-   "published": "2026-12-18T22:58:07+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@
      "v": 4.98
     }
    ],
-   "fetched_at": "2026-12-19T15:49:46+00:00",
+   "fetched_at": "2026-12-19T19:44:54+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1756,7 +1756,7 @@
      "v": 3.2139250102
     }
    ],
-   "fetched_at": "2026-12-19T15:49:50+00:00",
+   "fetched_at": "2026-12-19T19:44:59+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2332,7 +2332,7 @@
      "v": 4.9287
     }
    ],
-   "fetched_at": "2026-12-19T15:49:51+00:00",
+   "fetched_at": "2026-12-19T19:45:00+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2884,7 +2884,7 @@
      "v": 2.701
     }
    ],
-   "fetched_at": "2026-12-19T15:49:55+00:00",
+   "fetched_at": "2026-12-19T19:45:05+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3696,7 +3696,7 @@
      "v": 3.58
     }
    ],
-   "fetched_at": "2026-12-19T15:49:55+00:00",
+   "fetched_at": "2026-12-19T19:45:05+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4268,7 +4268,7 @@
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-19T15:49:57+00:00",
+   "fetched_at": "2026-12-19T19:45:08+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4301,7 +4301,7 @@
   "as_of": "2026-12-18",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-19T15:49:57+00:00",
+  "fetched_at": "2026-12-19T19:45:08+00:00",
   "error": null,
   "pairs": [
    {
