@@ -1,6 +1,114 @@
 window.LIVE_DATA = {
- "updated": "2026-12-19T10:39:24+00:00",
+ "updated": "2026-12-19T15:49:45+00:00",
  "news": [
+  {
+   "source": "Bloomberg",
+   "title": "How Struggling Cities Become Investable Again",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video",
+   "published": "2026-12-19T15:04:35+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+   "published": "2026-12-19T15:00:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+   "published": "2026-12-19T14:56:56+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+   "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+   "published": "2026-12-19T14:25:15+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "\u2018Avengers\u2019 and \u2018Dune\u2019 Eye Box Office Records",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video",
+   "published": "2026-12-19T14:17:35+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Zelenskyy Rival Quits With Eye on Ukrainian Presidential Run",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/zelenskyy-rival-quits-with-eye-on-ukrainian-presidential-run",
+   "published": "2026-12-19T14:05:28+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Anglo Ordered to Shut Chile Mine For 10 Days After New Spill",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+   "published": "2026-12-19T14:01:45+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+   "published": "2026-12-19T14:00:00+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
+   "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+   "published": "2026-12-19T14:00:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Burnham Faces Questions Over Sweeping UK Reforms",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
+   "published": "2026-12-19T13:50:36+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Luigi Mangione Sentenced to 35 Years in Prison",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
+   "published": "2026-12-19T13:28:53+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Can Trump Sustain His Embrace of Xi?",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video",
+   "published": "2026-12-19T13:03:07+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "China pulls first screenings of \u2018Dune: Part Three\u2019",
+   "url": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+   "published": "2026-12-19T11:39:02+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Japan to Give Ukraine $3.5 Billion in Budget Aid, Zelenskyy Says",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/japan-to-give-ukraine-3-5-billion-in-budget-aid-zelenskyy-says",
+   "published": "2026-12-19T11:21:49+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Ukraine Says It Struck Ilsky Refinery in Southern Russia",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/ilsky-refinery-in-southern-russia-may-be-on-fire-nasa-data-show",
+   "published": "2026-12-19T11:12:01+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+   "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+   "published": "2026-12-19T11:00:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+   "published": "2026-12-19T10:57:43+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Liberia Backs $5.7 Billion Bea Mountain Deal Despite US Warning",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/liberia-backs-5-7-billion-bea-mountain-deal-despite-us-warning",
+   "published": "2026-12-19T10:21:36+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "Zimbabwe\u2019s CBZ Says It Voluntarily Pulled S. Africa Bank License",
@@ -212,12 +320,6 @@ window.LIVE_DATA = {
    "published": "2026-12-18T23:31:41+00:00"
   },
   {
-   "source": "Financial Times",
-   "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-   "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-   "published": "2026-12-18T23:30:31+00:00"
-  },
-  {
    "source": "Bloomberg",
    "title": "Bloomberg Businessweek Daily Podcast: Tech Drives Broad Rally",
    "url": "https://www.bloomberg.com/news/videos/2026-12-18/businessweek-daily-podcast-tech-drives-broad-rally-video",
@@ -258,108 +360,6 @@ window.LIVE_DATA = {
    "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
    "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
    "published": "2026-12-18T22:58:07+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
-   "published": "2026-12-18T22:57:06+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Paul Dergarabedian on Box Office Outlook for \u201cDunesday\u201d",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/paul-dergarabedian-on-box-office-outlook-for-dunesday-video",
-   "published": "2026-12-18T22:56:20+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Gopuff CEO on Partnership With Influencer IShowSpeed",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/gopuff-ceo-on-partnership-with-influencer-ishowspeed-video",
-   "published": "2026-12-18T22:50:14+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "United Nations Expected to Name Guyanese Diplomat Interim Chief",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/united-nations-expected-to-name-guyanese-diplomat-interim-chief",
-   "published": "2026-12-18T22:45:52+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
-   "published": "2026-12-18T22:42:28+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Closing Out 2026, Riding Out Volatility, \u2018Cash-Maxxxing\u2019",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-money-12-18-2026-video",
-   "published": "2026-12-18T22:37:50+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Goldman\u2019s Top Analysts on Why They Expect Lower Inflation in 2027",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027",
-   "published": "2026-12-18T22:25:39+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
-   "url": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1",
-   "published": "2026-12-18T22:25:29+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Refers to China as Top Chipmaker in Slight to Taiwan",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-refers-to-china-as-top-chipmaker-in-slight-to-taiwan",
-   "published": "2026-12-18T22:19:43+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
-   "published": "2026-12-18T22:19:41+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Magnolia Bakery's Recipe for Success",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/magnolia-bakery-s-recipe-for-success-video",
-   "published": "2026-12-18T22:17:14+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Brings Bessent, Lutnick in for \u2018Unity\u2019 Meeting Amid Feud",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-brings-bessent-lutnick-in-for-unity-meeting-amid-feud",
-   "published": "2026-12-18T22:16:54+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us",
-   "published": "2026-12-18T22:02:06+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Japan's Trillion Dollar Asset Manager: Masters in Business with Shawn Lytle",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/masters-in-business-with-shawn-lytle-video",
-   "published": "2026-12-18T22:01:08+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Floats Potential Meeting With North Korea\u2019s Kim Next Year",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-floats-potential-meeting-with-north-korea-s-kim-next-year",
-   "published": "2026-12-18T21:58:01+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Rubio Leans Against Running in 2028 If Vance Seeks Nod",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/rubio-leans-against-running-in-2028-if-vance-seeks-nod-video",
-   "published": "2026-12-18T21:56:21+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "US Stocks Extend Gains on AI Optimism",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-businessweek-daily-12-18-2026-video",
-   "published": "2026-12-18T21:49:15+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@ window.LIVE_DATA = {
      "v": 4.98
     }
    ],
-   "fetched_at": "2026-12-19T10:39:26+00:00",
+   "fetched_at": "2026-12-19T15:49:46+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1756,7 +1756,7 @@ window.LIVE_DATA = {
      "v": 3.2139250102
     }
    ],
-   "fetched_at": "2026-12-19T10:39:28+00:00",
+   "fetched_at": "2026-12-19T15:49:50+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2332,7 +2332,7 @@ window.LIVE_DATA = {
      "v": 4.9287
     }
    ],
-   "fetched_at": "2026-12-19T10:39:31+00:00",
+   "fetched_at": "2026-12-19T15:49:51+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2884,7 +2884,7 @@ window.LIVE_DATA = {
      "v": 2.701
     }
    ],
-   "fetched_at": "2026-12-19T10:39:33+00:00",
+   "fetched_at": "2026-12-19T15:49:55+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3696,7 +3696,7 @@ window.LIVE_DATA = {
      "v": 3.58
     }
    ],
-   "fetched_at": "2026-12-19T10:39:33+00:00",
+   "fetched_at": "2026-12-19T15:49:55+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4268,7 +4268,7 @@ window.LIVE_DATA = {
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-19T10:39:34+00:00",
+   "fetched_at": "2026-12-19T15:49:57+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4301,7 +4301,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-18",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-19T10:39:35+00:00",
+  "fetched_at": "2026-12-19T15:49:57+00:00",
   "error": null,
   "pairs": [
    {
