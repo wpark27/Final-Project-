@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-20T01:49:33+00:00",
+ "updated": "2026-12-20T07:55:58+00:00",
  "news": [
+  {
+   "source": "Bloomberg",
+   "title": "Ukraine Forces Attack Crimea Bridge for the Second Time in Days",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/ukraine-forces-attack-crimea-bridge-for-the-second-time-in-days",
+   "published": "2026-12-20T07:24:19+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Essar Ports Wins Bid for $867-Million India Logistics Hub",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
+   "published": "2026-12-20T05:20:28+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Gratitude doesn\u2019t have to be a platitude",
+   "url": "https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:11+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Foie gras, turkey and politics: France gears up for divisive Christmas",
+   "url": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:11+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
+   "url": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:11+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Can social care in the Scottish Borders offer a model for Andy Burnham?",
+   "url": "https://www.ft.com/content/792291d3-82b2-4286-82ef-129d3ff0767f?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:11+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "National Theatre\u00a0should try on Wall Street\u2019s methods as well as its money",
+   "url": "https://www.ft.com/content/3156b623-130f-4dc9-ab7d-fd71545e9d05?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:11+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
+   "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:11+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "How Iran fought back",
+   "url": "https://ig.ft.com/iran-fightback?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:02+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Year in a word: P(doom)",
+   "url": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:02+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Sovereign wealth funds review UK property investments ahead of new tax",
+   "url": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:02+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Made in China: homegrown luxury brands challenge Europe\u2019s old guard",
+   "url": "https://www.ft.com/content/4a77ed08-2961-45e9-9da5-51ab0013adcb?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:02+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "India\u2019s data centre backlash",
+   "url": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:02+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Who wants to be Ukraine\u2019s ambassador to Washington?",
+   "url": "https://www.ft.com/content/85828544-660c-428b-b5a5-9d38202e6a82?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:02+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Europe warned of threat to tax revenues from AI revolution",
+   "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:02+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Only one-third of English schools have meaningful AI policies",
+   "url": "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee?syn-25a6b1a6=1",
+   "published": "2026-12-20T05:00:02+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Hong Kong\u2019s IPO Boom Loses Steam With 600 Deals in Waiting",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+   "published": "2026-12-20T01:00:00+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "Japan Lays Groundwork for Revival of Its Tiny\u00a0Options Market",
@@ -258,108 +360,6 @@
    "title": "Be a Buffett of ideas",
    "url": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
    "published": "2026-12-19T05:00:30+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Anthropic analysts take many paths to non-enlightenment",
-   "url": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1",
-   "published": "2026-12-19T05:00:30+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "What kids can learn from their first side hustle",
-   "url": "https://www.ft.com/content/8696804e-3dbb-4fcf-95be-7a858c98c3cc?syn-25a6b1a6=1",
-   "published": "2026-12-19T05:00:21+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Deadly factory blast tests Serbia\u2019s fragile transition of power",
-   "url": "https://www.ft.com/content/2cd696cd-ea9e-4917-92fb-58f24a3dfa12?syn-25a6b1a6=1",
-   "published": "2026-12-19T05:00:21+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "The big cultural quiz of 2026",
-   "url": "https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1",
-   "published": "2026-12-19T05:00:20+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Santa\u2019s satanic little helpers",
-   "url": "https://www.ft.com/content/ac6314f7-d971-48f9-b137-01117fb2d9f4",
-   "published": "2026-12-19T05:00:20+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Could Christmas toys of yesteryear beat the stock market?",
-   "url": "https://www.ft.com/content/5634a936-15de-4ae7-b988-a84120acdf24?syn-25a6b1a6=1",
-   "published": "2026-12-19T05:00:20+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "A safe space for Christmas: inside Burnham\u2019s drive to end rough sleeping",
-   "url": "https://www.ft.com/content/631f7817-301f-4ef1-9022-3be875a38d72?syn-25a6b1a6=1",
-   "published": "2026-12-19T05:00:13+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "How AI is warping the job market for software developers",
-   "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1",
-   "published": "2026-12-19T05:00:13+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Avanti! The radical reinvention of Venezia FC",
-   "url": "https://www.ft.com/content/e4807c7e-9a92-4e95-8c56-434517983316",
-   "published": "2026-12-19T05:00:12+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "First Brands\u2019 Trustee Objects to Weil\u2019s $165 Million Fees",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
-   "published": "2026-12-19T03:45:46+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
-   "published": "2026-12-19T02:11:55+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Blackstone Mortgage Trust Foreclosing on Debt of NYC\u2019s Terminal Warehouse",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
-   "published": "2026-12-19T01:42:53+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI\u2019s Year in Review",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
-   "published": "2026-12-19T00:12:55+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
-   "published": "2026-12-18T23:56:31+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
-   "url": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
-   "published": "2026-12-18T23:46:30+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Senate Prepares to Work Through Weekend",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-18/balance-of-power-late-edition-12-18-2026-video",
-   "published": "2026-12-18T23:36:05+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump\u2019s Foreign Student Ban Sent Back to Judge for Fresh Review",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-s-foreign-student-ban-sent-back-to-judge-for-fresh-review",
-   "published": "2026-12-18T23:35:34+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@
      "v": 4.98
     }
    ],
-   "fetched_at": "2026-12-20T01:49:35+00:00",
+   "fetched_at": "2026-12-20T07:55:59+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1752,7 +1752,7 @@
      "v": 3.2139250102
     }
    ],
-   "fetched_at": "2026-12-20T01:49:45+00:00",
+   "fetched_at": "2026-12-20T07:56:03+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2324,7 +2324,7 @@
      "v": 4.9287
     }
    ],
-   "fetched_at": "2026-12-20T01:49:46+00:00",
+   "fetched_at": "2026-12-20T07:56:03+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2872,7 +2872,7 @@
      "v": 2.701
     }
    ],
-   "fetched_at": "2026-12-20T01:49:48+00:00",
+   "fetched_at": "2026-12-20T07:56:07+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3684,7 +3684,7 @@
      "v": 3.58
     }
    ],
-   "fetched_at": "2026-12-20T01:49:48+00:00",
+   "fetched_at": "2026-12-20T07:56:07+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4252,7 +4252,7 @@
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-20T01:49:49+00:00",
+   "fetched_at": "2026-12-20T07:56:08+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4285,7 +4285,7 @@
   "as_of": "2026-12-18",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-20T01:49:50+00:00",
+  "fetched_at": "2026-12-20T07:56:09+00:00",
   "error": null,
   "pairs": [
    {
