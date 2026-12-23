@@ -1,9 +1,201 @@
 window.LIVE_DATA = {
- "updated": "2026-12-23T14:50:27+00:00",
+ "updated": "2026-12-23T20:35:41+00:00",
  "news": [
   {
    "source": "Bloomberg",
-   "title": "Radiant World Boss Fails to Lift Asset Freeze in Fraud Claim",
+   "title": "UN General Assembly Appoints Interim Chief as Guterres Departs",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/un-general-assembly-appoints-interim-chief-as-guterres-departs",
+   "published": "2026-12-23T20:22:27+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
+   "published": "2026-12-23T20:19:34+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Pension Funds Warn Cyber Spending Will Eat Into Company Profits",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits",
+   "published": "2026-12-23T20:00:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "KKR\u2019s $250 Million DOJ Antitrust Settlement Draws Judge Scrutiny",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/kkr-s-250-million-doj-antitrust-settlement-draws-judge-scrutiny",
+   "published": "2026-12-23T19:44:37+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Data Centers More Than Just for AI: Cato\u2019s Huddleston",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/data-centers-more-than-just-for-ai-cato-s-huddleston-video",
+   "published": "2026-12-23T19:39:49+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
+   "url": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
+   "published": "2026-12-23T19:28:30+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump Enters His Lame Duck Era: Big Take Podcast",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/trump-enters-his-lame-duck-era-big-take-podcast",
+   "published": "2026-12-23T19:27:39+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
+   "published": "2026-12-23T18:53:05+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "A Stunning Report About How Anthropic Really Works",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
+   "published": "2026-12-23T18:35:34+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Top Democrats Launch Probe Into Interior Department Shakeup",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/top-democrats-launch-probe-into-interior-department-shakeup",
+   "published": "2026-12-23T17:59:56+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Pepper International CEO Sees Bumpy Ride for Markets",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/pepper-international-ceo-sees-bumpy-ride-for-markets-video",
+   "published": "2026-12-23T17:53:56+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "US new home sales fall to four-year low",
+   "url": "https://www.ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd?syn-25a6b1a6=1",
+   "published": "2026-12-23T17:53:36+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Lula Taps Allies for Key Ministries With an Eye on Succession",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/lula-taps-ally-as-energy-minister-amid-rare-earth-ambitions",
+   "published": "2026-12-23T17:40:56+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Lennar Eyes Worst Year Since 2008 as Housing Recovery Stalls",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/lennar-eyes-worst-year-since-2008-as-housing-recovery-stalls",
+   "published": "2026-12-23T17:24:55+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries",
+   "published": "2026-12-23T17:21:47+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Nigerian Ruling Puts Atiku Presidential Bid at Risk, Punch Says",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/nigerian-ruling-puts-atiku-presidential-bid-at-risk-punch-says",
+   "published": "2026-12-23T17:18:24+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Nissan turns to rivals Toyota and Honda in fight for survival",
+   "url": "https://www.ft.com/content/969f83e4-d13e-40aa-a983-566466e95b6f?syn-25a6b1a6=1",
+   "published": "2026-12-23T17:17:07+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Oaktree Braces for the Biggest Junk Maturity Wall It\u2019s Ever Seen",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/oaktree-braces-for-the-biggest-junk-maturity-wall-it-s-ever-seen",
+   "published": "2026-12-23T17:10:02+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "What Makes A \"Nollywood\" Film?",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/what-makes-a-nollywood-film-video",
+   "published": "2026-12-23T17:09:52+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump Signals Doubts Over Chip Curbs as China Weighs Retaliation",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation",
+   "published": "2026-12-23T16:45:49+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Tax the Rich? Why Governments Are Raising Taxes on Second Homes",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/why-many-cities-are-taxing-people-with-second-homes-video",
+   "published": "2026-12-23T16:09:14+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Private Credit Lenders Brace for More Defaults",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video",
+   "published": "2026-12-23T16:05:38+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "High PCE inflation reinforces hawkish Fed stance",
+   "url": "https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
+   "published": "2026-12-23T15:53:20+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Warren Asks Watchdog to Review Integrity of Statistical Agencies",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/warren-asks-watchdog-to-review-integrity-of-statistical-agencies",
+   "published": "2026-12-23T15:35:17+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Healthcare Spending is The Leading Driver of Income Inequality Says Cooper",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/health-care-costs-fuel-affordability-squeeze-video",
+   "published": "2026-12-23T15:29:02+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "France Brings Forward Presidential Election to April 11, 25",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-23/france-brings-forward-presidential-election-to-april-11-and-25",
+   "published": "2026-12-23T15:19:32+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "KB Home Falls on Outlook, MP Materials Rallies | Stock Movers",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/stock-movers-kb-home-mp-materials-spacex-video",
+   "published": "2026-12-23T15:18:37+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump Facing a `Big Mess' If China Retaliates on Chips",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/trump-in-a-bind-over-chip-exports-to-china-video",
+   "published": "2026-12-23T14:58:11+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Bostic Says Fed Could Hike Rates 2-3 More Times",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-23/bostic-says-fed-could-hike-rates-2-3-more-times-video",
+   "published": "2026-12-23T14:48:06+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Russian strikes pummel Ukraine ahead of Trump\u2019s Christmas truce",
+   "url": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
+   "published": "2026-12-23T14:37:33+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "In tomorrow\u2019s markets, what will abide?",
+   "url": "https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1",
+   "published": "2026-12-23T14:34:42+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Bank of Japan to stick with quarterly rate rises for now",
+   "url": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
+   "published": "2026-12-23T14:30:06+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Judge Sees Strong Case of Fraud Involving Radiant World",
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/radiant-world-boss-fails-to-lift-asset-freeze-in-fraud-claim",
    "published": "2026-12-23T14:28:38+00:00"
   },
@@ -24,6 +216,12 @@ window.LIVE_DATA = {
    "title": "US Consumer Spending Rises Ahead of Holidays",
    "url": "https://www.bloomberg.com/news/videos/2026-12-23/us-consumer-spending-rises-ahead-of-holidays-video",
    "published": "2026-12-23T14:08:27+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "UK appoints diplomat Alex Ellis to lead EU reset",
+   "url": "https://www.ft.com/content/8618f5c0-cad6-4e88-bdfb-077e59f300ad?syn-25a6b1a6=1",
+   "published": "2026-12-23T14:00:06+00:00"
   },
   {
    "source": "Bloomberg",
@@ -57,13 +255,13 @@ window.LIVE_DATA = {
   },
   {
    "source": "Bloomberg",
-   "title": "Brazil Police Probe Plans for Violence Around Lula Inauguration",
+   "title": "Brazil Police Probe Violence Plans Around Lula Inauguration",
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/brazil-police-probe-plans-for-violence-around-lula-inauguration",
    "published": "2026-12-23T13:25:35+00:00"
   },
   {
    "source": "Bloomberg",
-   "title": "US Stock Futures Steady as Core PCE Inflation Print Cools",
+   "title": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers",
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
    "published": "2026-12-23T13:22:28+00:00"
   },
@@ -162,204 +360,6 @@ window.LIVE_DATA = {
    "title": "Italy\u2019s Opposition Plans \u20ac10 Minimum Wage, Income Tax Overhaul",
    "url": "https://www.bloomberg.com/news/articles/2026-12-23/italy-s-opposition-plans-10-minimum-wage-income-tax-overhaul",
    "published": "2026-12-23T11:09:12+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
-   "url": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
-   "published": "2026-12-23T11:00:02+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "The battle that could decide Yemen\u2019s future",
-   "url": "https://www.ft.com/content/25dc66ad-2f89-4e09-b119-9bf270186318?syn-25a6b1a6=1",
-   "published": "2026-12-23T11:00:02+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Putin\u2019s War in Ukraine Shows No Sign of Ending Despite Holiday Ceasefires",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/putin-s-war-in-ukraine-shows-no-sign-of-ending-despite-holiday-ceasefires",
-   "published": "2026-12-23T10:59:01+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "EU, Israel Agree on Road Map to Mend Ties After Netanyahu\u2019s Exit",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/eu-israel-agree-on-road-map-to-mend-ties-after-netanyahu-s-exit",
-   "published": "2026-12-23T10:54:47+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "FirstFT: Anthropic\u2019s AI agent guardrails are insufficient, study warns",
-   "url": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
-   "published": "2026-12-23T10:38:42+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Turkey Weighs Paying Whistleblowers to Prevent New Fund Scandals",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/turkey-weighs-paying-whistleblowers-to-prevent-new-fund-scandals",
-   "published": "2026-12-23T10:28:00+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "MoD admits review of fake C4 purchases excluded most contracts",
-   "url": "https://www.ft.com/content/e48c07b2-cc9e-49f2-8351-312f2fe1ba2f?syn-25a6b1a6=1",
-   "published": "2026-12-23T10:18:39+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Incoming House Chair Warns Trump Allies to Preserve Records",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/incoming-house-chair-warns-trump-allies-to-preserve-records",
-   "published": "2026-12-23T09:45:00+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Trump says \u2018no immediate plan\u2019 to take new military action in Iran with Israel",
-   "url": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
-   "published": "2026-12-23T09:39:52+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "European Stocks Extend Gains as Oil\u2019s Pullback Boosts Cyclicals",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil",
-   "published": "2026-12-23T08:22:36+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "President Trump Signals Skepticism over US Chip Curbs | Daybreak Europe 12/23/2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/daybreak-europe-12-23-2026-video",
-   "published": "2026-12-23T08:05:29+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "European Gas Drops as US Rules Out Immediate Strike on Iran",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
-   "published": "2026-12-23T07:51:04+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Toyota makes more hybrids than petrol cars for first time",
-   "url": "https://www.ft.com/content/3c6ab2ff-3239-46b0-8071-4d15968aff02?syn-25a6b1a6=1",
-   "published": "2026-12-23T07:31:55+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Malaysia Defense Minister Resigns After Party Exits Cabinet",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/malaysia-defense-minister-resigns-following-party-s-cabinet-exit",
-   "published": "2026-12-23T07:27:06+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Big Chinese Regions Ask More of Workers to Fund Health Benefits",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/big-chinese-regions-ask-more-of-workers-to-fund-health-benefits",
-   "published": "2026-12-23T06:58:22+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "FTSE 100 Live Updates: UK Stocks to Extend Rise and Dodge Tech Weakness",
-   "url": "https://www.bloomberg.com/news/live-blog/2026-12-23/ftse-100-live-updates-pound-bonds-ai-stocks-bitcoin-what-s-moving-uk-markets-right-now-markets-today",
-   "published": "2026-12-23T06:56:02+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Efron: Eisenkot Has Opportunity to Reset US-Israel Ties",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/efron-eisenkot-has-opportunity-to-reset-us-israel-ties-video",
-   "published": "2026-12-23T06:54:26+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Dubai Developer Azizi Said to Explore $900M Financing",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/dubai-developer-azizi-said-to-explore-900m-financing-video",
-   "published": "2026-12-23T06:51:58+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Philippine Congress Approves Sotto as New Vice President After Duterte Ouster",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/philippine-congress-approves-sotto-as-new-vice-president-after-duterte-ouster",
-   "published": "2026-12-23T06:33:50+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Seychelles Central Bank Holds Key Interest Rate at 1.75% for 1Q",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/seychelles-central-bank-holds-key-interest-rate-at-1-75-for-1q",
-   "published": "2026-12-23T06:32:50+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Looking back at our 2026 predictions",
-   "url": "https://www.ft.com/content/7f96e45d-efb8-495e-a2c6-3e523a57a58a?syn-25a6b1a6=1",
-   "published": "2026-12-23T06:30:02+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Yen Watchers Divided on Prospect for Currency to Rebound in 2027",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/yen-watchers-divided-on-prospect-for-currency-to-rebound-in-2027",
-   "published": "2026-12-23T06:22:52+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Thailand Presses Russia Over Thais Believed Enlisted for War",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/thailand-presses-russia-over-thais-believed-recruited-for-war",
-   "published": "2026-12-23T06:21:37+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Europe\u2019s Defense Firms Face a Costly Choice Between US and China",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/europe-s-defense-firms-face-a-costly-choice-between-us-and-china",
-   "published": "2026-12-23T06:15:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Meets Eisenkot, Says No Immediate Plan to Hit Iran",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/trump-meets-eisenkot-says-no-immediate-plan-to-hit-iran-video",
-   "published": "2026-12-23T06:01:47+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Swiss Stocks Are Getting Expensive, Testing Their Haven Appeal",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/swiss-stocks-are-getting-expensive-testing-their-haven-appeal",
-   "published": "2026-12-23T06:00:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Burnham Leaves UK AI Skeptics Waiting for a Political Champion",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/burnham-leaves-uk-ai-skeptics-waiting-for-a-political-champion",
-   "published": "2026-12-23T06:00:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Russia Mounts Massive Attack on Kyiv Before Truce Due to Start",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/russia-mounts-massive-attack-on-kyiv-a-day-before-holiday-truce",
-   "published": "2026-12-23T05:59:59+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Afghanistan Says Pakistan Strike Kills 12 as Tensions Climb",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb",
-   "published": "2026-12-23T05:55:23+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Bank of England to raise rates in February and then pause in a central scenario",
-   "url": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
-   "published": "2026-12-23T05:30:02+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Poland Warns Citizens to Brace for Disruption From Cyberattacks",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/poland-warns-citizens-to-brace-for-disruption-from-cyberattacks",
-   "published": "2026-12-23T05:30:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Ex-Central Bank Chief Will Become Serbia\u2019s Premier, Report Says",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-23/former-serbia-central-bank-chief-soskic-named-pm-designate-n1",
-   "published": "2026-12-23T05:16:06+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Louis Vuitton Faces Sales Drop in China",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video",
-   "published": "2026-12-23T05:14:17+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@ window.LIVE_DATA = {
      "v": 5.02
     }
    ],
-   "fetched_at": "2026-12-23T14:50:29+00:00",
+   "fetched_at": "2026-12-23T20:35:43+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1752,7 +1752,7 @@ window.LIVE_DATA = {
      "v": 3.2798342713
     }
    ],
-   "fetched_at": "2026-12-23T14:51:01+00:00",
+   "fetched_at": "2026-12-23T20:35:45+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2316,7 +2316,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2026-12-23T14:51:02+00:00",
+   "fetched_at": "2026-12-23T20:35:45+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2864,7 +2864,7 @@ window.LIVE_DATA = {
      "v": 2.754
     }
    ],
-   "fetched_at": "2026-12-23T14:51:04+00:00",
+   "fetched_at": "2026-12-23T20:35:48+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3676,7 +3676,7 @@ window.LIVE_DATA = {
      "v": 3.73
     }
    ],
-   "fetched_at": "2026-12-23T14:51:05+00:00",
+   "fetched_at": "2026-12-23T20:35:49+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4232,7 +4232,7 @@ window.LIVE_DATA = {
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-23T14:51:06+00:00",
+   "fetched_at": "2026-12-23T20:35:49+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4262,23 +4262,19 @@ window.LIVE_DATA = {
   "note": "Set ACLED_EMAIL / ACLED_PASSWORD (free ACLED account) to enable conflict event counts."
  },
  "fx": {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-23T14:51:06+00:00",
+  "fetched_at": "2026-12-23T20:35:50+00:00",
   "error": null,
   "pairs": [
    {
     "pair": "EUR/USD",
     "base": "EUR",
     "quote": "USD",
-    "rate": 1.069,
-    "change_pct": -0.16,
+    "rate": 1.0678,
+    "change_pct": -0.11,
     "history": [
-     {
-      "d": "2026-09-24",
-      "v": 1.1367
-     },
      {
       "d": "2026-09-25",
       "v": 1.1403
@@ -4530,6 +4526,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-22",
       "v": 1.069
+     },
+     {
+      "d": "2026-12-23",
+      "v": 1.0678
      }
     ]
    },
@@ -4537,13 +4537,9 @@ window.LIVE_DATA = {
     "pair": "GBP/USD",
     "base": "GBP",
     "quote": "USD",
-    "rate": 1.27857,
-    "change_pct": 0.0,
+    "rate": 1.276204,
+    "change_pct": -0.19,
     "history": [
-     {
-      "d": "2026-09-24",
-      "v": 1.321959
-     },
      {
       "d": "2026-09-25",
       "v": 1.325237
@@ -4795,6 +4791,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-22",
       "v": 1.27857
+     },
+     {
+      "d": "2026-12-23",
+      "v": 1.276204
      }
     ]
    },
@@ -4802,13 +4802,9 @@ window.LIVE_DATA = {
     "pair": "USD/JPY",
     "base": "USD",
     "quote": "JPY",
-    "rate": 161.683817,
-    "change_pct": 0.04,
+    "rate": 161.762502,
+    "change_pct": 0.05,
     "history": [
-     {
-      "d": "2026-09-24",
-      "v": 158.854579
-     },
      {
       "d": "2026-09-25",
       "v": 157.590108
@@ -5060,6 +5056,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-22",
       "v": 161.683817
+     },
+     {
+      "d": "2026-12-23",
+      "v": 161.762502
      }
     ]
    },
@@ -5067,13 +5067,9 @@ window.LIVE_DATA = {
     "pair": "USD/CHF",
     "base": "USD",
     "quote": "CHF",
-    "rate": 0.865014,
-    "change_pct": -0.16,
+    "rate": 0.866173,
+    "change_pct": 0.13,
     "history": [
-     {
-      "d": "2026-09-24",
-      "v": 0.827747
-     },
      {
       "d": "2026-09-25",
       "v": 0.828291
@@ -5325,6 +5321,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-22",
       "v": 0.865014
+     },
+     {
+      "d": "2026-12-23",
+      "v": 0.866173
      }
     ]
    },
@@ -5332,13 +5332,9 @@ window.LIVE_DATA = {
     "pair": "USD/CAD",
     "base": "USD",
     "quote": "CAD",
-    "rate": 1.435454,
-    "change_pct": -0.4,
+    "rate": 1.438097,
+    "change_pct": 0.18,
     "history": [
-     {
-      "d": "2026-09-24",
-      "v": 1.411718
-     },
      {
       "d": "2026-09-25",
       "v": 1.414277
@@ -5590,6 +5586,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-22",
       "v": 1.435454
+     },
+     {
+      "d": "2026-12-23",
+      "v": 1.438097
      }
     ]
    },
@@ -5597,13 +5597,9 @@ window.LIVE_DATA = {
     "pair": "AUD/USD",
     "base": "AUD",
     "quote": "USD",
-    "rate": 0.649532,
-    "change_pct": 0.2,
+    "rate": 0.649632,
+    "change_pct": 0.02,
     "history": [
-     {
-      "d": "2026-09-24",
-      "v": 0.702664
-     },
      {
       "d": "2026-09-25",
       "v": 0.703021
@@ -5855,6 +5851,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-22",
       "v": 0.649532
+     },
+     {
+      "d": "2026-12-23",
+      "v": 0.649632
      }
     ]
    },
@@ -5862,13 +5862,9 @@ window.LIVE_DATA = {
     "pair": "USD/CNY",
     "base": "USD",
     "quote": "CNY",
-    "rate": 6.706455,
-    "change_pct": 0.03,
+    "rate": 6.703034,
+    "change_pct": -0.05,
     "history": [
-     {
-      "d": "2026-09-24",
-      "v": 6.712589
-     },
      {
       "d": "2026-09-25",
       "v": 6.713233
@@ -6120,6 +6116,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-22",
       "v": 6.706455
+     },
+     {
+      "d": "2026-12-23",
+      "v": 6.703034
      }
     ]
    },
@@ -6127,13 +6127,9 @@ window.LIVE_DATA = {
     "pair": "USD/INR",
     "base": "USD",
     "quote": "INR",
-    "rate": 92.794668,
-    "change_pct": 0.45,
+    "rate": 92.849785,
+    "change_pct": 0.06,
     "history": [
-     {
-      "d": "2026-09-24",
-      "v": 95.959796
-     },
      {
       "d": "2026-09-25",
       "v": 95.817329
@@ -6385,6 +6381,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-22",
       "v": 92.794668
+     },
+     {
+      "d": "2026-12-23",
+      "v": 92.849785
      }
     ]
    },
@@ -6392,13 +6392,9 @@ window.LIVE_DATA = {
     "pair": "EUR/GBP",
     "base": "EUR",
     "quote": "GBP",
-    "rate": 0.83609,
-    "change_pct": -0.16,
+    "rate": 0.8367,
+    "change_pct": 0.07,
     "history": [
-     {
-      "d": "2026-09-24",
-      "v": 0.85986
-     },
      {
       "d": "2026-09-25",
       "v": 0.86045
@@ -6650,6 +6646,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-22",
       "v": 0.83609
+     },
+     {
+      "d": "2026-12-23",
+      "v": 0.8367
      }
     ]
    },
@@ -6657,13 +6657,9 @@ window.LIVE_DATA = {
     "pair": "EUR/JPY",
     "base": "EUR",
     "quote": "JPY",
-    "rate": 172.84,
-    "change_pct": -0.12,
+    "rate": 172.73,
+    "change_pct": -0.06,
     "history": [
-     {
-      "d": "2026-09-24",
-      "v": 180.57
-     },
      {
       "d": "2026-09-25",
       "v": 179.7
@@ -6915,6 +6911,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-22",
       "v": 172.84
+     },
+     {
+      "d": "2026-12-23",
+      "v": 172.73
      }
     ]
    },
@@ -6922,13 +6922,9 @@ window.LIVE_DATA = {
     "pair": "EUR/CHF",
     "base": "EUR",
     "quote": "CHF",
-    "rate": 0.9247,
-    "change_pct": -0.32,
+    "rate": 0.9249,
+    "change_pct": 0.02,
     "history": [
-     {
-      "d": "2026-09-24",
-      "v": 0.9409
-     },
      {
       "d": "2026-09-25",
       "v": 0.9445
@@ -7180,6 +7176,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-22",
       "v": 0.9247
+     },
+     {
+      "d": "2026-12-23",
+      "v": 0.9249
      }
     ]
    },
@@ -7187,13 +7187,9 @@ window.LIVE_DATA = {
     "pair": "USD/SEK",
     "base": "USD",
     "quote": "SEK",
-    "rate": 10.528999,
-    "change_pct": 0.24,
+    "rate": 10.510863,
+    "change_pct": -0.17,
     "history": [
-     {
-      "d": "2026-09-24",
-      "v": 9.909827
-     },
      {
       "d": "2026-09-25",
       "v": 9.900903
@@ -7445,6 +7441,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-22",
       "v": 10.528999
+     },
+     {
+      "d": "2026-12-23",
+      "v": 10.510863
      }
     ]
    }
