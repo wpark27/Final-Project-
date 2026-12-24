@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-24T16:22:40+00:00",
+ "updated": "2026-12-24T21:57:01+00:00",
  "news": [
+  {
+   "source": "Bloomberg",
+   "title": "Bloomberg News Now",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+   "published": "2026-12-24T20:00:49+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/balance-of-power-12-24-2026-video",
+   "published": "2026-12-24T19:52:43+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
+   "published": "2026-12-24T19:06:12+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Ukraine Ceasefire Offers No Sign of Lasting Peace: Matviichuk",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/ukraine-ceasefire-offers-no-sign-of-peace-matviichuk-video",
+   "published": "2026-12-24T18:23:03+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
+   "published": "2026-12-24T18:14:50+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+   "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+   "published": "2026-12-24T18:13:50+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
+   "published": "2026-12-24T17:55:15+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "\u2018Dunesday\u2019 Boosts Holiday Box Office",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video",
+   "published": "2026-12-24T17:54:07+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "New Pentagon Cyber Strategy Calls for Closer Private-Sector Ties",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/new-pentagon-cyber-strategy-calls-for-closer-private-sector-ties",
+   "published": "2026-12-24T17:24:48+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Democrats say they will oppose any US military action in Cuba",
+   "url": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
+   "published": "2026-12-24T16:33:57+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Former BP boss lined up as chair of trading house Mercuria",
+   "url": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
+   "published": "2026-12-24T16:27:17+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump Overrides Farm Bill to Expedite Glyphosate Review",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-overrides-farm-bill-to-expedite-glyphosate-review",
+   "published": "2026-12-24T16:24:27+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Stocks edge higher following US-China trade truce extension",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
+   "published": "2026-12-24T16:16:58+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "Chelsea Clock Company Bets on Market For Heritage Pieces",
@@ -75,7 +153,7 @@
   },
   {
    "source": "Bloomberg",
-   "title": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion",
+   "title": "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion",
    "url": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
    "published": "2026-12-24T13:04:22+00:00"
   },
@@ -156,6 +234,12 @@
    "title": "Buying a castle \u2014 the ultimate \u2018Irish dream\u2019",
    "url": "https://www.ft.com/content/11bfc3a2-ef4f-4993-8c77-193d358d7aa3?syn-25a6b1a6=1",
    "published": "2026-12-24T10:59:47+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+   "published": "2026-12-24T10:31:09+00:00"
   },
   {
    "source": "Bloomberg",
@@ -276,90 +360,6 @@
    "title": "Botswana's Diamond Dilemma: What Comes Next?",
    "url": "https://www.bloomberg.com/news/videos/2026-12-24/botswana-s-diamond-dilemma-what-comes-next-video",
    "published": "2026-12-24T06:04:49+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Edward Enninful on Leaving Vogue and the \u201890s",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/edward-enninful-on-leaving-vogue-and-the-90s",
-   "published": "2026-12-24T06:01:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "India's Bank Reforms Hinge on Investor Confidence",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/india-s-bank-reforms-hinge-on-investor-confidence-video",
-   "published": "2026-12-24T05:58:25+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "China Stages Maritime Drills East of Taiwan to Show Jurisdiction",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/china-stages-maritime-drills-east-of-taiwan-to-show-jurisdiction",
-   "published": "2026-12-24T05:41:15+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "US Says China Trade Truce Extended for Six Months",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video",
-   "published": "2026-12-24T05:36:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Corn Edges Higher on Strong US Export Sales and Ethanol Output",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
-   "published": "2026-12-24T05:28:41+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "US and China agree 6-month extension to trade truce",
-   "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-   "published": "2026-12-24T05:28:15+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Nissan Jumps on Reports of Honda Merger Talk",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video",
-   "published": "2026-12-24T05:05:55+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "The SpaceX moonshot | FT Film",
-   "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
-   "published": "2026-12-24T05:01:35+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "The SpaceX moonshot | FT Film",
-   "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1",
-   "published": "2026-12-24T05:01:35+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "US eyes $45bn windfall from EU ban on Russian LNG",
-   "url": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
-   "published": "2026-12-24T05:00:27+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Pimco weighs $300mn football transfer rights deal with Apollo",
-   "url": "https://www.ft.com/content/fb9c3bdf-5310-4535-89e4-04561f4ed188?syn-25a6b1a6=1",
-   "published": "2026-12-24T05:00:27+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "UK imports of prefabricated Chinese steel more than doubled in 2026",
-   "url": "https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1",
-   "published": "2026-12-24T05:00:27+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "National Lottery under pressure to meet giving pledges as ticket sales fall",
-   "url": "https://www.ft.com/content/9535b748-e41b-4100-b731-3aee2c706c10",
-   "published": "2026-12-24T05:00:27+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
-   "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
-   "published": "2026-12-24T05:00:18+00:00"
   }
  ],
  "yields": {
@@ -367,14 +367,10 @@
    "country": "United States",
    "series": "US Treasury par yield curve, 10 Yr",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-   "value": 5.03,
-   "as_of": "2026-12-23",
+   "value": 5.04,
+   "as_of": "2026-12-24",
    "change_1d_bp": 1.0,
    "history": [
-    {
-     "d": "2026-03-10",
-     "v": 4.15
-    },
     {
      "d": "2026-03-11",
      "v": 4.21
@@ -1170,9 +1166,13 @@
     {
      "d": "2026-12-23",
      "v": 5.03
+    },
+    {
+     "d": "2026-12-24",
+     "v": 5.04
     }
    ],
-   "fetched_at": "2026-12-24T16:22:42+00:00",
+   "fetched_at": "2026-12-24T21:57:03+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1756,7 +1756,7 @@
      "v": 3.2953301081
     }
    ],
-   "fetched_at": "2026-12-24T16:23:03+00:00",
+   "fetched_at": "2026-12-24T21:57:14+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2320,7 +2320,7 @@
      "v": 5.0
     }
    ],
-   "fetched_at": "2026-12-24T16:23:03+00:00",
+   "fetched_at": "2026-12-24T21:57:15+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2872,7 +2872,7 @@
      "v": 2.774
     }
    ],
-   "fetched_at": "2026-12-24T16:23:06+00:00",
+   "fetched_at": "2026-12-24T21:57:17+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3684,7 +3684,7 @@
      "v": 3.73
     }
    ],
-   "fetched_at": "2026-12-24T16:23:06+00:00",
+   "fetched_at": "2026-12-24T21:57:17+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4240,7 +4240,7 @@
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-24T16:23:07+00:00",
+   "fetched_at": "2026-12-24T21:57:18+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4273,7 +4273,7 @@
   "as_of": "2026-12-24",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-24T16:23:08+00:00",
+  "fetched_at": "2026-12-24T21:57:19+00:00",
   "error": null,
   "pairs": [
    {
