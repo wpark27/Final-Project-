@@ -1,6 +1,72 @@
 window.LIVE_DATA = {
- "updated": "2026-12-25T10:16:41+00:00",
+ "updated": "2026-12-25T17:38:51+00:00",
  "news": [
+  {
+   "source": "Bloomberg",
+   "title": "Trinidad and Tobago, a Trump Ally, Downgrades Ties With Cuba",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-25/trinidad-and-tobago-a-trump-ally-downgrades-ties-with-cuba",
+   "published": "2026-12-25T15:31:52+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+   "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+   "published": "2026-12-25T14:00:08+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "China\u2019s Xi Signals He\u2019ll Press Ahead With Anti-Graft Campaign",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-xi-signals-he-ll-press-ahead-with-anti-graft-campaign",
+   "published": "2026-12-25T11:40:16+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Everybody\u2019s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+   "published": "2026-12-25T11:10:06+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "China\u2019s Central Bank Flags Bond-Market Risks After Yields Slide",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+   "published": "2026-12-25T11:06:16+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+   "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+   "published": "2026-12-25T11:00:08+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+   "published": "2026-12-25T10:58:42+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
+   "published": "2026-12-25T10:41:03+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
+   "published": "2026-12-25T10:26:54+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Uganda Releases Ex-Army Chief Muntu After 10 Days in Detention",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-25/uganda-releases-ex-army-chief-muntu-after-10-days-in-detention",
+   "published": "2026-12-25T10:23:17+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park",
+   "published": "2026-12-25T10:20:18+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
@@ -15,7 +81,7 @@ window.LIVE_DATA = {
   },
   {
    "source": "Bloomberg",
-   "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+   "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
    "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
    "published": "2026-12-25T08:04:38+00:00"
   },
@@ -294,72 +360,6 @@ window.LIVE_DATA = {
    "title": "Imperial Brands Minded to Accept Takeover Bid | The Pulse 12/24/2026",
    "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-pulse-12-24-2026-video",
    "published": "2026-12-24T13:03:23+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Embattled asset managers notch up record dealmaking streak",
-   "url": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
-   "published": "2026-12-24T13:00:08+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "London\u2019s legal poaching slows in sign of market peak",
-   "url": "https://www.ft.com/content/d9e9a6e2-b926-411e-8000-9e6131fdb5e5?syn-25a6b1a6=1",
-   "published": "2026-12-24T13:00:07+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm",
-   "published": "2026-12-24T13:00:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Russia War Risks Expanding, Clouding Trump\u2019s Second Term",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/russia-war-risks-expanding-clouding-trump-s-second-term",
-   "published": "2026-12-24T12:57:26+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "S&P 500 Set for Second Weekly Gain; US, China Extend Trade Truce; US Diesel Falls Below $5/Gallon",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-brief-12-24-2026-video",
-   "published": "2026-12-24T12:53:33+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "US Stock Futures Today: Coinbase, MP Materials, USA Rare Earth",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/us-stock-futures-today-coinbase-mp-materials-usa-rare-earth",
-   "published": "2026-12-24T12:44:06+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Sector privado de Cuba teme ser el nuevo blanco de sanciones de Trump",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/sector-privado-de-cuba-teme-ser-el-nuevo-blanco-de-sanciones-de-trump",
-   "published": "2026-12-24T12:40:33+00:00"
-  },
-  {
-   "source": "The Economist",
-   "title": "Cartoon: Silent night?",
-   "url": "https://www.economist.com/the-world-this-week/2026/12/24/cartoon-silent-night",
-   "published": "2026-12-24T12:38:59+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Winemaker Dermot Sugrue: \u2018We need to get better at selling English wine\u2019",
-   "url": "https://www.ft.com/content/e20e0cdf-cf60-4051-838c-ab021cd88c86",
-   "published": "2026-12-24T12:30:07+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Ramps Up Pressure on Cuba With First Sanctions on Private Business",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business",
-   "published": "2026-12-24T11:00:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Farewell to a Wild Year. 2027 Looks No Calmer",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/farewell-to-a-wild-year-2027-looks-no-calmer",
-   "published": "2026-12-24T10:59:51+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@ window.LIVE_DATA = {
      "v": 5.04
     }
    ],
-   "fetched_at": "2026-12-25T10:16:42+00:00",
+   "fetched_at": "2026-12-25T17:38:52+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1756,7 +1756,7 @@ window.LIVE_DATA = {
      "v": 3.2953301081
     }
    ],
-   "fetched_at": "2026-12-25T10:16:45+00:00",
+   "fetched_at": "2026-12-25T17:39:01+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2320,7 +2320,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2026-12-25T10:16:46+00:00",
+   "fetched_at": "2026-12-25T17:39:02+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2876,21 +2876,17 @@ window.LIVE_DATA = {
      "v": 2.774
     }
    ],
-   "fetched_at": "2026-12-25T10:16:49+00:00",
+   "fetched_at": "2026-12-25T17:39:05+00:00",
    "error": null
   },
   "Bank of Canada": {
    "country": "Canada",
    "series": "Government of Canada benchmark bond yield, 10Y",
    "source_url": "https://www.bankofcanada.ca/rates/interest-rates/canadian-bonds/",
-   "value": 3.73,
-   "as_of": "2026-12-23",
-   "change_1d_bp": 0.0,
+   "value": 3.7,
+   "as_of": "2026-12-24",
+   "change_1d_bp": -3.0,
    "history": [
-    {
-     "d": "2026-03-09",
-     "v": 3.36
-    },
     {
      "d": "2026-03-10",
      "v": 3.39
@@ -3686,9 +3682,13 @@ window.LIVE_DATA = {
     {
      "d": "2026-12-23",
      "v": 3.73
+    },
+    {
+     "d": "2026-12-24",
+     "v": 3.7
     }
    ],
-   "fetched_at": "2026-12-25T10:16:49+00:00",
+   "fetched_at": "2026-12-25T17:39:07+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4244,7 +4244,7 @@ window.LIVE_DATA = {
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-25T10:16:50+00:00",
+   "fetched_at": "2026-12-25T17:39:08+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4277,7 +4277,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-24",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-25T10:16:50+00:00",
+  "fetched_at": "2026-12-25T17:39:09+00:00",
   "error": null,
   "pairs": [
    {
