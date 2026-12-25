@@ -1,6 +1,30 @@
 window.LIVE_DATA = {
- "updated": "2026-12-25T17:38:51+00:00",
+ "updated": "2026-12-25T22:45:05+00:00",
  "news": [
+  {
+   "source": "Financial Times",
+   "title": "Finland says downed object was probably a Russian cruise missile",
+   "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+   "published": "2026-12-25T22:38:22+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+   "published": "2026-12-25T22:13:06+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Charley Ellis on the Power of Compounding",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
+   "published": "2026-12-25T22:01:32+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "US chip controls would cause \u2018massive shocks\u2019 to supply chains, warns China",
+   "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+   "published": "2026-12-25T18:18:55+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "Trinidad and Tobago, a Trump Ally, Downgrades Ties With Cuba",
@@ -39,7 +63,7 @@ window.LIVE_DATA = {
   },
   {
    "source": "Bloomberg",
-   "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
+   "title": "Finland\u2019s Airspace Violated After It Says Dec. 23 Missile Was Russian",
    "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
    "published": "2026-12-25T10:58:42+00:00"
   },
@@ -194,12 +218,6 @@ window.LIVE_DATA = {
    "published": "2026-12-24T22:48:39+00:00"
   },
   {
-   "source": "Financial Times",
-   "title": "Trump set to impose export controls on AI chips to China",
-   "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-   "published": "2026-12-24T22:09:34+00:00"
-  },
-  {
    "source": "Bloomberg",
    "title": "Bloomberg News Now",
    "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
@@ -342,24 +360,6 @@ window.LIVE_DATA = {
    "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
    "url": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
    "published": "2026-12-24T13:23:26+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Ben Wallace charged with terrorism by Russian military court",
-   "url": "https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0?syn-25a6b1a6=1",
-   "published": "2026-12-24T13:15:02+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
-   "published": "2026-12-24T13:04:22+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Imperial Brands Minded to Accept Takeover Bid | The Pulse 12/24/2026",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-pulse-12-24-2026-video",
-   "published": "2026-12-24T13:03:23+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@ window.LIVE_DATA = {
      "v": 5.04
     }
    ],
-   "fetched_at": "2026-12-25T17:38:52+00:00",
+   "fetched_at": "2026-12-25T22:45:06+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1756,7 +1756,7 @@ window.LIVE_DATA = {
      "v": 3.2953301081
     }
    ],
-   "fetched_at": "2026-12-25T17:39:01+00:00",
+   "fetched_at": "2026-12-25T22:45:34+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2320,7 +2320,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2026-12-25T17:39:02+00:00",
+   "fetched_at": "2026-12-25T22:45:35+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2876,7 +2876,7 @@ window.LIVE_DATA = {
      "v": 2.774
     }
    ],
-   "fetched_at": "2026-12-25T17:39:05+00:00",
+   "fetched_at": "2026-12-25T22:45:37+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3688,7 +3688,7 @@ window.LIVE_DATA = {
      "v": 3.7
     }
    ],
-   "fetched_at": "2026-12-25T17:39:07+00:00",
+   "fetched_at": "2026-12-25T22:45:38+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4244,7 +4244,7 @@ window.LIVE_DATA = {
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-25T17:39:08+00:00",
+   "fetched_at": "2026-12-25T22:45:38+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4277,7 +4277,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-24",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-25T17:39:09+00:00",
+  "fetched_at": "2026-12-25T22:45:39+00:00",
   "error": null,
   "pairs": [
    {
