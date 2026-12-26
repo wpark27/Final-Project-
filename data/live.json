@@ -1,6 +1,120 @@
 {
- "updated": "2026-12-26T02:54:24+00:00",
+ "updated": "2026-12-26T09:44:22+00:00",
  "news": [
+  {
+   "source": "Financial Times",
+   "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+   "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+   "published": "2026-12-26T09:33:47+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "EU\u2019s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+   "published": "2026-12-26T08:46:02+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "The Iranian women defying singing ban",
+   "url": "https://www.ft.com/content/f2ab7116-36d9-4e14-b683-532a79d6292c",
+   "published": "2026-12-26T05:00:29+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Long waits for UK travellers at German airports spark claims of treaty breach",
+   "url": "https://www.ft.com/content/87c3e9a1-ca48-45a8-8078-ebc11a9b2fcc?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:29+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Anti-fox hunting MP attacked by fox",
+   "url": "https://www.ft.com/content/415345c1-1b64-4086-8c7e-31fe4fdd7f81?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:29+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "China on course for $300bn tax record after crackdown on wealthy",
+   "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:20+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Stop checking your phone and embrace Twixtmas",
+   "url": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
+   "published": "2026-12-26T05:00:20+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "German winemakers go teetotal as drinkers shy away from alcohol",
+   "url": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:20+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Saab: the Swedish defence champion riding Europe\u2019s rearmament wave",
+   "url": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:20+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
+   "url": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:20+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Foreign universities step up India campus openings",
+   "url": "https://www.ft.com/content/22395400-29cc-4c04-acf3-08ece6075473?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:19+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "China dominates DR Congo mining despite US drive for share of spoils",
+   "url": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:19+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Amazon falls further behind Starlink in satellite internet race",
+   "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Luxury yachts prove no safe harbour from cyber attack",
+   "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "The noisiest London Underground journeys, measured",
+   "url": "https://www.ft.com/content/895989dd-1629-40e1-915b-329ff8c81bda?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Mexico\u2019s drive to build a chip sector on back of AI boom",
+   "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Year in a word: Super El Ni\u00f1o",
+   "url": "https://www.ft.com/content/65a3f8f4-7419-40f4-bf35-0cf1483f64c3?syn-25a6b1a6=1",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
+   "published": "2026-12-26T04:13:19+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Key Malaysian Coalition Partner Backs Anwar for His Full Term",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
+   "published": "2026-12-26T03:42:02+00:00"
+  },
   {
    "source": "Financial Times",
    "title": "The wild year in the world\u2019s hottest stock market",
@@ -9,7 +123,7 @@
   },
   {
    "source": "Bloomberg",
-   "title": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+   "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
    "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
    "published": "2026-12-26T01:32:40+00:00"
   },
@@ -246,120 +360,6 @@
    "title": "Bloomberg News Now",
    "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
    "published": "2026-12-24T20:00:49+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/balance-of-power-12-24-2026-video",
-   "published": "2026-12-24T19:52:43+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
-   "published": "2026-12-24T19:06:12+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Ukraine Ceasefire Offers No Sign of Lasting Peace: Matviichuk",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/ukraine-ceasefire-offers-no-sign-of-peace-matviichuk-video",
-   "published": "2026-12-24T18:23:03+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
-   "published": "2026-12-24T18:14:50+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
-   "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
-   "published": "2026-12-24T18:13:50+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Says He Will Sign Chip Export Control Legislation",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports",
-   "published": "2026-12-24T17:55:15+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "\u2018Dunesday\u2019 Boosts Holiday Box Office",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video",
-   "published": "2026-12-24T17:54:07+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "New Pentagon Cyber Strategy Calls for Closer Private-Sector Ties",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/new-pentagon-cyber-strategy-calls-for-closer-private-sector-ties",
-   "published": "2026-12-24T17:24:48+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Democrats say they will oppose any US military action in Cuba",
-   "url": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
-   "published": "2026-12-24T16:33:57+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Former BP boss lined up as chair of trading house Mercuria",
-   "url": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
-   "published": "2026-12-24T16:27:17+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Overrides Farm Bill to Expedite Glyphosate Review",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-overrides-farm-bill-to-expedite-glyphosate-review",
-   "published": "2026-12-24T16:24:27+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Stocks edge higher following US-China trade truce extension",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-   "published": "2026-12-24T16:16:58+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Chelsea Clock Company Bets on Market For Heritage Pieces",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video",
-   "published": "2026-12-24T15:54:45+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
-   "published": "2026-12-24T15:41:47+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Ukraine Says Frozen Russian Assets Should Fund Its War Needs",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/ukraine-says-frozen-russian-assets-should-fund-its-war-needs",
-   "published": "2026-12-24T15:31:42+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "National Sovereignty for Sale",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale",
-   "published": "2026-12-24T15:30:01+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
-   "published": "2026-12-24T15:28:18+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "LME Makes Fourth Aluminum Market Intervention to Ease Crunch",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
-   "published": "2026-12-24T15:18:18+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
-   "published": "2026-12-24T15:00:00+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@
      "v": 5.04
     }
    ],
-   "fetched_at": "2026-12-26T02:54:25+00:00",
+   "fetched_at": "2026-12-26T09:44:24+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1752,7 +1752,7 @@
      "v": 3.2953301081
     }
    ],
-   "fetched_at": "2026-12-26T02:54:27+00:00",
+   "fetched_at": "2026-12-26T09:44:25+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2312,7 +2312,7 @@
      "v": 5.0
     }
    ],
-   "fetched_at": "2026-12-26T02:54:27+00:00",
+   "fetched_at": "2026-12-26T09:44:25+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2864,7 +2864,7 @@
      "v": 2.774
     }
    ],
-   "fetched_at": "2026-12-26T02:54:30+00:00",
+   "fetched_at": "2026-12-26T09:44:28+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3676,7 +3676,7 @@
      "v": 3.7
     }
    ],
-   "fetched_at": "2026-12-26T02:54:31+00:00",
+   "fetched_at": "2026-12-26T09:44:28+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4232,7 +4232,7 @@
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-26T02:54:32+00:00",
+   "fetched_at": "2026-12-26T09:44:29+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4265,7 +4265,7 @@
   "as_of": "2026-12-24",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-26T02:54:33+00:00",
+  "fetched_at": "2026-12-26T09:44:30+00:00",
   "error": null,
   "pairs": [
    {
