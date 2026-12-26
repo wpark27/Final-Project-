@@ -1,11 +1,53 @@
 window.LIVE_DATA = {
- "updated": "2026-12-26T09:44:22+00:00",
+ "updated": "2026-12-26T16:15:30+00:00",
  "news": [
+  {
+   "source": "Bloomberg",
+   "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
+   "published": "2026-12-26T14:43:11+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Global real house prices suffer longest losing streak since 2008",
+   "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+   "published": "2026-12-26T14:00:09+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+   "published": "2026-12-26T13:49:43+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "What\u2019s Behind Russia\u2019s Space Nuke Threat",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-26/opinion-what-s-behind-russia-s-space-nuke-threat-video",
+   "published": "2026-12-26T13:31:00+00:00"
+  },
   {
    "source": "Financial Times",
    "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
    "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-   "published": "2026-12-26T09:33:47+00:00"
+   "published": "2026-12-26T13:23:33+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Petroecuador Halts Output at Key Refinery After El Ni\u00f1o Floods",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+   "published": "2026-12-26T12:50:24+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "The evolution of music mogul Lyor Cohen",
+   "url": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6=1",
+   "published": "2026-12-26T11:00:09+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Exclusive: The secret lives of MI6\u2019s top female spies",
+   "url": "https://www.ft.com/content/741772c0-ee76-4d3d-bfcd-4fabc1fb405d?syn-25a6b1a6=1",
+   "published": "2026-12-26T10:42:27+00:00"
   },
   {
    "source": "Bloomberg",
@@ -123,7 +165,7 @@ window.LIVE_DATA = {
   },
   {
    "source": "Bloomberg",
-   "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
+   "title": "Russia Resumes Ukraine Attacks After Two-Day Christmas Truce",
    "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
    "published": "2026-12-26T01:32:40+00:00"
   },
@@ -318,48 +360,6 @@ window.LIVE_DATA = {
    "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
    "url": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
    "published": "2026-12-25T05:00:09+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "In Turkey, insults are no laughing matter",
-   "url": "https://www.ft.com/content/e5a8e822-bb6e-4d04-86f9-109d4770797e?syn-25a6b1a6=1",
-   "published": "2026-12-25T05:00:09+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Japan Will Pay 50% More to Host American Troops Through 2032",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-will-pay-50-more-to-host-american-troops-through-2032",
-   "published": "2026-12-25T04:53:20+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Says Ukraine Will Get US Air Defense Interceptors Soon",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-25/trump-says-ukraine-will-get-us-air-defense-interceptors-soon",
-   "published": "2026-12-25T00:23:55+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
-   "published": "2026-12-25T00:22:02+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
-   "published": "2026-12-24T23:31:33+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Mexico\u2019s Utility Grants Approval To 46 Renewable Energy Projects",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
-   "published": "2026-12-24T22:48:39+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Bloomberg News Now",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
-   "published": "2026-12-24T20:00:49+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@ window.LIVE_DATA = {
      "v": 5.04
     }
    ],
-   "fetched_at": "2026-12-26T09:44:24+00:00",
+   "fetched_at": "2026-12-26T16:15:32+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1752,7 +1752,7 @@ window.LIVE_DATA = {
      "v": 3.2953301081
     }
    ],
-   "fetched_at": "2026-12-26T09:44:25+00:00",
+   "fetched_at": "2026-12-26T16:15:39+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2312,7 +2312,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2026-12-26T09:44:25+00:00",
+   "fetched_at": "2026-12-26T16:15:39+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2864,7 +2864,7 @@ window.LIVE_DATA = {
      "v": 2.774
     }
    ],
-   "fetched_at": "2026-12-26T09:44:28+00:00",
+   "fetched_at": "2026-12-26T16:15:41+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3676,7 +3676,7 @@ window.LIVE_DATA = {
      "v": 3.7
     }
    ],
-   "fetched_at": "2026-12-26T09:44:28+00:00",
+   "fetched_at": "2026-12-26T16:15:42+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4232,7 +4232,7 @@ window.LIVE_DATA = {
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-26T09:44:29+00:00",
+   "fetched_at": "2026-12-26T16:15:42+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4265,7 +4265,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-24",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-26T09:44:30+00:00",
+  "fetched_at": "2026-12-26T16:15:43+00:00",
   "error": null,
   "pairs": [
    {
