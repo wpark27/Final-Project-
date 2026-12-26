@@ -1,6 +1,30 @@
 window.LIVE_DATA = {
- "updated": "2026-12-26T16:15:30+00:00",
+ "updated": "2026-12-26T20:47:06+00:00",
  "news": [
+  {
+   "source": "Bloomberg",
+   "title": "Trump Aide Waltz Says Cuba Is Shaky, Isolated as Pressure Grows",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/trump-aide-waltz-says-cuba-is-shaky-isolated-as-pressure-grows",
+   "published": "2026-12-26T18:48:18+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Christmas Saturday Special",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
+   "published": "2026-12-26T17:51:31+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Ivory Coast Court Halts Activities of Top Opposition Party",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/ivory-coast-court-halts-activities-of-top-opposition-party",
+   "published": "2026-12-26T17:37:51+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
+   "published": "2026-12-26T15:56:42+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
@@ -336,30 +360,6 @@ window.LIVE_DATA = {
    "title": "Sheep, takeaway chicken and boxes of rubbish: a year of quirky tax disputes",
    "url": "https://www.ft.com/content/0b8d8f56-c8fd-45b0-a097-8dffb136060f?syn-25a6b1a6=1",
    "published": "2026-12-25T05:00:18+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "\u2018Technologies come and go\u2019: inside Oxford\u2019s great library",
-   "url": "https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1",
-   "published": "2026-12-25T05:00:09+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "How the Gulf conflict reshaped the global airline map",
-   "url": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1",
-   "published": "2026-12-25T05:00:09+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
-   "url": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
-   "published": "2026-12-25T05:00:09+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
-   "url": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
-   "published": "2026-12-25T05:00:09+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@ window.LIVE_DATA = {
      "v": 5.04
     }
    ],
-   "fetched_at": "2026-12-26T16:15:32+00:00",
+   "fetched_at": "2026-12-26T20:47:07+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1752,7 +1752,7 @@ window.LIVE_DATA = {
      "v": 3.2953301081
     }
    ],
-   "fetched_at": "2026-12-26T16:15:39+00:00",
+   "fetched_at": "2026-12-26T20:47:10+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2312,7 +2312,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2026-12-26T16:15:39+00:00",
+   "fetched_at": "2026-12-26T20:47:11+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2864,7 +2864,7 @@ window.LIVE_DATA = {
      "v": 2.774
     }
    ],
-   "fetched_at": "2026-12-26T16:15:41+00:00",
+   "fetched_at": "2026-12-26T20:47:13+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3676,7 +3676,7 @@ window.LIVE_DATA = {
      "v": 3.7
     }
    ],
-   "fetched_at": "2026-12-26T16:15:42+00:00",
+   "fetched_at": "2026-12-26T20:47:13+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4232,7 +4232,7 @@ window.LIVE_DATA = {
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-26T16:15:42+00:00",
+   "fetched_at": "2026-12-26T20:47:14+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4265,7 +4265,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-24",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-26T16:15:43+00:00",
+  "fetched_at": "2026-12-26T20:47:15+00:00",
   "error": null,
   "pairs": [
    {
