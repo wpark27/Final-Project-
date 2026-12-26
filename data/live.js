@@ -1,11 +1,35 @@
 window.LIVE_DATA = {
- "updated": "2026-12-25T22:45:05+00:00",
+ "updated": "2026-12-26T02:54:24+00:00",
  "news": [
+  {
+   "source": "Financial Times",
+   "title": "The wild year in the world\u2019s hottest stock market",
+   "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+   "published": "2026-12-26T02:00:09+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+   "published": "2026-12-26T01:32:40+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+   "published": "2026-12-26T00:01:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "UK to Ban Unlicensed Gambling Firms From Sporting Sponsorship",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/uk-to-ban-unlicensed-gambling-firms-from-sporting-sponsorship",
+   "published": "2026-12-26T00:01:00+00:00"
+  },
   {
    "source": "Financial Times",
    "title": "Finland says downed object was probably a Russian cruise missile",
    "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-   "published": "2026-12-25T22:38:22+00:00"
+   "published": "2026-12-25T23:29:11+00:00"
   },
   {
    "source": "Bloomberg",
@@ -336,30 +360,6 @@ window.LIVE_DATA = {
    "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
    "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
    "published": "2026-12-24T15:00:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Stocks pare gains after final inflation print of the year",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-pare-gains-after-final-inflation-print-of-the-year",
-   "published": "2026-12-24T14:38:22+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Russia and Ukraine largely observe holiday ceasefire",
-   "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
-   "published": "2026-12-24T14:02:45+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "What\u2019s Really the Best Way To Get a Stain Out of A Shirt?",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/what-s-really-the-best-way-to-get-a-stain-out-of-a-shirt",
-   "published": "2026-12-24T14:00:32+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
-   "published": "2026-12-24T13:23:26+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@ window.LIVE_DATA = {
      "v": 5.04
     }
    ],
-   "fetched_at": "2026-12-25T22:45:06+00:00",
+   "fetched_at": "2026-12-26T02:54:25+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1183,10 +1183,6 @@ window.LIVE_DATA = {
    "as_of": "2026-12-23",
    "change_1d_bp": 1.5,
    "history": [
-    {
-     "d": "2026-06-08",
-     "v": 3.0920816898
-    },
     {
      "d": "2026-06-09",
      "v": 3.0992230173
@@ -1756,7 +1752,7 @@ window.LIVE_DATA = {
      "v": 3.2953301081
     }
    ],
-   "fetched_at": "2026-12-25T22:45:34+00:00",
+   "fetched_at": "2026-12-26T02:54:27+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -1767,10 +1763,6 @@ window.LIVE_DATA = {
    "as_of": "2026-12-17",
    "change_1d_bp": 7.1,
    "history": [
-    {
-     "d": "2026-06-08",
-     "v": 4.9135
-    },
     {
      "d": "2026-06-09",
      "v": 4.8873
@@ -2320,7 +2312,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2026-12-25T22:45:35+00:00",
+   "fetched_at": "2026-12-26T02:54:27+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2331,10 +2323,6 @@ window.LIVE_DATA = {
    "as_of": "2026-12-24",
    "change_1d_bp": 0.0,
    "history": [
-    {
-     "d": "2026-06-08",
-     "v": 2.715
-    },
     {
      "d": "2026-06-09",
      "v": 2.669
@@ -2876,7 +2864,7 @@ window.LIVE_DATA = {
      "v": 2.774
     }
    ],
-   "fetched_at": "2026-12-25T22:45:37+00:00",
+   "fetched_at": "2026-12-26T02:54:30+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3688,7 +3676,7 @@ window.LIVE_DATA = {
      "v": 3.7
     }
    ],
-   "fetched_at": "2026-12-25T22:45:38+00:00",
+   "fetched_at": "2026-12-26T02:54:31+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4244,7 +4232,7 @@ window.LIVE_DATA = {
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-25T22:45:38+00:00",
+   "fetched_at": "2026-12-26T02:54:32+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4277,7 +4265,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-24",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-25T22:45:39+00:00",
+  "fetched_at": "2026-12-26T02:54:33+00:00",
   "error": null,
   "pairs": [
    {
