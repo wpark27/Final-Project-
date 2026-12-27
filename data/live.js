@@ -1,6 +1,48 @@
 window.LIVE_DATA = {
- "updated": "2026-12-27T07:02:54+00:00",
+ "updated": "2026-12-27T14:27:07+00:00",
  "news": [
+  {
+   "source": "Bloomberg",
+   "title": "Food and Dining Trends to Watch in 2027",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
+   "published": "2026-12-27T13:59:22+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Israel\u2019s Eisenkot Vows Crackdown After Protests Leave 120 Injured",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/israel-s-eisenkot-vows-crackdown-after-protests-leave-120-injured",
+   "published": "2026-12-27T13:41:42+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare",
+   "published": "2026-12-27T12:58:05+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Serbs vote for president to succeed Vu\u010di\u0107 in new political era",
+   "url": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
+   "published": "2026-12-27T11:44:46+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Israel kills Hizbollah commander as protests flare against Eisenkot\u2019s government",
+   "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+   "published": "2026-12-27T10:27:15+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
+   "published": "2026-12-27T08:19:36+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Houthi Attack Kills Two People, Injures Dozens in Riyadh",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/houthi-missile-attack-kills-two-people-injures-dozens-in-riyadh",
+   "published": "2026-12-27T07:09:09+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "Serbia Votes to Pick President as Protest Movement Extends Power",
@@ -318,48 +360,6 @@ window.LIVE_DATA = {
    "title": "Key Malaysian Coalition Partner Backs Anwar for His Full Term",
    "url": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
    "published": "2026-12-26T03:42:02+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "The wild year in the world\u2019s hottest stock market",
-   "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
-   "published": "2026-12-26T02:00:09+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Russia Resumes Ukraine Attacks After Two-Day Christmas Truce",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
-   "published": "2026-12-26T01:32:40+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
-   "published": "2026-12-26T00:01:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "UK to Ban Unlicensed Gambling Firms From Sporting Sponsorship",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/uk-to-ban-unlicensed-gambling-firms-from-sporting-sponsorship",
-   "published": "2026-12-26T00:01:00+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Finland says downed object was probably a Russian cruise missile",
-   "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-   "published": "2026-12-25T23:29:11+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
-   "published": "2026-12-25T22:13:06+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Charley Ellis on the Power of Compounding",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
-   "published": "2026-12-25T22:01:32+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@ window.LIVE_DATA = {
      "v": 5.04
     }
    ],
-   "fetched_at": "2026-12-27T07:02:55+00:00",
+   "fetched_at": "2026-12-27T14:27:08+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1748,7 +1748,7 @@ window.LIVE_DATA = {
      "v": 3.2953301081
     }
    ],
-   "fetched_at": "2026-12-27T07:02:57+00:00",
+   "fetched_at": "2026-12-27T14:27:10+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2304,7 +2304,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2026-12-27T07:02:58+00:00",
+   "fetched_at": "2026-12-27T14:27:11+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2852,7 +2852,7 @@ window.LIVE_DATA = {
      "v": 2.774
     }
    ],
-   "fetched_at": "2026-12-27T07:03:00+00:00",
+   "fetched_at": "2026-12-27T14:27:14+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3664,7 +3664,7 @@ window.LIVE_DATA = {
      "v": 3.7
     }
    ],
-   "fetched_at": "2026-12-27T07:03:01+00:00",
+   "fetched_at": "2026-12-27T14:27:14+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4216,7 +4216,7 @@ window.LIVE_DATA = {
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-27T07:03:02+00:00",
+   "fetched_at": "2026-12-27T14:27:15+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4249,7 +4249,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-24",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-27T07:03:02+00:00",
+  "fetched_at": "2026-12-27T14:27:16+00:00",
   "error": null,
   "pairs": [
    {
