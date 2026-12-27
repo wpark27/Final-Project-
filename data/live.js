@@ -1,6 +1,66 @@
 window.LIVE_DATA = {
- "updated": "2026-12-27T14:27:07+00:00",
+ "updated": "2026-12-27T19:38:10+00:00",
  "news": [
+  {
+   "source": "Financial Times",
+   "title": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+   "url": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+   "published": "2026-12-27T19:00:00+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "US builds up military presence near Cuba as speculation of strike mounts",
+   "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+   "published": "2026-12-27T18:13:58+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Planning for united Ireland to be stepped up, says deputy Irish PM",
+   "url": "https://www.ft.com/content/5b59d993-82f9-491d-b553-8d6a9f703b22?syn-25a6b1a6=1",
+   "published": "2026-12-27T17:41:45+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump Plans Ban on Transfer of \u2018Looted\u2019 Welfare Money to Somalia",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-plans-ban-on-transfer-of-looted-welfare-money-to-somalia",
+   "published": "2026-12-27T17:11:06+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Kremlin\u2019s war against Ukraine spills across borders",
+   "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+   "published": "2026-12-27T17:03:44+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+   "published": "2026-12-27T17:00:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Christmas Sunday Special",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
+   "published": "2026-12-27T16:44:22+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Israel kills Hizbollah commander as protests flare against Eisenkot\u2019s government",
+   "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+   "published": "2026-12-27T15:37:27+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "GOP Senator Schmitt Makes Case for Sanctions on Cuba, Not War",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/gop-senator-schmitt-makes-case-for-sanctions-on-cuba-not-war",
+   "published": "2026-12-27T15:26:04+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "ChatGPT\u2019s Memory Feature Raises Privacy Concerns",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
+   "published": "2026-12-27T14:52:45+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "Food and Dining Trends to Watch in 2027",
@@ -24,12 +84,6 @@ window.LIVE_DATA = {
    "title": "Serbs vote for president to succeed Vu\u010di\u0107 in new political era",
    "url": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
    "published": "2026-12-27T11:44:46+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Israel kills Hizbollah commander as protests flare against Eisenkot\u2019s government",
-   "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
-   "published": "2026-12-27T10:27:15+00:00"
   },
   {
    "source": "Bloomberg",
@@ -306,60 +360,6 @@ window.LIVE_DATA = {
    "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
    "url": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1",
    "published": "2026-12-26T05:00:20+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Foreign universities step up India campus openings",
-   "url": "https://www.ft.com/content/22395400-29cc-4c04-acf3-08ece6075473?syn-25a6b1a6=1",
-   "published": "2026-12-26T05:00:19+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "China dominates DR Congo mining despite US drive for share of spoils",
-   "url": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1",
-   "published": "2026-12-26T05:00:19+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Amazon falls further behind Starlink in satellite internet race",
-   "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
-   "published": "2026-12-26T05:00:10+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Luxury yachts prove no safe harbour from cyber attack",
-   "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
-   "published": "2026-12-26T05:00:10+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "The noisiest London Underground journeys, measured",
-   "url": "https://www.ft.com/content/895989dd-1629-40e1-915b-329ff8c81bda?syn-25a6b1a6=1",
-   "published": "2026-12-26T05:00:10+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Mexico\u2019s drive to build a chip sector on back of AI boom",
-   "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
-   "published": "2026-12-26T05:00:10+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Year in a word: Super El Ni\u00f1o",
-   "url": "https://www.ft.com/content/65a3f8f4-7419-40f4-bf35-0cf1483f64c3?syn-25a6b1a6=1",
-   "published": "2026-12-26T05:00:10+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
-   "published": "2026-12-26T04:13:19+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Key Malaysian Coalition Partner Backs Anwar for His Full Term",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
-   "published": "2026-12-26T03:42:02+00:00"
   }
  ],
  "yields": {
@@ -1172,7 +1172,7 @@ window.LIVE_DATA = {
      "v": 5.04
     }
    ],
-   "fetched_at": "2026-12-27T14:27:08+00:00",
+   "fetched_at": "2026-12-27T19:38:12+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1748,7 +1748,7 @@ window.LIVE_DATA = {
      "v": 3.2953301081
     }
    ],
-   "fetched_at": "2026-12-27T14:27:10+00:00",
+   "fetched_at": "2026-12-27T19:38:14+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2304,7 +2304,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2026-12-27T14:27:11+00:00",
+   "fetched_at": "2026-12-27T19:38:14+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2852,7 +2852,7 @@ window.LIVE_DATA = {
      "v": 2.774
     }
    ],
-   "fetched_at": "2026-12-27T14:27:14+00:00",
+   "fetched_at": "2026-12-27T19:38:16+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3664,7 +3664,7 @@ window.LIVE_DATA = {
      "v": 3.7
     }
    ],
-   "fetched_at": "2026-12-27T14:27:14+00:00",
+   "fetched_at": "2026-12-27T19:38:17+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4216,7 +4216,7 @@ window.LIVE_DATA = {
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-27T14:27:15+00:00",
+   "fetched_at": "2026-12-27T19:38:17+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4249,7 +4249,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-24",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-27T14:27:16+00:00",
+  "fetched_at": "2026-12-27T19:38:18+00:00",
   "error": null,
   "pairs": [
    {
