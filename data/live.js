@@ -1,9 +1,27 @@
 window.LIVE_DATA = {
- "updated": "2026-12-26T20:47:06+00:00",
+ "updated": "2026-12-27T00:35:35+00:00",
  "news": [
   {
    "source": "Bloomberg",
-   "title": "Trump Aide Waltz Says Cuba Is Shaky, Isolated as Pressure Grows",
+   "title": "Colombia\u2019s De la Espriella Targets 40% Government Spending Cut",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+   "published": "2026-12-26T23:56:56+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Dominican Republic Says it Seized Diesel Fuel Headed for Cuba",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba",
+   "published": "2026-12-26T23:00:39+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Shia militia threatens US embassy in Baghdad and Iraqi PM\u2019s businesses",
+   "url": "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363?syn-25a6b1a6=1",
+   "published": "2026-12-26T19:48:09+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump Aide Waltz Sees Cuba Shaky, Isolated as Pressure Grows",
    "url": "https://www.bloomberg.com/news/articles/2026-12-26/trump-aide-waltz-says-cuba-is-shaky-isolated-as-pressure-grows",
    "published": "2026-12-26T18:48:18+00:00"
   },
@@ -341,24 +359,6 @@ window.LIVE_DATA = {
    "source": "Financial Times",
    "title": "Spectacular Northern Lights draw tourists during dark Nordic winter",
    "url": "https://www.ft.com/content/338a835d-8787-47e4-a572-646c9b0bd20d?syn-25a6b1a6=1",
-   "published": "2026-12-25T05:00:18+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
-   "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
-   "published": "2026-12-25T05:00:18+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "\u2018Hacking has been democratised\u2019: banks face onslaught of AI-assisted attacks",
-   "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
-   "published": "2026-12-25T05:00:18+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Sheep, takeaway chicken and boxes of rubbish: a year of quirky tax disputes",
-   "url": "https://www.ft.com/content/0b8d8f56-c8fd-45b0-a097-8dffb136060f?syn-25a6b1a6=1",
    "published": "2026-12-25T05:00:18+00:00"
   }
  ],
@@ -1172,7 +1172,7 @@ window.LIVE_DATA = {
      "v": 5.04
     }
    ],
-   "fetched_at": "2026-12-26T20:47:07+00:00",
+   "fetched_at": "2026-12-27T00:35:37+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1183,10 +1183,6 @@ window.LIVE_DATA = {
    "as_of": "2026-12-23",
    "change_1d_bp": 1.5,
    "history": [
-    {
-     "d": "2026-06-09",
-     "v": 3.0992230173
-    },
     {
      "d": "2026-06-10",
      "v": 3.1162570344
@@ -1752,7 +1748,7 @@ window.LIVE_DATA = {
      "v": 3.2953301081
     }
    ],
-   "fetched_at": "2026-12-26T20:47:10+00:00",
+   "fetched_at": "2026-12-27T00:35:39+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -1763,10 +1759,6 @@ window.LIVE_DATA = {
    "as_of": "2026-12-17",
    "change_1d_bp": 7.1,
    "history": [
-    {
-     "d": "2026-06-09",
-     "v": 4.8873
-    },
     {
      "d": "2026-06-10",
      "v": 4.9021
@@ -2312,7 +2304,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2026-12-26T20:47:11+00:00",
+   "fetched_at": "2026-12-27T00:35:40+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2323,10 +2315,6 @@ window.LIVE_DATA = {
    "as_of": "2026-12-24",
    "change_1d_bp": 0.0,
    "history": [
-    {
-     "d": "2026-06-09",
-     "v": 2.669
-    },
     {
      "d": "2026-06-10",
      "v": 2.681
@@ -2864,7 +2852,7 @@ window.LIVE_DATA = {
      "v": 2.774
     }
    ],
-   "fetched_at": "2026-12-26T20:47:13+00:00",
+   "fetched_at": "2026-12-27T00:35:43+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3676,7 +3664,7 @@ window.LIVE_DATA = {
      "v": 3.7
     }
    ],
-   "fetched_at": "2026-12-26T20:47:13+00:00",
+   "fetched_at": "2026-12-27T00:35:43+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -3687,10 +3675,6 @@ window.LIVE_DATA = {
    "as_of": "2026-12-16",
    "change_1d_bp": 0.0,
    "history": [
-    {
-     "d": "2026-06-09",
-     "v": 4.927
-    },
     {
      "d": "2026-06-10",
      "v": 4.897
@@ -4232,7 +4216,7 @@ window.LIVE_DATA = {
      "v": 4.668
     }
    ],
-   "fetched_at": "2026-12-26T20:47:14+00:00",
+   "fetched_at": "2026-12-27T00:35:44+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4265,7 +4249,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-24",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-26T20:47:15+00:00",
+  "fetched_at": "2026-12-27T00:35:45+00:00",
   "error": null,
   "pairs": [
    {
