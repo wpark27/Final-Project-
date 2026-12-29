@@ -1,11 +1,245 @@
 window.LIVE_DATA = {
- "updated": "2026-12-29T17:07:53+00:00",
+ "updated": "2026-12-29T23:27:10+00:00",
  "news": [
   {
    "source": "Financial Times",
-   "title": "Putin joins world leaders in condemning US strikes on Cuba",
+   "title": "Selling fast access to Trump\u2019s Truth Social posts probably unconstitutional, judge says",
+   "url": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
+   "published": "2026-12-29T23:02:55+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Prabowo's Indonesia Spending Plans Fuel Discontent as Schools, Clinics Left Out",
+   "url": "https://www.bloomberg.com/news/features/2026-12-29/prabowo-s-indonesia-spending-plans-fuel-discontent-as-schools-clinics-left-out",
+   "published": "2026-12-29T23:00:26+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Elizabeth Holmes\u2019 Bid To Toss Conviction Comes Too Late, US Says",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/elizabeth-holmes-bid-to-toss-conviction-comes-too-late-us-says",
+   "published": "2026-12-29T22:58:32+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+   "url": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
+   "published": "2026-12-29T22:53:18+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Rubio Spoke to Castro Family Member After Strikes on Cuba",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/rubio-spoke-to-castro-family-member-after-strikes-on-cuba",
+   "published": "2026-12-29T22:46:01+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+   "published": "2026-12-29T22:20:55+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "FirstFT: Russia, China condemn Trump\u2019s Cuba strikes in emergency UN meeting",
+   "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+   "published": "2026-12-29T22:00:17+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "US Faces Broad Criticism Over Cuba at UN",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/us-faces-broad-criticism-over-cuba-at-un",
+   "published": "2026-12-29T21:40:32+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Musk, Altman, Amodei to Face House in Unprecedented AI Hearing",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/musk-altman-amodei-to-face-house-in-ai-hearing-video",
+   "published": "2026-12-29T20:55:52+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump Was 'Damn Right' to Give Strike Order on Cuba, Waltz Says",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-was-damn-right-to-give-strike-order-waltz-says-video",
+   "published": "2026-12-29T20:55:18+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
+   "published": "2026-12-29T20:47:51+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Taiwan Rattled as Trump Echoes Xi\u2019s Talking Points",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/taiwan-rattled-as-trump-echoes-xi-s-talking-points-video",
+   "published": "2026-12-29T20:44:12+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Chicago Dodges Threat of Shutdown With a Last-Minute Budget Deal",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/chicago-dodges-threat-of-shutdown-with-a-last-minute-budget-deal",
+   "published": "2026-12-29T20:43:21+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Cuba Condemns US Airstrikes, Announces\u00a0Diplomatic Break",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/cuba-condemns-us-airstrikes-announces-diplomatic-break-video",
+   "published": "2026-12-29T20:36:30+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump Defends Cuba Strike Amid Democrats' Rebuke",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/balance-of-power-12-29-2026-video",
+   "published": "2026-12-29T20:19:06+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump Finds Uneven Support for Cuba Strike Among His Own Allies",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/trump-finds-uneven-support-for-cuba-strike-among-his-own-allies",
+   "published": "2026-12-29T20:13:27+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Death toll climbs as El Ni\u00f1o ravages South America",
+   "url": "https://www.ft.com/content/0a780d37-a83b-442a-894d-78a8cbcc775c?syn-25a6b1a6=1",
+   "published": "2026-12-29T20:09:43+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Top luxury customers \u2018must have some kind of illness\u2019, Kering chief says at Gucci event",
+   "url": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
+   "published": "2026-12-29T19:28:17+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "FBI investigates theft of Google\u2019s state of the art AI model",
+   "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+   "published": "2026-12-29T19:11:29+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Weighing the Future of Data Centers in Space",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/weighing-the-future-of-data-centers-in-space-video",
+   "published": "2026-12-29T18:59:27+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Don't See 'Indication of Intent' From Cuba, Says Retired Rear Admiral",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/don-t-see-indication-of-intent-from-cuba-montgomery-video",
+   "published": "2026-12-29T18:50:30+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Waltz Says Trump Won\u2019t Let Cuba Be a Threat",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/waltz-says-trump-won-t-let-cuba-be-a-threat-video",
+   "published": "2026-12-29T18:35:30+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "US attack prompts Cuban clampdown on dissidents",
+   "url": "https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1",
+   "published": "2026-12-29T18:23:10+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Russia and China condemn US strikes on Cuba",
    "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
-   "published": "2026-12-29T16:47:23+00:00"
+   "published": "2026-12-29T18:18:13+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Qu\u00e9 es la doctrina Monroe y c\u00f3mo Trump la invoca para atacar Cuba",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/que-es-la-doctrina-monroe-y-como-trump-la-invoca-para-atacar-cuba",
+   "published": "2026-12-29T18:17:47+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Tech CEOs to testify in Democrats\u2019 first big hearing on AI safety",
+   "url": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+   "published": "2026-12-29T18:15:47+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Claim of Immediate Threat From Cuba is 'Dubious,' Says Esper",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/claim-of-immediate-threat-from-cuba-is-dubious-esper-video",
+   "published": "2026-12-29T18:13:12+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Esper Skeptical There Can Be Regime Change in Cuba",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/esper-skeptical-there-can-be-regime-change-in-cuba-video",
+   "published": "2026-12-29T18:07:05+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Democrats have limited options to quickly halt Trump\u2019s Cuba campaign",
+   "url": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
+   "published": "2026-12-29T18:00:09+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
+   "published": "2026-12-29T17:58:09+00:00"
+  },
+  {
+   "source": "The Economist",
+   "title": "Will the stock market crash at last in 2027?",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
+   "published": "2026-12-29T17:53:05+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+   "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+   "published": "2026-12-29T17:50:04+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Why did the US really attack Cuba?",
+   "url": "https://www.ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1",
+   "published": "2026-12-29T17:49:12+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january",
+   "published": "2026-12-29T17:42:24+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Trump\u2019s reckless trifecta of wars of choice",
+   "url": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1",
+   "published": "2026-12-29T17:40:36+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "\u2018Doomspending\u2019 gives the US economy a bittersweet boost",
+   "url": "https://www.ft.com/content/98d1ac2a-1195-48ec-a2e2-8180fc6a2ab8?syn-25a6b1a6=1",
+   "published": "2026-12-29T17:28:31+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge",
+   "published": "2026-12-29T17:26:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump inquieta a Taiw\u00e1n con su acercamiento a China y ataque a Cuba",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/trump-inquieta-a-taiwan-con-su-acercamiento-a-china-y-ataque-a-cuba-my8ysben",
+   "published": "2026-12-29T17:12:46+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027",
+   "published": "2026-12-29T17:11:52+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike",
+   "published": "2026-12-29T17:10:29+00:00"
   },
   {
    "source": "Bloomberg",
@@ -15,7 +249,7 @@ window.LIVE_DATA = {
   },
   {
    "source": "Bloomberg",
-   "title": "China, Russia Question US Justification for Cuba Strike at UN",
+   "title": "US Faces Broad Criticism Over Cuba at UN, Leaving Trump Isolated",
    "url": "https://www.bloomberg.com/news/articles/2026-12-29/china-russia-question-us-justification-for-cuba-strike-at-un",
    "published": "2026-12-29T16:39:54+00:00"
   },
@@ -126,240 +360,6 @@ window.LIVE_DATA = {
    "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
    "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
    "published": "2026-12-29T14:00:02+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "AI-driven megadeals push global M&A above $5tn",
-   "url": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1",
-   "published": "2026-12-29T14:00:02+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "\u2018Easy Short\u2019 Is Wrong Call for Crude as Risks Persist, Sen Says",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/-easy-short-is-wrong-call-for-crude-as-risks-persist-sen-says",
-   "published": "2026-12-29T13:47:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Credit Traders to Traverse a Minefield of Imperiled Debt in 2027",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/credit-traders-to-traverse-a-minefield-of-imperiled-debt-in-2027",
-   "published": "2026-12-29T13:45:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Spanish King Nominates Feij\u00f3o as Prime Minister Candidate",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/spanish-king-felipe-nominates-feijoo-as-prime-minister-candidate",
-   "published": "2026-12-29T13:41:24+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "US Stocks Slip as Cuba and Tech Weakness Test Year-End Optimism",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
-   "published": "2026-12-29T13:41:04+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Somalia Asks US to Drop Money-Transfer Curb Plan to Protect Poor",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/somalia-asks-us-to-drop-money-transfer-curb-plan-to-protect-poor",
-   "published": "2026-12-29T13:35:51+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump\u2019s Cuba Strikes Test US Primacy Beyond the Americas",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-cuba-strikes-test-us-primacy-beyond-the-americas-video",
-   "published": "2026-12-29T13:35:38+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Billionaire trader Chris Rokos paid himself \u00a3132mn this year",
-   "url": "https://www.ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625?syn-25a6b1a6=1",
-   "published": "2026-12-29T13:19:09+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Poland Says Crashed Drone Is Russian, Rejecting Putin\u2019s Claim",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/poland-says-crashed-drone-is-russian-rejecting-putin-s-claim",
-   "published": "2026-12-29T12:19:12+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "The Geopolitical Implications of US Airstrikes on Cuba",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-29/the-geopolitical-implications-of-us-airstrikes-on-cuba-video",
-   "published": "2026-12-29T12:18:30+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "UK parliament to snub Chinese premier during visit",
-   "url": "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac?syn-25a6b1a6=1",
-   "published": "2026-12-29T12:07:47+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Cuba Clash Rockets to Top of Democrats\u2019 Rapid-Fire Agenda",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/cuba-clash-rockets-to-top-of-democrats-rapid-fire-agenda",
-   "published": "2026-12-29T12:04:50+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Israel Plans One Million Drones in Robotics Warfare Push",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push",
-   "published": "2026-12-29T11:58:13+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Cuba \u2014 and Trump\u2019s craving to appear strong",
-   "url": "https://www.ft.com/content/d8df3b47-31d2-483b-aa80-14a75e08e8b0?syn-25a6b1a6=1",
-   "published": "2026-12-29T11:41:24+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Pakistan Sees Deadliest Year of Violence Since 2012, Data Show",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/pakistan-sees-deadliest-year-of-violence-since-2012-data-show",
-   "published": "2026-12-29T11:22:59+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Brazil\u2019s corporate defaults reach highest level in a decade",
-   "url": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
-   "published": "2026-12-29T11:00:02+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "FirstFT: A look at Cuban drones Trump claims threatened the US",
-   "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
-   "published": "2026-12-29T09:57:39+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "UK Cannot Support Trump\u2019s Strikes Against Cuba, Burnham Says",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/uk-cannot-support-trump-s-strikes-against-cuba-miliband-says",
-   "published": "2026-12-29T09:14:08+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "China\u2019s Economic Support to Cuba Faces Test After US Strikes",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/china-s-economic-support-to-cuba-faces-test-after-us-strikes",
-   "published": "2026-12-29T08:42:34+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "European Stocks Close Near Record Levels as Energy Shares Gain",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves",
-   "published": "2026-12-29T08:41:14+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Indonesia levy on miners\u2019 profits hits shares",
-   "url": "https://www.ft.com/content/e8cc4d48-c9f2-4b89-bcbe-70c8c79df759?syn-25a6b1a6=1",
-   "published": "2026-12-29T08:30:07+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Burundi Complains to Russia Over Recruitment for Ukraine War",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/burundi-complains-to-russia-over-recruitment-for-ukraine-war",
-   "published": "2026-12-29T07:12:43+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump\u2019s Cuba Strikes Test US Primacy",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-cuba-strikes-test-us-primacy-video",
-   "published": "2026-12-29T06:48:51+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
-   "published": "2026-12-29T06:47:40+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Bangladesh Lashes Out at India Over Ex-Leader\u2019s Return Bid",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/bangladesh-tarique-rahman-india-sheikh-hasina-return-bid-a-concern",
-   "published": "2026-12-29T05:46:34+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Analysts\u2019 views: hopes high for better performance in 2027 after difficult year",
-   "url": "https://www.ft.com/content/35ce624b-428c-413a-aa9f-0bae178d050e",
-   "published": "2026-12-29T05:30:02+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Saudi Prince Alwaleed\u2019s Firm Sells $2 Billion of Global Stocks",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
-   "published": "2026-12-29T05:24:21+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "The \u2018Netanyahu Intifada\u2019",
-   "url": "https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d",
-   "published": "2026-12-29T05:00:21+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "European IPOs buck global trend to shrink in 2026",
-   "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
-   "published": "2026-12-29T05:00:12+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Gibraltar\u2019s new leader refuses to negotiate sovereignty with Spain",
-   "url": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
-   "published": "2026-12-29T05:00:12+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Eight charts that show where the world is heading",
-   "url": "https://www.ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490?syn-25a6b1a6=1",
-   "published": "2026-12-29T05:00:12+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "UK banks fight their version of the \u00a3100k tax trap",
-   "url": "https://www.ft.com/content/a925e432-f829-4aee-ade6-5eee5fa96fbc?syn-25a6b1a6=1",
-   "published": "2026-12-29T05:00:12+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "11 jolly ways to spend it in January",
-   "url": "https://www.ft.com/content/187ad699-4f37-43ce-b040-dabdf8b261c0",
-   "published": "2026-12-29T05:00:12+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "China has a trade advantage \u2014 but not because of subsidies",
-   "url": "https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1",
-   "published": "2026-12-29T05:00:12+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Everyone wants airport lounge access. That\u2019s a big problem",
-   "url": "https://www.ft.com/content/784be7ae-08ba-4531-9038-fcc58a6fc6cc?syn-25a6b1a6=1",
-   "published": "2026-12-29T05:00:12+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Civil service numbers hit 21-year high despite Labour\u2019s vow of cuts",
-   "url": "https://www.ft.com/content/1827a37c-a29c-4b38-98df-320791fba715?syn-25a6b1a6=1",
-   "published": "2026-12-29T05:00:12+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "10 \u2018grey swans\u2019 for markets in 2027",
-   "url": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
-   "published": "2026-12-29T05:00:12+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Why Copenhagen is the coolest place to knit",
-   "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
-   "published": "2026-12-29T05:00:04+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
-   "url": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6=1",
-   "published": "2026-12-29T05:00:04+00:00"
   }
  ],
  "yields": {
@@ -367,14 +367,10 @@ window.LIVE_DATA = {
    "country": "United States",
    "series": "US Treasury par yield curve, 10 Yr",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-   "value": 5.04,
-   "as_of": "2026-12-28",
-   "change_1d_bp": 0.0,
+   "value": 5.07,
+   "as_of": "2026-12-29",
+   "change_1d_bp": 3.0,
    "history": [
-    {
-     "d": "2026-03-12",
-     "v": 4.27
-    },
     {
      "d": "2026-03-13",
      "v": 4.28
@@ -1170,9 +1166,13 @@ window.LIVE_DATA = {
     {
      "d": "2026-12-28",
      "v": 5.04
+    },
+    {
+     "d": "2026-12-29",
+     "v": 5.07
     }
    ],
-   "fetched_at": "2026-12-29T17:07:54+00:00",
+   "fetched_at": "2026-12-29T23:27:12+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1748,7 +1748,7 @@ window.LIVE_DATA = {
      "v": 3.3094149421
     }
    ],
-   "fetched_at": "2026-12-29T17:07:55+00:00",
+   "fetched_at": "2026-12-29T23:27:14+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2296,7 +2296,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2026-12-29T17:07:55+00:00",
+   "fetched_at": "2026-12-29T23:27:15+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2840,7 +2840,7 @@ window.LIVE_DATA = {
      "v": 2.765
     }
    ],
-   "fetched_at": "2026-12-29T17:07:58+00:00",
+   "fetched_at": "2026-12-29T23:27:18+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3652,7 +3652,7 @@ window.LIVE_DATA = {
      "v": 3.7
     }
    ],
-   "fetched_at": "2026-12-29T17:07:58+00:00",
+   "fetched_at": "2026-12-29T23:27:18+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4216,7 +4216,7 @@ window.LIVE_DATA = {
      "v": 4.823
     }
    ],
-   "fetched_at": "2026-12-29T17:07:59+00:00",
+   "fetched_at": "2026-12-29T23:27:19+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4249,7 +4249,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-29",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-29T17:08:00+00:00",
+  "fetched_at": "2026-12-29T23:27:20+00:00",
   "error": null,
   "pairs": [
    {
