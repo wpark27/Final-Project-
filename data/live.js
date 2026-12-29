@@ -1,6 +1,258 @@
 window.LIVE_DATA = {
- "updated": "2026-12-29T08:10:08+00:00",
+ "updated": "2026-12-29T17:07:53+00:00",
  "news": [
+  {
+   "source": "Financial Times",
+   "title": "Putin joins world leaders in condemning US strikes on Cuba",
+   "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
+   "published": "2026-12-29T16:47:23+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Ukraine Drone Commander Warns AI Could Make Weapons Uncontrollable in War",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/ukraine-drone-commander-warns-ai-could-make-weapons-uncontrollable-in-war",
+   "published": "2026-12-29T16:46:36+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "China, Russia Question US Justification for Cuba Strike at UN",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/china-russia-question-us-justification-for-cuba-strike-at-un",
+   "published": "2026-12-29T16:39:54+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Blizzards Hit the Pacific Northwest, Nor'easter Eases in the East",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/pacific-storms-bring-heavy-snow-and-travel-disruptions-video",
+   "published": "2026-12-29T16:39:16+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Cuba Faces Harsher Repression After US Strike, Rights Groups Say",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/rights-groups-warn-of-more-repression-in-cuba-after-us-strike",
+   "published": "2026-12-29T16:31:10+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Earnings Expectations Are Too High, Says Crossmark's Fernandez",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/earnings-expectations-are-too-high-says-fernandez-video",
+   "published": "2026-12-29T16:28:10+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Ghana Cedi Gains Most in Four Months; GoldBod Sells More Dollars",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/ghana-cedi-gains-most-in-four-months-goldbod-sells-more-dollars",
+   "published": "2026-12-29T16:24:40+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Nor\u2019easter Delays Flights, Plunges 700,000 US Customers Into Darkness",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/nor-easter-delays-flights-video",
+   "published": "2026-12-29T16:23:40+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Key Tata Trust Gets Regulator Nod to Appoint Members by Jan. 15",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/key-tata-trust-gets-regulator-nod-to-appoint-members-by-jan-15",
+   "published": "2026-12-29T16:17:53+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "A Key Question for Markets in 2027",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/a-key-question-for-markets-in-2027",
+   "published": "2026-12-29T16:00:01+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Stocks Waver, Treasuries Rise as Investors Weigh US Attack on Cuba",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/bloomberg-surveillance-12-29-2026-video",
+   "published": "2026-12-29T15:55:50+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Argentina Hikes Price Tag for Golden Passports to $500,000",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/argentina-hikes-price-tag-for-golden-passports-to-500-000",
+   "published": "2026-12-29T15:23:10+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Putin Offers Solidarity But No Aid to Cuba After US Strikes",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/putin-offers-solidarity-but-no-aid-to-cuba-after-us-strikes",
+   "published": "2026-12-29T15:21:29+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Ethiopia has a new emperor",
+   "url": "https://www.ft.com/content/3d196191-2a78-4063-93ce-4ee2f0c796ca?syn-25a6b1a6=1",
+   "published": "2026-12-29T15:13:09+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Sweden to Deepen Stegra Analysis Before State Support Decision",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/sweden-to-deepen-stegra-analysis-before-state-support-decision",
+   "published": "2026-12-29T15:08:58+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump\u2019s Next Steps in Question Following Cuban Airstrikes",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-next-steps-in-question-after-cuban-airstrikes-video",
+   "published": "2026-12-29T14:51:18+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Nigeria Plans $50 Billion Budget, Tax Cuts to Spur Growth",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/nigeria-plans-50-billion-budget-tax-cuts-to-spur-growth",
+   "published": "2026-12-29T14:44:37+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Taiwan Rattled as Trump Echoes Xi\u2019s Talking Points, Strikes Cuba",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/taiwan-rattled-as-trump-echoes-xi-s-talking-points-strikes-cuba",
+   "published": "2026-12-29T14:25:52+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Italy\u2019s Meloni Extends Ukraine Arms Aid Despite Coalition Rifts",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-s-meloni-extends-ukraine-arms-aid-despite-coalition-rifts",
+   "published": "2026-12-29T14:15:01+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Must 'Kick the Tires' on Cuban 'Imminent Threat' Claims, Says Jack Devine",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-cuba-imminent-threat-claim-under-scrutiny-video",
+   "published": "2026-12-29T14:03:52+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+   "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
+   "published": "2026-12-29T14:00:02+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "AI-driven megadeals push global M&A above $5tn",
+   "url": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1",
+   "published": "2026-12-29T14:00:02+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "\u2018Easy Short\u2019 Is Wrong Call for Crude as Risks Persist, Sen Says",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/-easy-short-is-wrong-call-for-crude-as-risks-persist-sen-says",
+   "published": "2026-12-29T13:47:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Credit Traders to Traverse a Minefield of Imperiled Debt in 2027",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/credit-traders-to-traverse-a-minefield-of-imperiled-debt-in-2027",
+   "published": "2026-12-29T13:45:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Spanish King Nominates Feij\u00f3o as Prime Minister Candidate",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/spanish-king-felipe-nominates-feijoo-as-prime-minister-candidate",
+   "published": "2026-12-29T13:41:24+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "US Stocks Slip as Cuba and Tech Weakness Test Year-End Optimism",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
+   "published": "2026-12-29T13:41:04+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Somalia Asks US to Drop Money-Transfer Curb Plan to Protect Poor",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/somalia-asks-us-to-drop-money-transfer-curb-plan-to-protect-poor",
+   "published": "2026-12-29T13:35:51+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump\u2019s Cuba Strikes Test US Primacy Beyond the Americas",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-cuba-strikes-test-us-primacy-beyond-the-americas-video",
+   "published": "2026-12-29T13:35:38+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Billionaire trader Chris Rokos paid himself \u00a3132mn this year",
+   "url": "https://www.ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625?syn-25a6b1a6=1",
+   "published": "2026-12-29T13:19:09+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Poland Says Crashed Drone Is Russian, Rejecting Putin\u2019s Claim",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/poland-says-crashed-drone-is-russian-rejecting-putin-s-claim",
+   "published": "2026-12-29T12:19:12+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "The Geopolitical Implications of US Airstrikes on Cuba",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-29/the-geopolitical-implications-of-us-airstrikes-on-cuba-video",
+   "published": "2026-12-29T12:18:30+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "UK parliament to snub Chinese premier during visit",
+   "url": "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac?syn-25a6b1a6=1",
+   "published": "2026-12-29T12:07:47+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Cuba Clash Rockets to Top of Democrats\u2019 Rapid-Fire Agenda",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/cuba-clash-rockets-to-top-of-democrats-rapid-fire-agenda",
+   "published": "2026-12-29T12:04:50+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Israel Plans One Million Drones in Robotics Warfare Push",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/israel-plans-one-million-drones-in-robotics-warfare-push",
+   "published": "2026-12-29T11:58:13+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Cuba \u2014 and Trump\u2019s craving to appear strong",
+   "url": "https://www.ft.com/content/d8df3b47-31d2-483b-aa80-14a75e08e8b0?syn-25a6b1a6=1",
+   "published": "2026-12-29T11:41:24+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Pakistan Sees Deadliest Year of Violence Since 2012, Data Show",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/pakistan-sees-deadliest-year-of-violence-since-2012-data-show",
+   "published": "2026-12-29T11:22:59+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Brazil\u2019s corporate defaults reach highest level in a decade",
+   "url": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
+   "published": "2026-12-29T11:00:02+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "FirstFT: A look at Cuban drones Trump claims threatened the US",
+   "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
+   "published": "2026-12-29T09:57:39+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "UK Cannot Support Trump\u2019s Strikes Against Cuba, Burnham Says",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/uk-cannot-support-trump-s-strikes-against-cuba-miliband-says",
+   "published": "2026-12-29T09:14:08+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "China\u2019s Economic Support to Cuba Faces Test After US Strikes",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/china-s-economic-support-to-cuba-faces-test-after-us-strikes",
+   "published": "2026-12-29T08:42:34+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "European Stocks Close Near Record Levels as Energy Shares Gain",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves",
+   "published": "2026-12-29T08:41:14+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Indonesia levy on miners\u2019 profits hits shares",
+   "url": "https://www.ft.com/content/e8cc4d48-c9f2-4b89-bcbe-70c8c79df759?syn-25a6b1a6=1",
+   "published": "2026-12-29T08:30:07+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "Burundi Complains to Russia Over Recruitment for Ukraine War",
@@ -15,21 +267,15 @@ window.LIVE_DATA = {
   },
   {
    "source": "Bloomberg",
-   "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+   "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
    "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
    "published": "2026-12-29T06:47:40+00:00"
   },
   {
    "source": "Bloomberg",
-   "title": "Bangladesh Calls India\u2019s Role in Hasina Return Bid a Concern",
+   "title": "Bangladesh Lashes Out at India Over Ex-Leader\u2019s Return Bid",
    "url": "https://www.bloomberg.com/news/articles/2026-12-29/bangladesh-tarique-rahman-india-sheikh-hasina-return-bid-a-concern",
    "published": "2026-12-29T05:46:34+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "FirstFT: Trump set for showdown with US Congress over Cuba strikes",
-   "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
-   "published": "2026-12-29T05:31:17+00:00"
   },
   {
    "source": "Financial Times",
@@ -63,7 +309,7 @@ window.LIVE_DATA = {
   },
   {
    "source": "Financial Times",
-   "title": "Charts of the Year 2026",
+   "title": "Eight charts that show where the world is heading",
    "url": "https://www.ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490?syn-25a6b1a6=1",
    "published": "2026-12-29T05:00:12+00:00"
   },
@@ -87,12 +333,6 @@ window.LIVE_DATA = {
   },
   {
    "source": "Financial Times",
-   "title": "UK parliament to snub Chinese premier during visit",
-   "url": "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac?syn-25a6b1a6=1",
-   "published": "2026-12-29T05:00:12+00:00"
-  },
-  {
-   "source": "Financial Times",
    "title": "Everyone wants airport lounge access. That\u2019s a big problem",
    "url": "https://www.ft.com/content/784be7ae-08ba-4531-9038-fcc58a6fc6cc?syn-25a6b1a6=1",
    "published": "2026-12-29T05:00:12+00:00"
@@ -101,6 +341,12 @@ window.LIVE_DATA = {
    "source": "Financial Times",
    "title": "Civil service numbers hit 21-year high despite Labour\u2019s vow of cuts",
    "url": "https://www.ft.com/content/1827a37c-a29c-4b38-98df-320791fba715?syn-25a6b1a6=1",
+   "published": "2026-12-29T05:00:12+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "10 \u2018grey swans\u2019 for markets in 2027",
+   "url": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
    "published": "2026-12-29T05:00:12+00:00"
   },
   {
@@ -114,252 +360,6 @@ window.LIVE_DATA = {
    "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
    "url": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6=1",
    "published": "2026-12-29T05:00:04+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Tempted to keep the holiday going \u2014 in Costa Rica?",
-   "url": "https://www.ft.com/content/84026622-55ce-4a20-af1d-e1e422f0e2b2",
-   "published": "2026-12-29T05:00:03+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "UK urged to stockpile critical minerals from old batteries",
-   "url": "https://www.ft.com/content/2b059305-76d0-4a0a-991a-94e54a2a46c1?syn-25a6b1a6=1",
-   "published": "2026-12-29T05:00:03+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Shell targeted in series of climate legal test cases",
-   "url": "https://www.ft.com/content/91002361-0c18-452a-bb6f-4acc71f083eb?syn-25a6b1a6=1",
-   "published": "2026-12-29T05:00:03+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Drugmakers snap up Chinese medicines in record licensing spree",
-   "url": "https://www.ft.com/content/88bc6cf3-e06d-4402-a435-66ddeba6f7dd?syn-25a6b1a6=1",
-   "published": "2026-12-29T05:00:03+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "China States Opposition to US Strikes on Cuba",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video",
-   "published": "2026-12-29T04:32:57+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
-   "published": "2026-12-29T03:58:23+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump",
-   "published": "2026-12-29T03:29:04+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Soybeans Edge up on Strong US Exports and Brazil Weather Woes",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-edge-up-on-strong-us-exports-and-brazil-weather-woes",
-   "published": "2026-12-29T03:19:56+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Anwar\u2019s Cabinet Moves Downgrade UMNO, Elevate Sarawak Allies",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/malaysia-s-anwar-offers-zahid-lesser-role-as-sarawak-gains-clout",
-   "published": "2026-12-29T02:52:06+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
-   "published": "2026-12-29T02:46:48+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump\u2019s Cuba Strike Tests Bloc Forged by Carney, Lula, Sheinbaum",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/trump-s-cuba-strike-tests-bloc-forged-by-carney-lula-sheinbaum",
-   "published": "2026-12-29T02:44:38+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Hong Kong\u2019s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
-   "published": "2026-12-29T02:37:28+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Nifty Likely to be Sideways Till March, Emkay Says",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/nifty-likely-to-be-sideways-till-march-emkay-says",
-   "published": "2026-12-29T02:32:37+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Who really is in charge in Cuba?",
-   "url": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
-   "published": "2026-12-29T02:22:58+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Cuban President Warns of Being Dragged Into War",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-29/cuban-president-warns-of-being-dragged-into-war-video",
-   "published": "2026-12-29T02:19:31+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
-   "published": "2026-12-29T02:14:44+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Chinese stock markets hit by \u2018absolutely brutal\u2019 tech sell-off in 2026",
-   "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
-   "published": "2026-12-29T01:00:01+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Trump set for showdown with Congress over Cuba strikes",
-   "url": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
-   "published": "2026-12-29T00:52:44+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
-   "published": "2026-12-29T00:07:45+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Bets on Cuba Strike as Questions Swirl About Next Steps",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/trump-bets-on-cuba-strike-as-questions-swirl-about-next-steps",
-   "published": "2026-12-28T23:32:25+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "US strikes Cuba as it happened: President leads anti-US rallies in Havana",
-   "url": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
-   "published": "2026-12-28T23:27:26+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Latest Oil Market News and Analysis for Dec. 29",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
-   "published": "2026-12-28T23:08:52+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Albanese Says Australia \u2018Deeply Concerned\u2019 by US Strikes on Cuba",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/albanese-says-australia-deeply-concerned-by-us-strikes-on-cuba-my7v88ie",
-   "published": "2026-12-28T22:45:24+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "World Leaders Join Condemnation of US Strikes on Cuba",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-28/world-leaders-join-condemnation-of-us-strikes-on-cuba-video",
-   "published": "2026-12-28T22:27:19+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Stocks Advance as Tech Leads, Treasuries Decline: Markets Wrap",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-   "published": "2026-12-28T22:17:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Says \u201cWe\u2019re Not Finished\u201d After US Strikes",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video",
-   "published": "2026-12-28T21:40:11+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "How Trump\u2019s Cuba campaign unfolded",
-   "url": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
-   "published": "2026-12-28T21:35:27+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump\u2019s Cuba Strikes Test US Primacy and Split the Hemisphere",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/trump-s-cuba-strikes-test-us-primacy-and-split-the-hemisphere",
-   "published": "2026-12-28T21:29:16+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Cuban President Denies US Talks, Warns of Being Dragged Into War",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/cuban-president-denies-us-talks-warns-of-being-dragged-into-war",
-   "published": "2026-12-28T21:16:25+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "How US Strike Shifts Balance for Cuba, Congress and China",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-us-strike-shifts-balance-for-cuba-congress-and-china",
-   "published": "2026-12-28T20:53:47+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "World is in a transitional moment: NASDAQ\u2019s Friedman",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video",
-   "published": "2026-12-28T20:39:35+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Signs Cubans 'Willing to Talk', Says Brig. Gen. Mark Kimmitt",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-28/signs-cubans-willing-to-talk-brig-gen-mark-kimmitt-video",
-   "published": "2026-12-28T20:23:36+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Brazil Treasury Projects Rising Gross Debt in Lula\u2019s Fourth Term",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
-   "published": "2026-12-28T20:21:17+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "US Targets Cuban Drone and Missile Sites",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-28/balance-of-power-12-28-2026-video",
-   "published": "2026-12-28T20:06:27+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump 'Not Afraid to Lead' on Cuba, Says Haley Stevens",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-not-afraid-to-lead-on-cuba-says-haley-stevens-video",
-   "published": "2026-12-28T19:21:25+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Bokeh's Forrest Sees 'Rocky' Year Ahead for Stocks",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-28/bokeh-s-forrest-sees-rocky-year-ahead-for-stocks-video",
-   "published": "2026-12-28T18:58:41+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "US gives Cuba a \u2018short\u2019 window to negotiate after strikes",
-   "url": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
-   "published": "2026-12-28T18:48:58+00:00"
-  },
-  {
-   "source": "The Economist",
-   "title": "AI is making recruiters return to old talent-hunting ways",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
-   "published": "2026-12-28T18:44:36+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "How China Can Hit Back at US Over New AI Chip Curbs",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/how-china-can-hit-back-at-us-over-new-ai-chip-curbs",
-   "published": "2026-12-28T18:44:05+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "\u2018Viva Marco Rubio\u2019 Chants Ring Across Miami\u2019s Cuban Exile Haven",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/-viva-marco-rubio-chants-ring-across-miami-s-cuban-exile-haven",
-   "published": "2026-12-28T18:42:19+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Experts React to the US Airstrikes on Cuba",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-28/experts-react-to-the-us-airstrikes-on-cuba-video",
-   "published": "2026-12-28T18:38:58+00:00"
   }
  ],
  "yields": {
@@ -1172,16 +1172,16 @@ window.LIVE_DATA = {
      "v": 5.04
     }
    ],
-   "fetched_at": "2026-12-29T08:10:10+00:00",
+   "fetched_at": "2026-12-29T17:07:54+00:00",
    "error": null
   },
   "European Central Bank": {
    "country": "Euro area",
    "series": "ECB euro-area AAA government bond spot yield, 10Y",
    "source_url": "https://data.ecb.europa.eu/",
-   "value": 3.2999501532,
-   "as_of": "2026-12-24",
-   "change_1d_bp": 0.5,
+   "value": 3.3094149421,
+   "as_of": "2026-12-28",
+   "change_1d_bp": 0.9,
    "history": [
     {
      "d": "2026-06-12",
@@ -1742,9 +1742,13 @@ window.LIVE_DATA = {
     {
      "d": "2026-12-24",
      "v": 3.2999501532
+    },
+    {
+     "d": "2026-12-28",
+     "v": 3.3094149421
     }
    ],
-   "fetched_at": "2026-12-29T08:10:14+00:00",
+   "fetched_at": "2026-12-29T17:07:55+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2292,7 +2296,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2026-12-29T08:10:15+00:00",
+   "fetched_at": "2026-12-29T17:07:55+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2836,7 +2840,7 @@ window.LIVE_DATA = {
      "v": 2.765
     }
    ],
-   "fetched_at": "2026-12-29T08:10:18+00:00",
+   "fetched_at": "2026-12-29T17:07:58+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3648,7 +3652,7 @@ window.LIVE_DATA = {
      "v": 3.7
     }
    ],
-   "fetched_at": "2026-12-29T08:10:18+00:00",
+   "fetched_at": "2026-12-29T17:07:58+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4212,7 +4216,7 @@ window.LIVE_DATA = {
      "v": 4.823
     }
    ],
-   "fetched_at": "2026-12-29T08:10:18+00:00",
+   "fetched_at": "2026-12-29T17:07:59+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4242,23 +4246,19 @@ window.LIVE_DATA = {
   "note": "Set ACLED_EMAIL / ACLED_PASSWORD (free ACLED account) to enable conflict event counts."
  },
  "fx": {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-29T08:10:19+00:00",
+  "fetched_at": "2026-12-29T17:08:00+00:00",
   "error": null,
   "pairs": [
    {
     "pair": "EUR/USD",
     "base": "EUR",
     "quote": "USD",
-    "rate": 1.0677,
-    "change_pct": -0.17,
+    "rate": 1.0662,
+    "change_pct": -0.14,
     "history": [
-     {
-      "d": "2026-09-30",
-      "v": 1.1355
-     },
      {
       "d": "2026-10-01",
       "v": 1.1298
@@ -4506,6 +4506,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-28",
       "v": 1.0677
+     },
+     {
+      "d": "2026-12-29",
+      "v": 1.0662
      }
     ]
    },
@@ -4513,13 +4517,9 @@ window.LIVE_DATA = {
     "pair": "GBP/USD",
     "base": "GBP",
     "quote": "USD",
-    "rate": 1.278101,
-    "change_pct": 0.05,
+    "rate": 1.278187,
+    "change_pct": 0.01,
     "history": [
-     {
-      "d": "2026-09-30",
-      "v": 1.328645
-     },
      {
       "d": "2026-10-01",
       "v": 1.323369
@@ -4767,6 +4767,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-28",
       "v": 1.278101
+     },
+     {
+      "d": "2026-12-29",
+      "v": 1.278187
      }
     ]
    },
@@ -4774,13 +4778,9 @@ window.LIVE_DATA = {
     "pair": "USD/JPY",
     "base": "USD",
     "quote": "JPY",
-    "rate": 162.573757,
-    "change_pct": 0.38,
+    "rate": 162.793097,
+    "change_pct": 0.13,
     "history": [
-     {
-      "d": "2026-09-30",
-      "v": 156.996918
-     },
      {
       "d": "2026-10-01",
       "v": 157.983714
@@ -5028,6 +5028,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-28",
       "v": 162.573757
+     },
+     {
+      "d": "2026-12-29",
+      "v": 162.793097
      }
     ]
    },
@@ -5035,13 +5039,9 @@ window.LIVE_DATA = {
     "pair": "USD/CHF",
     "base": "USD",
     "quote": "CHF",
-    "rate": 0.865131,
-    "change_pct": 0.04,
+    "rate": 0.866817,
+    "change_pct": 0.19,
     "history": [
-     {
-      "d": "2026-09-30",
-      "v": 0.834698
-     },
      {
       "d": "2026-10-01",
       "v": 0.835281
@@ -5289,6 +5289,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-28",
       "v": 0.865131
+     },
+     {
+      "d": "2026-12-29",
+      "v": 0.866817
      }
     ]
    },
@@ -5296,13 +5300,9 @@ window.LIVE_DATA = {
     "pair": "USD/CAD",
     "base": "USD",
     "quote": "CAD",
-    "rate": 1.434954,
-    "change_pct": -0.1,
+    "rate": 1.438379,
+    "change_pct": 0.24,
     "history": [
-     {
-      "d": "2026-09-30",
-      "v": 1.418318
-     },
      {
       "d": "2026-10-01",
       "v": 1.424588
@@ -5550,6 +5550,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-28",
       "v": 1.434954
+     },
+     {
+      "d": "2026-12-29",
+      "v": 1.438379
      }
     ]
    },
@@ -5557,13 +5561,9 @@ window.LIVE_DATA = {
     "pair": "AUD/USD",
     "base": "AUD",
     "quote": "USD",
-    "rate": 0.650085,
-    "change_pct": -0.24,
+    "rate": 0.650717,
+    "change_pct": 0.1,
     "history": [
-     {
-      "d": "2026-09-30",
-      "v": 0.696754
-     },
      {
       "d": "2026-10-01",
       "v": 0.695048
@@ -5811,6 +5811,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-28",
       "v": 0.650085
+     },
+     {
+      "d": "2026-12-29",
+      "v": 0.650717
      }
     ]
    },
@@ -5818,13 +5822,9 @@ window.LIVE_DATA = {
     "pair": "USD/CNY",
     "base": "USD",
     "quote": "CNY",
-    "rate": 6.683057,
-    "change_pct": 0.06,
+    "rate": 6.672576,
+    "change_pct": -0.16,
     "history": [
-     {
-      "d": "2026-09-30",
-      "v": 6.704535
-     },
      {
       "d": "2026-10-01",
       "v": 6.704549
@@ -6072,6 +6072,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-28",
       "v": 6.683057
+     },
+     {
+      "d": "2026-12-29",
+      "v": 6.672576
      }
     ]
    },
@@ -6079,13 +6083,9 @@ window.LIVE_DATA = {
     "pair": "USD/INR",
     "base": "USD",
     "quote": "INR",
-    "rate": 93.495832,
-    "change_pct": 0.65,
+    "rate": 93.5725,
+    "change_pct": 0.08,
     "history": [
-     {
-      "d": "2026-09-30",
-      "v": 95.834875
-     },
      {
       "d": "2026-10-01",
       "v": 96.328554
@@ -6333,6 +6333,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-28",
       "v": 93.495832
+     },
+     {
+      "d": "2026-12-29",
+      "v": 93.5725
      }
     ]
    },
@@ -6340,13 +6344,9 @@ window.LIVE_DATA = {
     "pair": "EUR/GBP",
     "base": "EUR",
     "quote": "GBP",
-    "rate": 0.83538,
-    "change_pct": -0.22,
+    "rate": 0.83415,
+    "change_pct": -0.15,
     "history": [
-     {
-      "d": "2026-09-30",
-      "v": 0.85463
-     },
      {
       "d": "2026-10-01",
       "v": 0.85373
@@ -6594,6 +6594,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-28",
       "v": 0.83538
+     },
+     {
+      "d": "2026-12-29",
+      "v": 0.83415
      }
     ]
    },
@@ -6601,13 +6605,9 @@ window.LIVE_DATA = {
     "pair": "EUR/JPY",
     "base": "EUR",
     "quote": "JPY",
-    "rate": 173.58,
-    "change_pct": 0.21,
+    "rate": 173.57,
+    "change_pct": -0.01,
     "history": [
-     {
-      "d": "2026-09-30",
-      "v": 178.27
-     },
      {
       "d": "2026-10-01",
       "v": 178.49
@@ -6855,6 +6855,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-28",
       "v": 173.58
+     },
+     {
+      "d": "2026-12-29",
+      "v": 173.57
      }
     ]
    },
@@ -6862,13 +6866,9 @@ window.LIVE_DATA = {
     "pair": "EUR/CHF",
     "base": "EUR",
     "quote": "CHF",
-    "rate": 0.9237,
-    "change_pct": -0.13,
+    "rate": 0.9242,
+    "change_pct": 0.05,
     "history": [
-     {
-      "d": "2026-09-30",
-      "v": 0.9478
-     },
      {
       "d": "2026-10-01",
       "v": 0.9437
@@ -7116,6 +7116,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-28",
       "v": 0.9237
+     },
+     {
+      "d": "2026-12-29",
+      "v": 0.9242
      }
     ]
    },
@@ -7123,13 +7127,9 @@ window.LIVE_DATA = {
     "pair": "USD/SEK",
     "base": "USD",
     "quote": "SEK",
-    "rate": 10.521214,
-    "change_pct": 0.13,
+    "rate": 10.540236,
+    "change_pct": 0.18,
     "history": [
-     {
-      "d": "2026-09-30",
-      "v": 9.978864
-     },
      {
       "d": "2026-10-01",
       "v": 10.029209
@@ -7377,6 +7377,10 @@ window.LIVE_DATA = {
      {
       "d": "2026-12-28",
       "v": 10.521214
+     },
+     {
+      "d": "2026-12-29",
+      "v": 10.540236
      }
     ]
    }
