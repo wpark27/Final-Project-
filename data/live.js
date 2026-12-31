@@ -1,6 +1,144 @@
 window.LIVE_DATA = {
- "updated": "2026-12-30T20:43:19+00:00",
+ "updated": "2026-12-31T01:38:58+00:00",
  "news": [
+  {
+   "source": "Bloomberg",
+   "title": "Copper to Cap Turbulent Year With First Annual Drop Since 2022",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/copper-to-cap-turbulent-year-with-first-annual-drop-since-2022",
+   "published": "2026-12-31T00:58:55+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+   "published": "2026-12-31T00:23:28+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+   "published": "2026-12-31T00:22:11+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "What next for India\u2019s \u2018cockroach\u2019 youth movement",
+   "url": "https://www.ft.com/content/b5c1d1d2-7450-458d-aa72-41bcde38517c?syn-25a6b1a6=1",
+   "published": "2026-12-31T00:11:17+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Top nickel producer Indonesia facing \u2018difficult\u2019 choice over output curbs",
+   "url": "https://www.ft.com/content/74505bc9-c973-489b-803c-5b6fa9fcb57a?syn-25a6b1a6=1",
+   "published": "2026-12-31T00:09:21+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Singapore Fines CIMB $1.7 Million for Anti-Laundering\u00a0Lapses",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses",
+   "published": "2026-12-31T00:01:17+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "UK Urged to Ease Fiscal Rules and Back AI With $19\u00a0Billion Build",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/uk-urged-to-ease-fiscal-rules-and-back-ai-with-15-billion-build",
+   "published": "2026-12-31T00:01:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
+   "published": "2026-12-31T00:00:00+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "US-China Rare Earth Feud Risks \u2018Domino Effect,\u2019 Mining CEO Says",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/us-china-rare-earth-feud-risks-domino-effect-mining-ceo-says",
+   "published": "2026-12-30T23:23:33+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+   "published": "2026-12-30T23:01:59+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Merz Hails German Economic Revival After Bruising Election Year",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/merz-hails-german-economic-revival-after-bruising-election-year",
+   "published": "2026-12-30T23:00:00+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Head of ONS and Lloyds chief executive receive New Year honours",
+   "url": "https://www.ft.com/content/842a22c9-5f6c-45b8-bfcf-2c13a722943b?syn-25a6b1a6=1",
+   "published": "2026-12-30T22:30:07+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "LLoyds Bank\u2019s Nunn Joins Formula 1 Star Norris on UK Honors List",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/lloyds-bank-s-nunn-joins-formula-1-star-norris-on-uk-honors-list",
+   "published": "2026-12-30T22:30:00+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "US urges companies to accelerate efforts to upgrade encryption",
+   "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+   "published": "2026-12-30T22:27:46+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Asian Stocks Drop in Thin Trading, Oil Advances: Markets Wrap",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+   "published": "2026-12-30T22:16:28+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Becerra Replaces Chopra as Chief California Business Regulator",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/becerra-ousts-chopra-as-chief-california-business-regulator",
+   "published": "2026-12-30T22:11:12+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Democrats Look to Fulfill Promises in 120th Congress",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/democrats-look-to-fulfill-promises-in-120th-congress-video",
+   "published": "2026-12-30T22:02:32+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Optimizing Women's Portfolios for \"Wealth Care\": Masters in Business with Sylvia Kwan",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/masters-in-business-with-sylvia-kwan-video",
+   "published": "2026-12-30T22:01:05+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
+   "published": "2026-12-30T21:20:50+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Trump DOJ Fast-Tracks Death Penalty in Texas, Mississippi",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/trump-doj-fast-tracks-death-penalty-in-texas-mississippi",
+   "published": "2026-12-30T21:20:47+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "US stocks slip after Fed minutes hint at further rate rises",
+   "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+   "published": "2026-12-30T21:14:13+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Fed Minutes Show All Officials Supported December Rate Hike",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+   "published": "2026-12-30T20:42:12+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "US Probes Source of Purported Cuban Weapons",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/balance-of-power-12-30-2026-video",
+   "published": "2026-12-30T20:40:07+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "US Attack on Cuba: What\u2019s Behind Trump\u2019s Decision",
@@ -21,9 +159,15 @@ window.LIVE_DATA = {
   },
   {
    "source": "Bloomberg",
-   "title": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show",
+   "title": "Minutes Show All Fed Officials Supported December Rate Hike",
    "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
    "published": "2026-12-30T19:30:23+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Ex-WilmerHale Lawyer Probed Over Chinese Espionage Allegation",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/ex-wilmerhale-lawyer-probed-over-chinese-espionage-allegation",
+   "published": "2026-12-30T19:29:36+00:00"
   },
   {
    "source": "Bloomberg",
@@ -216,150 +360,6 @@ window.LIVE_DATA = {
    "title": "US strikes won\u2019t deliver a brighter future for Cuba",
    "url": "https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde",
    "published": "2026-12-30T15:28:52+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Oil shocks, AI jitters and a crypto crash \u2014 2026 in charts",
-   "url": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
-   "published": "2026-12-30T15:27:47+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "China advanced options to assault Taiwan, says Pentagon",
-   "url": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1",
-   "published": "2026-12-30T15:16:47+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Speaks to Putin, Hails Russia-Ukraine Prisoner Exchanges",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/trump-speaks-to-putin-hails-russia-ukraine-prisoner-exchanges",
-   "published": "2026-12-30T14:18:58+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "UAE to try Flydubai co-pilot for terrorism",
-   "url": "https://www.ft.com/content/47c1b68c-7286-4cff-a08e-fda5ed9de386?syn-25a6b1a6=1",
-   "published": "2026-12-30T14:11:01+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Mozambique Vows to Bolster Security After Deadly Terror Attacks",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/mozambique-vows-to-bolster-security-after-deadly-terror-attacks",
-   "published": "2026-12-30T14:01:28+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "George Soros gives Open Society Foundations control of family office",
-   "url": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
-   "published": "2026-12-30T14:00:03+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Wall Street\u2019s elite investment banks leave rivals in the dust",
-   "url": "https://www.ft.com/content/bd04fe55-0173-41f9-b2aa-ca587ab2e596?syn-25a6b1a6=1",
-   "published": "2026-12-30T14:00:03+00:00"
-  },
-  {
-   "source": "The Economist",
-   "title": "Cartoon: A looming threat for 2027",
-   "url": "https://www.economist.com/the-world-this-week/2026/12/30/cartoon-a-looming-threat-for-2027",
-   "published": "2026-12-30T13:58:07+00:00"
-  },
-  {
-   "source": "The Economist",
-   "title": "The world this week",
-   "url": "https://www.economist.com/the-world-this-week/2026/12/30/the-world-this-week",
-   "published": "2026-12-30T13:58:07+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Administration Faces Mounting Criticism on Cuba",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-30/trump-administration-faces-mounting-criticism-on-cuba-video",
-   "published": "2026-12-30T13:56:29+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Trump tracker: the latest data on US tariffs, trade and economy",
-   "url": "https://www.ft.com/content/2c473393-35fb-479d-8bba-236a1a98087c?syn-25a6b1a6=1",
-   "published": "2026-12-30T13:50:52+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "BMO\u2019s Bond Market Share Hits 20-Year Low Amid Hyperscaler Boom",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/bmo-s-bond-market-share-hits-20-year-low-amid-hyperscaler-boom",
-   "published": "2026-12-30T13:20:47+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
-   "published": "2026-12-30T13:12:30+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "2027 Holds Optimism for Ukraine",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-30/opinion-2027-holds-optimism-for-ukraine-video",
-   "published": "2026-12-30T13:03:54+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "US Stocks Touch Session Low as Tech Drops on Mounting AI Worry",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
-   "published": "2026-12-30T12:48:36+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Turkey removes Russian missiles in bid to secure US F-35 jets",
-   "url": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1",
-   "published": "2026-12-30T12:36:22+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Political Winners and Losers of 2026",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-12-30/political-winners-and-losers-of-2026",
-   "published": "2026-12-30T12:24:19+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Japan\u2019s SMFG to take control of India\u2019s Yes Bank in $5.7bn deal",
-   "url": "https://www.ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0?syn-25a6b1a6=1",
-   "published": "2026-12-30T12:21:46+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Prabowo\u2019s Big Spending Plan Strain Indonesia's Regions",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-30/prabowo-s-big-spending-plan-strain-indonesia-s-regions-video",
-   "published": "2026-12-30T12:06:12+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "British indie films miss out on \u00a31bn cinema revival",
-   "url": "https://www.ft.com/content/e2ae6b2b-227f-4280-964f-a90ed652b7c6",
-   "published": "2026-12-30T12:00:03+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Germany blames Russia for foiled arson attack on key defence supplier",
-   "url": "https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d?syn-25a6b1a6=1",
-   "published": "2026-12-30T11:51:18+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "2027 to Be Good, Perhaps Not Great for Investors, Hennion & Walsh CIO Says",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-30/2027-to-be-good-perhaps-not-great-for-investors-mahn-video",
-   "published": "2026-12-30T11:41:58+00:00"
-  },
-  {
-   "source": "The Economist",
-   "title": "In praise of pessimistic newspapers",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
-   "published": "2026-12-30T11:23:28+00:00"
-  },
-  {
-   "source": "The Economist",
-   "title": "Which stock markets did best in 2026?",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
-   "published": "2026-12-30T11:20:53+00:00"
   }
  ],
  "yields": {
@@ -367,14 +367,10 @@ window.LIVE_DATA = {
    "country": "United States",
    "series": "US Treasury par yield curve, 10 Yr",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-   "value": 5.07,
-   "as_of": "2026-12-29",
-   "change_1d_bp": 3.0,
+   "value": 5.06,
+   "as_of": "2026-12-30",
+   "change_1d_bp": -1.0,
    "history": [
-    {
-     "d": "2026-03-13",
-     "v": 4.28
-    },
     {
      "d": "2026-03-16",
      "v": 4.23
@@ -1170,9 +1166,13 @@ window.LIVE_DATA = {
     {
      "d": "2026-12-29",
      "v": 5.07
+    },
+    {
+     "d": "2026-12-30",
+     "v": 5.06
     }
    ],
-   "fetched_at": "2026-12-30T20:43:20+00:00",
+   "fetched_at": "2026-12-31T01:39:00+00:00",
    "error": null
   },
   "European Central Bank": {
@@ -1748,7 +1748,7 @@ window.LIVE_DATA = {
      "v": 3.3380485512
     }
    ],
-   "fetched_at": "2026-12-30T20:43:21+00:00",
+   "fetched_at": "2026-12-31T01:39:04+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2292,7 +2292,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2026-12-30T20:43:22+00:00",
+   "fetched_at": "2026-12-31T01:39:08+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2832,7 +2832,7 @@ window.LIVE_DATA = {
      "v": 2.765
     }
    ],
-   "fetched_at": "2026-12-30T20:43:24+00:00",
+   "fetched_at": "2026-12-31T01:39:10+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3644,7 +3644,7 @@ window.LIVE_DATA = {
      "v": 3.74
     }
    ],
-   "fetched_at": "2026-12-30T20:43:25+00:00",
+   "fetched_at": "2026-12-31T01:39:11+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4204,7 +4204,7 @@ window.LIVE_DATA = {
      "v": 4.823
     }
    ],
-   "fetched_at": "2026-12-30T20:43:26+00:00",
+   "fetched_at": "2026-12-31T01:39:11+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4237,7 +4237,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-30",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2026-12-30T20:43:27+00:00",
+  "fetched_at": "2026-12-31T01:39:12+00:00",
   "error": null,
   "pairs": [
    {
