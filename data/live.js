@@ -1,6 +1,42 @@
 window.LIVE_DATA = {
- "updated": "2027-01-01T15:44:53+00:00",
+ "updated": "2027-01-01T22:09:53+00:00",
  "news": [
+  {
+   "source": "Financial Times",
+   "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+   "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+   "published": "2027-01-01T21:57:45+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Burnham Holds Iran Meeting as UK Government Evacuates Diplomats",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/burnham-holds-iran-meeting-as-uk-government-evacuates-diplomats",
+   "published": "2027-01-01T21:17:38+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Odd Lots: The Story of the Year That Was Overblown",
+   "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown",
+   "published": "2027-01-01T20:30:26+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "US Intelligence Chiefs Cite Cuba Threat in Letter to Lawmakers",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-intelligence-chiefs-cite-cuba-threat-in-letter-to-lawmakers",
+   "published": "2027-01-01T19:06:36+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+   "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+   "published": "2027-01-01T18:47:19+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Hakeem Jeffries calls for pause of advanced AI models",
+   "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+   "published": "2027-01-01T15:45:08+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "D.E. Shaw\u2019s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
@@ -48,6 +84,12 @@ window.LIVE_DATA = {
    "title": "Cover Story newsletter: Change in Cuba requires patience. Donald Trump has none",
    "url": "https://www.economist.com/the-world-this-week/2027/01/01/cover-story-newsletter-change-in-cuba-requires-patience-donald-trump-has-none",
    "published": "2027-01-01T12:49:54+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Actor Lesley Manville: \u2018I don\u2019t want to tiptoe into a role\u2019",
+   "url": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
+   "published": "2027-01-01T12:30:09+00:00"
   },
   {
    "source": "Bloomberg",
@@ -153,7 +195,7 @@ window.LIVE_DATA = {
   },
   {
    "source": "Financial Times",
-   "title": "Trump rekindles a decades-old dream for Miami\u2019s Cuban exiles",
+   "title": "Miami\u2019s Cuban exiles fear another disappointment after Trump air strikes",
    "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
    "published": "2027-01-01T05:00:19+00:00"
   },
@@ -318,48 +360,6 @@ window.LIVE_DATA = {
    "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
    "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
    "published": "2026-12-31T21:44:04+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Stocks Slide as Oil Surges on Fresh War Worries",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
-   "published": "2026-12-31T21:42:53+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-plans-35-tariff-on-canadian-vehicles-and-parts",
-   "published": "2026-12-31T21:42:29+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Names EPA Chief Zeldin as Acting Ambassador to the UN",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-names-epa-chief-zeldin-as-acting-ambassador-to-the-un",
-   "published": "2026-12-31T21:20:39+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "US stocks post slim gains in worst year since 2022",
-   "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
-   "published": "2026-12-31T21:03:17+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
-   "published": "2026-12-31T20:43:19+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Copper surges after Trump imposes new tariff",
-   "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-   "published": "2026-12-31T20:31:21+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Iran Warns It's Prepared for Renewed War",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/balance-of-power-12-31-2026-video",
-   "published": "2026-12-31T20:21:17+00:00"
   }
  ],
  "yields": {
@@ -1748,7 +1748,7 @@ window.LIVE_DATA = {
      "v": 3.3380485512
     }
    ],
-   "fetched_at": "2027-01-01T15:44:57+00:00",
+   "fetched_at": "2027-01-01T22:09:59+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2292,7 +2292,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2027-01-01T15:44:58+00:00",
+   "fetched_at": "2027-01-01T22:10:00+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2832,7 +2832,7 @@ window.LIVE_DATA = {
      "v": 2.765
     }
    ],
-   "fetched_at": "2027-01-01T15:45:02+00:00",
+   "fetched_at": "2027-01-01T22:10:02+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3644,7 +3644,7 @@ window.LIVE_DATA = {
      "v": 3.83
     }
    ],
-   "fetched_at": "2027-01-01T15:45:02+00:00",
+   "fetched_at": "2027-01-01T22:10:03+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4204,7 +4204,7 @@ window.LIVE_DATA = {
      "v": 4.823
     }
    ],
-   "fetched_at": "2027-01-01T15:45:03+00:00",
+   "fetched_at": "2027-01-01T22:10:03+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4237,7 +4237,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-31",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2027-01-01T15:45:04+00:00",
+  "fetched_at": "2027-01-01T22:10:04+00:00",
   "error": null,
   "pairs": [
    {
