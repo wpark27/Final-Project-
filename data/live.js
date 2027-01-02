@@ -1,17 +1,185 @@
 window.LIVE_DATA = {
- "updated": "2027-01-02T03:19:47+00:00",
+ "updated": "2027-01-02T11:18:52+00:00",
  "news": [
+  {
+   "source": "Financial Times",
+   "title": "Attacks severely disrupt Gulf air travel",
+   "url": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+   "published": "2027-01-02T11:06:48+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "US Drops Its Biggest Non-Nuclear Bomb in Escalating Iran War",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-drops-its-biggest-non-nuclear-bomb-in-escalating-iran-war",
+   "published": "2027-01-02T10:48:30+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Modi Calls for Energy Security Measures as Iran War Flares Up",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/modi-calls-for-energy-security-measures-as-iran-war-flares-up",
+   "published": "2027-01-02T10:35:15+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+   "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+   "published": "2027-01-02T09:38:19+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/oil-perpetual-futures-soar-on-crypto-platform-after-iran-strikes",
+   "published": "2027-01-02T09:28:11+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "QatarEnergy Suspends Port Operations After Iranian Threat",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+   "published": "2027-01-02T09:06:58+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Hormuz Shipping Halts Again as Attacks on Iran Reignite Risk",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+   "published": "2027-01-02T07:44:37+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Trump gambles against battle-hardened Iran",
+   "url": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
+   "published": "2027-01-02T06:19:12+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "US, Israel Reignite Iran Conflict: What We Know So Far",
+   "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+   "published": "2027-01-02T05:54:27+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Indonesia\u2019s Prabowo to Visit Ambani\u2019s Refinery for Fuel Talks",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
+   "published": "2027-01-02T05:54:12+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+   "published": "2027-01-02T05:25:12+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "High earners could pay employers\u2019 legal costs if they reject settlement offer",
+   "url": "https://www.ft.com/content/a93f6584-9387-4088-99b6-119d9f7d8ece?syn-25a6b1a6=1",
+   "published": "2027-01-02T05:00:39+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Australia is losing its love for the British backpacker",
+   "url": "https://www.ft.com/content/3b161aa2-be97-45ca-9307-083b6530b174?syn-25a6b1a6=1",
+   "published": "2027-01-02T05:00:39+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Lessons from the manager of a giant active mutual fund",
+   "url": "https://www.ft.com/content/9fe6abb6-2076-48ef-8f33-291b4ed7fa6e",
+   "published": "2027-01-02T05:00:39+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Trump\u2019s $12bn critical minerals scheme struggles to land import deals",
+   "url": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+   "published": "2027-01-02T05:00:21+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Gen Z at 30: the new economics of growing up",
+   "url": "https://www.ft.com/content/8156378f-1df0-40cc-bff2-67acffb261d5?syn-25a6b1a6=1",
+   "published": "2027-01-02T05:00:21+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Abu Dhabi\u2019s multibillion-dollar arts strategy overshadowed by war",
+   "url": "https://www.ft.com/content/9c535a03-3ae7-450e-8b06-b73bbc6d8f4c?syn-25a6b1a6=1",
+   "published": "2027-01-02T05:00:21+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "How a London school works with employers to avoid pupils becoming Neets",
+   "url": "https://www.ft.com/content/4704bac8-2112-49af-b313-0500426cb7e0?syn-25a6b1a6=1",
+   "published": "2027-01-02T05:00:21+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Germans finally move away from cash payments",
+   "url": "https://www.ft.com/content/26b6e707-b1c4-4f87-8996-730161467ab1",
+   "published": "2027-01-02T05:00:21+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Penguin Random House owner targets AI earnings boost",
+   "url": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
+   "published": "2027-01-02T05:00:20+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "The FT Weekend 2027 cultural calendar",
+   "url": "https://www.ft.com/content/ff0aa4cc-5a2b-400c-8b85-0ce3199a3573",
+   "published": "2027-01-02T05:00:14+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Swiss boarding schools court the global elite",
+   "url": "https://www.ft.com/content/f32e97cf-4d87-44c7-b3c7-c7243e0d92ef?syn-25a6b1a6=1",
+   "published": "2027-01-02T05:00:11+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Western brands confront new reality in China",
+   "url": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
+   "published": "2027-01-02T05:00:10+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Brussels set to shake up EU copyright laws for the age of AI",
+   "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+   "published": "2027-01-02T05:00:10+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Why not make 2027 the year to open your garden \u2014 and your heart?",
+   "url": "https://www.ft.com/content/a7ef0bf7-6fb5-44ee-b684-c6773d6b0930",
+   "published": "2027-01-02T05:00:10+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Trump pins legacy on revival of Iran war",
+   "url": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+   "published": "2027-01-02T04:08:13+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
+   "published": "2027-01-02T04:07:10+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Iran tests the Democrats\u2019 power",
+   "url": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e?syn-25a6b1a6=1",
+   "published": "2027-01-02T03:53:24+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up",
+   "published": "2027-01-02T03:45:19+00:00"
+  },
   {
    "source": "Bloomberg",
    "title": "US and Israel Reignite Iran Conflict",
    "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
    "published": "2027-01-02T02:18:57+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Trump and Eisenkot signal prolonged conflict as Iran retaliates",
-   "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
-   "published": "2027-01-02T02:14:41+00:00"
   },
   {
    "source": "Bloomberg",
@@ -27,7 +195,7 @@ window.LIVE_DATA = {
   },
   {
    "source": "Bloomberg",
-   "title": "Live Updates: US, Israel Launch New Strikes Against Iran",
+   "title": "Iran War Live Updates: US Embassy in Saudi Targeted After Attacks",
    "url": "https://www.bloomberg.com/news/live-blog/2027-01-01/us-israel-launch-strikes-against-iran",
    "published": "2027-01-01T23:07:59+00:00"
   },
@@ -192,174 +360,6 @@ window.LIVE_DATA = {
    "title": "The Unforeseen Risks That Could Shake Wall Street in 2027",
    "url": "https://www.bloomberg.com/news/videos/2027-01-01/the-unforeseen-risks-that-could-shake-wall-street-in-2027",
    "published": "2027-01-01T06:15:56+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Wall Street\u2019s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-   "published": "2027-01-01T06:15:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Tina Brown\u2019s Take on the Year Ahead",
-   "url": "https://www.bloomberg.com/news/videos/2027-01-01/tina-brown-s-take-on-the-year-ahead",
-   "published": "2027-01-01T06:00:49+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "This is the year to celebrate our humanity",
-   "url": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:19+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Did we misread the youth mental health crisis?",
-   "url": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:19+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Kering chief\u2019s comments could breach code of ethics, experts say",
-   "url": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:19+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Gucci puts a posh spin on the \u2018prawn sandwich\u2019 crisis",
-   "url": "https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:19+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
-   "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:19+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Miami\u2019s Cuban exiles fear another disappointment after Trump air strikes",
-   "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:19+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Farage is down but he is not yet out",
-   "url": "https://www.ft.com/content/6cb19c28-254b-48a2-b46b-c063d8bae547?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:19+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "The cheap parts behind Cuba\u2019s \u2018very crude\u2019 drone programme",
-   "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:19+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Robotaxis to arrive in London in 2027",
-   "url": "https://www.ft.com/content/db1fcb3c-c373-4a75-8dc1-585df36610e9?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:19+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Burnham must raise taxes in 2027 to achieve policy goals, warn economists",
-   "url": "https://www.ft.com/content/60998354-3d75-49d8-a71e-baab61a1eea9?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:19+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "The world in business for 2027",
-   "url": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:09+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Switzerland\u2019s surplus bankers: unemployment in sector hits record high",
-   "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:09+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "UN tax chief pushes for global deal on digital services",
-   "url": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:09+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Scottish house prices forecast to rise faster than rest of UK in 2027",
-   "url": "https://www.ft.com/content/246a6272-9e2a-42d8-9c8c-35074f460feb?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:09+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "British households on track to use just 6% less gas in 10 years in net zero blow",
-   "url": "https://www.ft.com/content/94a616ab-68a1-4012-b120-a9d334687a01?syn-25a6b1a6=1",
-   "published": "2027-01-01T05:00:09+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Chinese Court Declares Evergrande\u2019s Main Onshore Unit Bankrupt",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
-   "published": "2027-01-01T04:35:14+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-   "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-   "published": "2027-01-01T03:19:36+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "RBI Chief Sees Limited Hit to India\u2019s Growth From Rate Hike",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike",
-   "published": "2027-01-01T03:11:59+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Trump says \u2018nothing imminent\u2019 on Iran",
-   "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
-   "published": "2027-01-01T02:55:23+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Anwar Says Zahid Out of Cabinet as Other UMNO Ministers Return",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/anwar-ibrahim-umno-zahid-hamidi-out-of-cabinet-other-ministers",
-   "published": "2027-01-01T02:53:19+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Is Considering More Strikes on Iran and Cuba, Reports Say",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
-   "published": "2027-01-01T02:21:49+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Taiwan\u2019s Lai Urges Firmer China Deterrence Citing Hong Kong",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/taiwan-lai-ching-te-stronger-china-deterrence-citing-hong-kong",
-   "published": "2027-01-01T01:33:04+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
-   "published": "2027-01-01T01:23:40+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Why China is worried about AI\u2019s encryption threat",
-   "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
-   "published": "2027-01-01T01:00:17+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Lighter beer hits the spot as Australians cut back on booze",
-   "url": "https://www.ft.com/content/c6202b73-e23b-44e2-831e-3607ac971c2f?syn-25a6b1a6=1",
-   "published": "2027-01-01T00:55:13+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Law firm fired lawyer accused of targeting US diplomats for China",
-   "url": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
-   "published": "2027-01-01T00:09:43+00:00"
   }
  ],
  "yields": {
@@ -1744,7 +1744,7 @@ window.LIVE_DATA = {
      "v": 3.3380485512
     }
    ],
-   "fetched_at": "2027-01-02T03:19:50+00:00",
+   "fetched_at": "2027-01-02T11:18:56+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -2284,7 +2284,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2027-01-02T03:19:51+00:00",
+   "fetched_at": "2027-01-02T11:18:57+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2820,7 +2820,7 @@ window.LIVE_DATA = {
      "v": 2.765
     }
    ],
-   "fetched_at": "2027-01-02T03:19:55+00:00",
+   "fetched_at": "2027-01-02T11:18:59+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3632,7 +3632,7 @@ window.LIVE_DATA = {
      "v": 3.83
     }
    ],
-   "fetched_at": "2027-01-02T03:19:55+00:00",
+   "fetched_at": "2027-01-02T11:19:00+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -4188,7 +4188,7 @@ window.LIVE_DATA = {
      "v": 4.823
     }
    ],
-   "fetched_at": "2027-01-02T03:19:56+00:00",
+   "fetched_at": "2027-01-02T11:19:00+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4221,7 +4221,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-31",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2027-01-02T03:19:57+00:00",
+  "fetched_at": "2027-01-02T11:19:01+00:00",
   "error": null,
   "pairs": [
    {
