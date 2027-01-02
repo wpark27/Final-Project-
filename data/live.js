@@ -1,6 +1,48 @@
 window.LIVE_DATA = {
- "updated": "2027-01-01T22:09:53+00:00",
+ "updated": "2027-01-02T03:19:47+00:00",
  "news": [
+  {
+   "source": "Bloomberg",
+   "title": "US and Israel Reignite Iran Conflict",
+   "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
+   "published": "2027-01-02T02:18:57+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Trump and Eisenkot signal prolonged conflict as Iran retaliates",
+   "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+   "published": "2027-01-02T02:14:41+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Democrats Say They\u2019ll Try to Curb Trump\u2019s Escalation in Iran",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-02/democrats-says-they-will-try-to-curb-trump-s-escalation-in-iran",
+   "published": "2027-01-02T00:38:57+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+   "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+   "published": "2027-01-01T23:14:46+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Live Updates: US, Israel Launch New Strikes Against Iran",
+   "url": "https://www.bloomberg.com/news/live-blog/2027-01-01/us-israel-launch-strikes-against-iran",
+   "published": "2027-01-01T23:07:59+00:00"
+  },
+  {
+   "source": "Financial Times",
+   "title": "Explosions rock Tehran and other Iranian cities",
+   "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+   "published": "2027-01-01T23:02:04+00:00"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "US and Israel Reignite Iran Conflict With Wave of Attacks",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+   "published": "2027-01-01T22:49:36+00:00"
+  },
   {
    "source": "Financial Times",
    "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
@@ -285,7 +327,7 @@ window.LIVE_DATA = {
   },
   {
    "source": "Bloomberg",
-   "title": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
+   "title": "Trump Is Considering More Strikes on Iran and Cuba, Reports Say",
    "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
    "published": "2027-01-01T02:21:49+00:00"
   },
@@ -318,48 +360,6 @@ window.LIVE_DATA = {
    "title": "Law firm fired lawyer accused of targeting US diplomats for China",
    "url": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
    "published": "2027-01-01T00:09:43+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Burnham Pledges \u2018Year of Doing\u2019 for UK Amid Spending Crunch",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/burnham-pledges-year-of-doing-for-uk-amid-spending-crunch",
-   "published": "2027-01-01T00:01:00+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Vance Silent on Cuba as Trump Interventions Loom Over 2028 Bid",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/vance-silent-cuba-trump-interventions-2028-bid-marco-rubio",
-   "published": "2026-12-31T23:37:46+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Directs Use of Cold War Law to Probe Cuba-Linked Groups",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cold-war-law-probe-cuba-democratic-socialists-america-dsa-communist-control-act",
-   "published": "2026-12-31T23:15:12+00:00"
-  },
-  {
-   "source": "Financial Times",
-   "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-   "published": "2026-12-31T23:03:47+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "How the Stock Market Crash in \u201987 Led to a Marriage Proposal",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
-   "published": "2026-12-31T23:00:05+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cuts-auto-tariff-rate-for-firms-that-expand-us-production",
-   "published": "2026-12-31T22:13:08+00:00"
-  },
-  {
-   "source": "Bloomberg",
-   "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
-   "published": "2026-12-31T21:44:04+00:00"
   }
  ],
  "yields": {
@@ -1184,10 +1184,6 @@ window.LIVE_DATA = {
    "change_1d_bp": 2.9,
    "history": [
     {
-     "d": "2026-06-15",
-     "v": 3.0089281275
-    },
-    {
      "d": "2026-06-16",
      "v": 2.9923877689
     },
@@ -1748,7 +1744,7 @@ window.LIVE_DATA = {
      "v": 3.3380485512
     }
    ],
-   "fetched_at": "2027-01-01T22:09:59+00:00",
+   "fetched_at": "2027-01-02T03:19:50+00:00",
    "error": null
   },
   "Bank of England (MPC)": {
@@ -1759,10 +1755,6 @@ window.LIVE_DATA = {
    "as_of": "2026-12-17",
    "change_1d_bp": 7.1,
    "history": [
-    {
-     "d": "2026-06-15",
-     "v": 4.7862
-    },
     {
      "d": "2026-06-16",
      "v": 4.7794
@@ -2292,7 +2284,7 @@ window.LIVE_DATA = {
      "v": 5.0
     }
    ],
-   "fetched_at": "2027-01-01T22:10:00+00:00",
+   "fetched_at": "2027-01-02T03:19:51+00:00",
    "error": null
   },
   "Bank of Japan": {
@@ -2303,10 +2295,6 @@ window.LIVE_DATA = {
    "as_of": "2026-12-25",
    "change_1d_bp": -0.9,
    "history": [
-    {
-     "d": "2026-06-15",
-     "v": 2.589
-    },
     {
      "d": "2026-06-16",
      "v": 2.655
@@ -2832,7 +2820,7 @@ window.LIVE_DATA = {
      "v": 2.765
     }
    ],
-   "fetched_at": "2027-01-01T22:10:02+00:00",
+   "fetched_at": "2027-01-02T03:19:55+00:00",
    "error": null
   },
   "Bank of Canada": {
@@ -3644,7 +3632,7 @@ window.LIVE_DATA = {
      "v": 3.83
     }
    ],
-   "fetched_at": "2027-01-01T22:10:03+00:00",
+   "fetched_at": "2027-01-02T03:19:55+00:00",
    "error": null
   },
   "Reserve Bank of Australia": {
@@ -3655,10 +3643,6 @@ window.LIVE_DATA = {
    "as_of": "2026-12-23",
    "change_1d_bp": 3.0,
    "history": [
-    {
-     "d": "2026-06-15",
-     "v": 4.815
-    },
     {
      "d": "2026-06-16",
      "v": 4.834
@@ -4204,7 +4188,7 @@ window.LIVE_DATA = {
      "v": 4.823
     }
    ],
-   "fetched_at": "2027-01-01T22:10:03+00:00",
+   "fetched_at": "2027-01-02T03:19:56+00:00",
    "error": null
   },
   "Swiss National Bank": {
@@ -4237,7 +4221,7 @@ window.LIVE_DATA = {
   "as_of": "2026-12-31",
   "source": "ECB euro foreign exchange reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
-  "fetched_at": "2027-01-01T22:10:04+00:00",
+  "fetched_at": "2027-01-02T03:19:57+00:00",
   "error": null,
   "pairs": [
    {
